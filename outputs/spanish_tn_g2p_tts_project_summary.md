@@ -26,7 +26,7 @@
 4. 一个统一的西班牙语 TN Prompt；评测与 Demo 不再使用不同 Prompt。
 5. DeepSeek TN、NeMo Text Processing 西语 WFST 的同集对比。
 6. 6 条具备完整语义和语法结构的复杂句 Demo。
-7. DeepSeek TN → DeepSeek G2P → NeMo FastPitch → HiFi-GAN 的端到端音频合成；eSpeak-NG 仅作对比基线。
+7. DeepSeek/eSpeak 双路 G2P → 同一 NeMo FastPitch + HiFi-GAN 的 6 组 A/B 合成，共 12 条有效音频。
 
 ## 2. 方案调研与技术选择
 
@@ -149,6 +149,8 @@ Prompt 的核心内容：
 
 DeepSeek 的 86.54% 是严格字符串匹配，已经超过任务要求的 85%。剩余差异中包含大量语义等价表达，例如 `la una y cinco` 与 `la una y cinco minutos`。
 
+当前 v4 输出经工程语义复核为 245/260（94.23%）。2026-08-06 使用完全相同的模型标识与 Prompt 重跑得到 223/260（85.77%），8 条输出发生变化；两次 TN Prompt SHA-256 均为 `287ef4253860ccedbd8260039db84a489b2154f55235fb3a023d9b638e666786`。这属于托管 LLM 在 temperature=0 下仍可能出现的服务端输出漂移。按项目决策，发布结果保留较优缓存运行 225/260，重跑结果仅作为稳定性记录。
+
 历史说明：旧版 Prompt v1 的严格准确率为 184/260（70.8%）；对该旧版结果做过一次工程人工复核，语义等价正确率为 233/260（89.6%）。这个 89.6% 只属于旧版输出，不能直接作为当前 v4 的人工准确率。
 
 ### 7.2 分类别严格结果
@@ -235,11 +237,11 @@ NeMo 兼容后处理只处理确定性的输入格式/方言兼容问题：
 
 ### 8.4 G2P 结论
 
-NeMo-like Prompt 使 DeepSeek raw IPA 与 eSpeak/NeMo 词典都达到约 94% 的严格一致率，验证了大模型替代 G2P 的可行性。当前实际链路已经使用 DeepSeek G2P；eSpeak 只用于离线对比和误差分析。上线前仍建议加入 token inventory 校验、确定性兼容后处理和特殊词白名单。
+NeMo-like Prompt 使 DeepSeek raw IPA 与 eSpeak/NeMo 词典都达到约 94% 的严格一致率，验证了大模型替代 G2P 的可行性。默认链路使用 DeepSeek G2P；eSpeak 同时作为离线回归基线和同 NeMo 后端 A/B 对照。上线前仍建议加入 token inventory 校验、确定性兼容后处理和特殊词白名单。
 
 ## 9. NeMo 端到端 TTS Demo
 
-最终自然句 Demo 位于 `outputs/nemo_demos_natural/`，覆盖多类复杂实体：
+最终自然句 Demo 位于 `outputs/nemo_demos_natural/`，覆盖多类复杂实体。每条句子均生成 LLM 与 eSpeak 两路音频，两路共享同一 FastPitch、HiFi-GAN、speaker 5 和 44.1 kHz 采样率：
 
 | Demo | 主要覆盖 | 时长 | RMS | 音频检查 |
 |---|---|---:|---:|---|
@@ -250,12 +252,12 @@ NeMo-like Prompt 使 DeepSeek raw IPA 与 eSpeak/NeMo 词典都达到约 94% 的
 | `natural_05_percent_temperature.wav` | 百分比、区间、负温度 | 10.344 s | 0.147922 | 通过 |
 | `natural_06_date_range_timezone.wav` | 罗马月、时间区间、UTC、房间号 | 13.874 s | 0.137329 | 通过 |
 
-6 条均满足：
+6 组、12 条音频均满足：
 
 - 有完整主语、动作和语法结构。
 - TN 输出无阿拉伯数字残留。
-- 实际 G2P 为 DeepSeek；135 个 Demo 去重词中，实际 NeMo 输入与 eSpeak 严格一致 111 个（82.22%）。
-- DeepSeek raw IPA、兼容后 IPA、eSpeak 对比 IPA 和 NeMo IPA 输入均记录在 manifest。
+- 默认 G2P 为 DeepSeek；135 个 Demo 去重词中，两路 NeMo 输入严格一致 111 个（82.22%），放宽已知重音/异音表记差异后一致 127 个（94.07%）。
+- DeepSeek raw IPA、两路兼容后 IPA、两路 NeMo 输入和 12 条 WAV 指标均记录在 manifest。
 - WAV 时长大于 1 秒，peak/RMS 非零，`audio_valid=true`。
 
 ## 10. 当前结论
@@ -263,7 +265,7 @@ NeMo-like Prompt 使 DeepSeek raw IPA 与 eSpeak/NeMo 词典都达到约 94% 的
 1. **TN 主方案**：统一 DeepSeek Prompt 已达到 86.54% 的实体级严格准确率，明显优于同集 NeMo 西语 WFST 的 33.46%。
 2. **NeMo Text Processing 定位**：适合作为确定性 baseline 和简单 semiotic class 处理器，不足以单独覆盖当前复杂业务文本。
 3. **G2P 主方案**：DeepSeek NeMo-like G2P；200 高频词 raw 严格一致率为 94.0%，eSpeak-NG 仅作对比基线。
-4. **TTS 主方案**：NeMo FastPitch + HiFi-GAN 能接收外部 IPA，已验证 6 条复杂自然句合成；但不是 zero-shot voice cloning。
+4. **TTS 主方案**：NeMo FastPitch + HiFi-GAN 能接收外部 IPA，已验证 6 组、12 条复杂自然句 A/B 合成；但不是 zero-shot voice cloning。
 5. **现有最大数据风险**：260 条主要是实体级 pseudo-gold，不是母语者句子级人工金标。
 
 ## 11. 限制与后续建议

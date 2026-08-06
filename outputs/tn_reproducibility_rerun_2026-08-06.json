@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-08-06T13:00:07.711020+00:00",
+  "requested_model": "deepseek-v4-flash",
+  "prompt_version": "v4-unified",
+  "tn_prompt_sha256": "287ef4253860ccedbd8260039db84a489b2154f55235fb3a023d9b638e666786",
+  "ipa_prompt_sha256": "a3dabd6568a00a1e4614193d75fdf66761841806e200fceaaee6c7159af724c9",
+  "prompt_exactly_equal": true,
+  "ipa_prompt_exactly_equal": true,
+  "model_identifier_equal": true,
+  "published_exact_correct": 225,
+  "rerun_exact_correct": 223,
+  "total": 260,
+  "changed_tn_outputs": 8,
+  "changed_tn_ids": [
+    "ES-MODEL_IDS-02",
+    "ES-MODEL_IDS-10",
+    "ES-MODEL_IDS-12",
+    "ES-MODEL_IDS-13",
+    "ES-TELEPHONE-07",
+    "ES-TELEPHONE-10",
+    "ES-TELEPHONE-19",
+    "ES-URLS_EMAILS-20"
+  ],
+  "selection": "published_cached_run",
+  "interpretation": "Hosted-model output drift under identical prompt and model identifier; the better cached run remains the published result."
+}

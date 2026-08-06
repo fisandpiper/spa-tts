@@ -20,12 +20,18 @@ def sha256_text(value: str) -> str:
 
 
 def request_fingerprint(
-    *, model: str, system_prompt: str, payload: Any, parameters: dict[str, Any]
+    *,
+    model: str,
+    system_prompt: str,
+    payload: Any,
+    parameters: dict[str, Any],
+    endpoint: str | None = None,
 ) -> str:
     """Hash every input that can change a model response."""
     return sha256_text(
         canonical_json(
             {
+                "endpoint": endpoint,
                 "model": model,
                 "system_prompt": system_prompt,
                 "payload": payload,

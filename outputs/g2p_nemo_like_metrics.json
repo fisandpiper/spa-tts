@@ -3,12 +3,16 @@
   "g2p_prompt_target": "NeMo-like Latin American Spanish IPA",
   "total_words": 200,
   "checkpoint_compatible_after_rewrite": 200,
-  "words_with_compatibility_rewrite": 5,
+  "words_with_compatibility_rewrite": 164,
   "espeak_ng": {
     "raw_strict_matches": 188,
-    "raw_strict_accuracy": 0.94,
+    "raw_strict_agreement_rate": 0.94,
     "nemo_compatible_matches": 192,
-    "nemo_compatible_accuracy": 0.96,
+    "nemo_compatible_agreement_rate": 0.96,
+    "raw_relaxed_agreement_rate": 0.96,
+    "adapted_relaxed_agreement_rate": 0.985,
+    "mean_raw_per": 0.01195256132756133,
+    "mean_adapted_per": 0.00806367243867244,
     "residual_words": [
       "entonces",
       "alguien",
@@ -23,9 +27,13 @@
   "nemo_checkpoint_lexicon": {
     "words_found": 195,
     "raw_strict_matches": 184,
-    "raw_strict_accuracy": 0.9435897435897436,
+    "raw_strict_agreement_rate": 0.9435897435897436,
     "nemo_compatible_matches": 188,
-    "nemo_compatible_accuracy": 0.9641025641025641,
+    "nemo_compatible_agreement_rate": 0.9641025641025641,
+    "raw_relaxed_agreement_rate": 0.9641025641025641,
+    "adapted_relaxed_agreement_rate": 0.9897435897435898,
+    "mean_raw_per": 0.010390905390905389,
+    "mean_adapted_per": 0.006402301402301402,
     "residual_words": [
       "entonces",
       "alguien",
@@ -36,5 +44,5 @@
       "terminar"
     ]
   },
-  "comparison_csv": "outputs/spanish_200_word_ipa_comparison_nemo_like.csv"
+  "comparison_csv": "/Users/bilibili/Documents/Codex/2026-08-05/new-chat/spa-tts-dev/outputs/spanish_200_word_ipa_comparison_nemo_like.csv"
 }

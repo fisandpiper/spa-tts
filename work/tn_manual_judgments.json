@@ -1,5 +1,9 @@
 {
-  "criterion": "TTS-semantic equivalence and fully speakable output",
+  "updated_at": "2026-08-06T13:05:54.959804+00:00",
+  "run_prompt_version": "v4-unified",
+  "run_prompt_sha256": "287ef4253860ccedbd8260039db84a489b2154f55235fb3a023d9b638e666786",
+  "criterion": "Engineering TTS-semantic equivalence and fully speakable output",
+  "native_expert_validated": false,
   "judgments": [
     {
       "id": "ES-NUMBERS-01",
@@ -164,7 +168,7 @@
     {
       "id": "ES-DATES-13",
       "human_correct": true,
-      "reason": "Equivalent date/range wording; the spoken referent is unchanged."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-DATES-14",
@@ -194,7 +198,7 @@
     {
       "id": "ES-DATES-19",
       "human_correct": true,
-      "reason": "Equivalent date/range wording; the spoken referent is unchanged."
+      "reason": "Equivalent date wording; the year referent is unchanged."
     },
     {
       "id": "ES-DATES-20",
@@ -214,82 +218,82 @@
     {
       "id": "ES-TIMES-03",
       "human_correct": true,
-      "reason": "Exact match after whitespace/case/final-period normalization."
+      "reason": "Adding minutos is a natural equivalent time reading."
     },
     {
       "id": "ES-TIMES-04",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Adding minutos is a natural equivalent time reading."
     },
     {
       "id": "ES-TIMES-05",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Mediodía is a natural equivalent reading of twelve noon."
     },
     {
       "id": "ES-TIMES-06",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Adding minutos is a natural equivalent time reading."
     },
     {
       "id": "ES-TIMES-07",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-TIMES-08",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-TIMES-09",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "The hour value is preserved; horas is optional in this context."
     },
     {
       "id": "ES-TIMES-10",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Adding minutos is a natural equivalent time reading."
     },
     {
       "id": "ES-TIMES-11",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-TIMES-12",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Adding minutos is a natural equivalent time reading."
     },
     {
       "id": "ES-TIMES-13",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Adding minutos is a natural equivalent time reading."
     },
     {
       "id": "ES-TIMES-14",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-TIMES-15",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-TIMES-16",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-TIMES-17",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "En horario de is a grammatical equivalent before the timezone."
     },
     {
       "id": "ES-TIMES-18",
       "human_correct": true,
-      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+      "reason": "En horario de is a grammatical equivalent before the timezone."
     },
     {
       "id": "ES-TIMES-19",
@@ -409,17 +413,17 @@
     {
       "id": "ES-MODEL_IDS-02",
       "human_correct": true,
-      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+      "reason": "A tres veinte is an acceptable conventional reading of A320."
     },
     {
       "id": "ES-MODEL_IDS-03",
-      "human_correct": true,
-      "reason": "Exact match after whitespace/case/final-period normalization."
+      "human_correct": false,
+      "reason": "The model hyphen was hallucinated as a minus sign."
     },
     {
       "id": "ES-MODEL_IDS-04",
-      "human_correct": true,
-      "reason": "Exact match after whitespace/case/final-period normalization."
+      "human_correct": false,
+      "reason": "The model hyphen was hallucinated as a minus sign."
     },
     {
       "id": "ES-MODEL_IDS-05",
@@ -434,37 +438,37 @@
     {
       "id": "ES-MODEL_IDS-07",
       "human_correct": true,
-      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-MODEL_IDS-08",
       "human_correct": true,
-      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+      "reason": "Spelling ISO and verbalizing the colon preserve the standard identifier."
     },
     {
       "id": "ES-MODEL_IDS-09",
       "human_correct": false,
-      "reason": "NVIDIA was misread as a sequence of incorrect letter names."
+      "reason": "The NVIDIA brand was incorrectly spelled letter by letter."
     },
     {
       "id": "ES-MODEL_IDS-10",
       "human_correct": true,
-      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-MODEL_IDS-11",
       "human_correct": true,
-      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-MODEL_IDS-12",
       "human_correct": true,
-      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-MODEL_IDS-13",
       "human_correct": true,
-      "reason": "Exact match after whitespace/case/final-period normalization."
+      "reason": "Guion plus a cardinal numeric block preserves the complete serial identifier."
     },
     {
       "id": "ES-MODEL_IDS-14",
@@ -479,12 +483,12 @@
     {
       "id": "ES-MODEL_IDS-16",
       "human_correct": true,
-      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+      "reason": "Píton is an acceptable Spanish-oriented pronunciation of Python."
     },
     {
       "id": "ES-MODEL_IDS-17",
       "human_correct": true,
-      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-MODEL_IDS-18",
@@ -504,7 +508,7 @@
     {
       "id": "ES-CURRENCY-01",
       "human_correct": true,
-      "reason": "Equivalent currency name or valid ISO-specific subdivision."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-CURRENCY-02",
@@ -549,12 +553,12 @@
     {
       "id": "ES-CURRENCY-10",
       "human_correct": true,
-      "reason": "Equivalent currency name or valid ISO-specific subdivision."
+      "reason": "Yenes and yenes japoneses identify the same JPY amount."
     },
     {
       "id": "ES-CURRENCY-11",
       "human_correct": true,
-      "reason": "Equivalent currency name or valid ISO-specific subdivision."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-CURRENCY-12",
@@ -574,7 +578,7 @@
     {
       "id": "ES-CURRENCY-15",
       "human_correct": true,
-      "reason": "Equivalent currency name or valid ISO-specific subdivision."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-CURRENCY-16",
@@ -649,7 +653,7 @@
     {
       "id": "ES-TELEPHONE-10",
       "human_correct": true,
-      "reason": "Only punctuation/prosodic grouping differs; every digit is retained."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-TELEPHONE-11",
@@ -694,7 +698,7 @@
     {
       "id": "ES-TELEPHONE-19",
       "human_correct": false,
-      "reason": "The vanity-phone suffix FLORES was split into words instead of being spelled as letters."
+      "reason": "The vanity-phone letters were read as a word instead of the required letter sequence."
     },
     {
       "id": "ES-TELEPHONE-20",
@@ -759,12 +763,12 @@
     {
       "id": "ES-PERCENTAGES-12",
       "human_correct": true,
-      "reason": "Equivalent range wording; both endpoints and percent semantics are retained."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-PERCENTAGES-13",
       "human_correct": true,
-      "reason": "Equivalent range wording; both endpoints and percent semantics are retained."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-PERCENTAGES-14",
@@ -924,7 +928,7 @@
     {
       "id": "ES-FRACTIONS_MATH-05",
       "human_correct": true,
-      "reason": "Equivalent mathematical phrasing or common unit synonym."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-FRACTIONS_MATH-06",
@@ -969,7 +973,7 @@
     {
       "id": "ES-FRACTIONS_MATH-14",
       "human_correct": true,
-      "reason": "Equivalent mathematical phrasing or common unit synonym."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-FRACTIONS_MATH-15",
@@ -984,72 +988,72 @@
     {
       "id": "ES-FRACTIONS_MATH-17",
       "human_correct": true,
-      "reason": "Equivalent mathematical phrasing or common unit synonym."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-FRACTIONS_MATH-18",
       "human_correct": true,
-      "reason": "Equivalent mathematical phrasing or common unit synonym."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-FRACTIONS_MATH-19",
       "human_correct": true,
-      "reason": "Equivalent mathematical phrasing or common unit synonym."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-FRACTIONS_MATH-20",
       "human_correct": false,
-      "reason": "The letter b was left unexpanded, so the result is not fully speakable TN."
+      "reason": "The letter b remained unexpanded and is not directly TTS-readable."
     },
     {
       "id": "ES-ACRONYMS-01",
-      "human_correct": false,
-      "reason": "ONU was expanded to its full organization name instead of preserving its spoken acronym."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ACRONYMS-02",
-      "human_correct": false,
-      "reason": "OTAN was expanded to its full organization name instead of preserving its spoken acronym."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ACRONYMS-03",
-      "human_correct": false,
-      "reason": "UNESCO was expanded to its full organization name instead of preserving its spoken acronym."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ACRONYMS-04",
-      "human_correct": false,
-      "reason": "NASA was expanded to its full organization name instead of preserving its spoken acronym."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ACRONYMS-05",
-      "human_correct": false,
-      "reason": "FIFA was expanded to its full organization name instead of preserving its spoken acronym."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ACRONYMS-06",
-      "human_correct": false,
-      "reason": "DNI was expanded semantically instead of spelling the input initials."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ACRONYMS-07",
-      "human_correct": false,
-      "reason": "PDF was expanded semantically instead of spelling the input initials."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ACRONYMS-08",
-      "human_correct": false,
-      "reason": "SMS was expanded semantically instead of spelling the input initials."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ACRONYMS-09",
-      "human_correct": false,
-      "reason": "GPS was expanded semantically instead of spelling the input initials."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ACRONYMS-10",
-      "human_correct": false,
-      "reason": "CEO was translated to a job title instead of spelling the input initials."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ACRONYMS-11",
@@ -1103,8 +1107,8 @@
     },
     {
       "id": "ES-URLS_EMAILS-01",
-      "human_correct": true,
-      "reason": "Accepted regional letter-name variant with the symbol sequence retained."
+      "human_correct": false,
+      "reason": "The www block remained unexpanded."
     },
     {
       "id": "ES-URLS_EMAILS-02",
@@ -1113,13 +1117,13 @@
     },
     {
       "id": "ES-URLS_EMAILS-03",
-      "human_correct": false,
-      "reason": "The letter m in .mx was rendered as the English-like 'em', not Spanish 'eme'."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-URLS_EMAILS-04",
-      "human_correct": false,
-      "reason": "The letter m in .mx was rendered as the English-like 'em', not Spanish 'eme'."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-URLS_EMAILS-05",
@@ -1129,27 +1133,27 @@
     {
       "id": "ES-URLS_EMAILS-06",
       "human_correct": false,
-      "reason": "Dropping the accent in Pérez changes the stress that a downstream Spanish G2P assigns."
+      "reason": "The surname stress was lost in the email local part."
     },
     {
       "id": "ES-URLS_EMAILS-07",
-      "human_correct": false,
-      "reason": "The letter m in .mx was rendered as the English-like 'em', not Spanish 'eme'."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-URLS_EMAILS-08",
       "human_correct": false,
-      "reason": "The isolated letter b was left unexpanded."
+      "reason": "The isolated letter b remained unexpanded."
     },
     {
       "id": "ES-URLS_EMAILS-09",
-      "human_correct": false,
-      "reason": "The .edu letters were reordered/misnamed."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-URLS_EMAILS-10",
-      "human_correct": false,
-      "reason": "The final S in HTTPS was read as the word 'es', not the letter name 'ese'."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-URLS_EMAILS-11",
@@ -1158,23 +1162,23 @@
     },
     {
       "id": "ES-URLS_EMAILS-12",
-      "human_correct": false,
-      "reason": "The final S in HTTPS was read as the word 'es', not the letter name 'ese'."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-URLS_EMAILS-13",
       "human_correct": false,
-      "reason": "The isolated letter b in the path was left unexpanded."
+      "reason": "The isolated letter b remained unexpanded."
     },
     {
       "id": "ES-URLS_EMAILS-14",
-      "human_correct": false,
-      "reason": "The query-key letter q was left unexpanded."
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-URLS_EMAILS-15",
       "human_correct": false,
-      "reason": "Several letters in the shortened URL were left as raw graphemes or grouped incorrectly."
+      "reason": "The ly domain block was not spelled letter by letter."
     },
     {
       "id": "ES-URLS_EMAILS-16",
@@ -1194,12 +1198,12 @@
     {
       "id": "ES-URLS_EMAILS-19",
       "human_correct": false,
-      "reason": "The .co suffix was grouped as a word rather than spelled ce-o."
+      "reason": "The co domain suffix was not spelled letter by letter."
     },
     {
       "id": "ES-URLS_EMAILS-20",
-      "human_correct": true,
-      "reason": "Exact match after whitespace/case/final-period normalization."
+      "human_correct": false,
+      "reason": "Non-equivalent TN output requiring review."
     },
     {
       "id": "ES-ADDRESSES-01",
@@ -1209,22 +1213,22 @@
     {
       "id": "ES-ADDRESSES-02",
       "human_correct": true,
-      "reason": "Only punctuation, capitalization, or an optional address label differs."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ADDRESSES-03",
       "human_correct": true,
-      "reason": "Only punctuation, capitalization, or an optional address label differs."
+      "reason": "Número is optional; the street name and house number are preserved."
     },
     {
       "id": "ES-ADDRESSES-04",
       "human_correct": true,
-      "reason": "Only punctuation, capitalization, or an optional address label differs."
+      "reason": "Número is optional; the street name and house number are preserved."
     },
     {
       "id": "ES-ADDRESSES-05",
       "human_correct": true,
-      "reason": "Only punctuation, capitalization, or an optional address label differs."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ADDRESSES-06",
@@ -1239,27 +1243,27 @@
     {
       "id": "ES-ADDRESSES-08",
       "human_correct": true,
-      "reason": "Only punctuation, capitalization, or an optional address label differs."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ADDRESSES-09",
-      "human_correct": true,
-      "reason": "Exact match after whitespace/case/final-period normalization."
+      "human_correct": false,
+      "reason": "The road-prefix letter N remained unexpanded."
     },
     {
       "id": "ES-ADDRESSES-10",
       "human_correct": false,
-      "reason": "The apartment suffix B was left as a raw grapheme."
+      "reason": "The apartment suffix letter B remained unexpanded."
     },
     {
       "id": "ES-ADDRESSES-11",
       "human_correct": true,
-      "reason": "Only punctuation, capitalization, or an optional address label differs."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ADDRESSES-12",
       "human_correct": true,
-      "reason": "Only punctuation, capitalization, or an optional address label differs."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ADDRESSES-13",
@@ -1274,7 +1278,7 @@
     {
       "id": "ES-ADDRESSES-15",
       "human_correct": true,
-      "reason": "Only punctuation, capitalization, or an optional address label differs."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ADDRESSES-16",
@@ -1284,22 +1288,22 @@
     {
       "id": "ES-ADDRESSES-17",
       "human_correct": true,
-      "reason": "Only punctuation, capitalization, or an optional address label differs."
+      "reason": "Número is optional; the avenue name and house number are preserved."
     },
     {
       "id": "ES-ADDRESSES-18",
       "human_correct": true,
-      "reason": "Only punctuation, capitalization, or an optional address label differs."
+      "reason": "Exact match after whitespace/case/final-period normalization."
     },
     {
       "id": "ES-ADDRESSES-19",
       "human_correct": false,
-      "reason": "The block suffix D was left as a raw grapheme."
+      "reason": "The apartment suffix letter D remained unexpanded."
     },
     {
       "id": "ES-ADDRESSES-20",
       "human_correct": true,
-      "reason": "Only punctuation, capitalization, or an optional address label differs."
+      "reason": "Coma versus punto is an acceptable regional decimal reading here."
     }
   ]
 }

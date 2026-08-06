@@ -189,6 +189,7 @@ def api_call(api_key, system_prompt, user_payload, cache_key, cache):
     deliberately not used as the cache identity.
     """
     fingerprint = request_fingerprint(
+        endpoint=API_URL,
         model=MODEL,
         system_prompt=system_prompt,
         payload=user_payload,

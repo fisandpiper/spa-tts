@@ -104,7 +104,7 @@ def to_nemo_ipa(text: str, llm_ipas, espeak_ipas):
 
 
 def main():
-    api_key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
+    api_key = os.environ.get("LLM_API_KEY", os.environ.get("DEEPSEEK_API_KEY", "")).strip()
     if not api_key:
         api_key = getpass.getpass("DeepSeek API key (input hidden): ").strip()
     if not api_key:

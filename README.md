@@ -20,6 +20,17 @@
 `eSpeak-NG` 既是独立对比基线，也作为 A/B 合成的基线 IPA 来源。两路使用相同 FastPitch、
 HiFi-GAN 和 `speaker_id=5`，把实验变量限制在 G2P。
 
+## Demo 页面
+
+静态实验看板展示 TN/G2P 中间结果、基线对比、错误分析和可直接试听的 WAV：
+
+- GitHub Pages：<https://fisandpiper.github.io/spa-tts/>
+- 页面源码：`docs/index.html`
+- Pages 工作流：`.github/workflows/pages.yml`
+
+页面由 `main` 分支的 `docs/` 自动部署。仓库首次启用 Pages 时，需要在
+**Settings → Pages → Build and deployment → Source** 中选择 **GitHub Actions**。
+
 ## 当前结果
 
 | 模块 | 结果 |
@@ -30,13 +41,16 @@ HiFi-GAN 和 `speaker_id=5`，把实验变量限制在 G2P。
 | DeepSeek NeMo 输入 IPA 与 eSpeak 一致 | 192/200，96.00% |
 | DeepSeek NeMo 输入 IPA 与 checkpoint 词典一致 | 188/195，96.41% |
 | NeMo checkpoint 音素表合法率 | 200/200，100% |
-| 复杂文本 TTS Demo | 6/6 WAV 有效 |
+| 复杂文本 TTS Demo | 6 组、12/12 A/B WAV 有效 |
 
 这些是已有历史运行结果。当前 TN reference 是项目自建 canonical reference / pseudo-gold，
 且数据参与过 prompt 调试，不是冻结盲测；86.54% 不能与其他 locale、数据划分或句级金标
 结果直接比较。eSpeak 与 NeMo 词典是参考系统而非人工发音金标，因此 G2P 报告使用
 “一致率（agreement）”而非“准确率（accuracy）”。兼容处理前后分别报告严格/宽松一致率
 和 PER，每一项 IPA 改写也写入 CSV。
+
+同模型标识、同 Prompt 的复现运行得到 223/260；发布结果按项目决策保留较优缓存运行
+225/260。两者差异记录在 `outputs/tn_reproducibility_rerun_2026-08-06.json`，不得混成一次结果。
 
 TN 输出同时保留 `deepseek_tn_raw` 与修复后的 `deepseek_tn`，以及各自的校验状态和 exact
 match。校验器只拦截数字残留、单位/币种/URL 结构丢失等高置信严重错误，不证明语义完全正确。
@@ -59,7 +73,7 @@ outputs/
   spanish_200_word_ipa_comparison_nemo_like.csv
   tn_deepseek_evaluation.csv
   spanish_tn_g2p_testset.xlsx
-  nemo_demos_natural/        # 6 条 WAV 与完整 manifest
+  nemo_demos_natural/        # 6 组、12 条 A/B WAV 与完整 manifest
 ```
 
 ## 环境准备
@@ -165,4 +179,4 @@ python -m pytest -q
 - NeMo `.nemo` 模型权重；
 - Python 缓存与本地临时文件。
 
-仓库保留体积较小的评测数据、指标、报告及 6 条可直接试听的 WAV。
+仓库保留评测数据、指标、报告及 6 组共 12 条可直接试听的 A/B WAV。

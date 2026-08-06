@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-08-06",
+  "updated_at": "2026-08-06T13:05:54.964235+00:00",
   "locale": "es-419",
   "tn_dataset": {
     "type": "entity-level self-built canonical reference / pseudo-gold",
@@ -9,97 +9,184 @@
     "native_expert_validated": false
   },
   "tn": {
-    "deepseek_unified_prompt_v4": {
-      "model": "deepseek-v4-flash",
-      "exact_correct": 225,
+    "deepseek_unified_prompt_v4_published_run": {
+      "model_requested": "deepseek-v4-flash",
+      "prompt_sha256": "287ef4253860ccedbd8260039db84a489b2154f55235fb3a023d9b638e666786",
+      "raw_exact_correct": 225,
+      "final_exact_correct": 225,
       "total": 260,
-      "exact_accuracy": 0.8653846154,
+      "raw_exact_accuracy": 0.8653846153846154,
+      "final_exact_accuracy": 0.8653846153846154,
+      "engineering_semantic_correct": 245,
+      "engineering_semantic_accuracy": 0.9423076923076923,
+      "repair_attempted": 0,
+      "repaired": 0,
+      "raw_validator_pass": 260,
+      "final_validator_pass": 260,
       "by_category": {
-        "numbers": [20, 20],
-        "dates": [19, 20],
-        "times": [10, 20],
-        "units": [20, 20],
-        "model_ids": [13, 20],
-        "currency": [19, 20],
-        "telephone": [19, 20],
-        "percentages": [20, 20],
-        "ordinals": [20, 20],
-        "fractions_math": [19, 20],
-        "acronyms": [20, 20],
-        "urls_emails": [13, 20],
-        "addresses": [13, 20]
+        "numbers": {
+          "raw_exact": 20,
+          "final_exact": 20,
+          "engineering_semantic_correct": 20,
+          "total": 20
+        },
+        "dates": {
+          "raw_exact": 19,
+          "final_exact": 19,
+          "engineering_semantic_correct": 20,
+          "total": 20
+        },
+        "times": {
+          "raw_exact": 10,
+          "final_exact": 10,
+          "engineering_semantic_correct": 20,
+          "total": 20
+        },
+        "units": {
+          "raw_exact": 20,
+          "final_exact": 20,
+          "engineering_semantic_correct": 20,
+          "total": 20
+        },
+        "model_ids": {
+          "raw_exact": 13,
+          "final_exact": 13,
+          "engineering_semantic_correct": 17,
+          "total": 20
+        },
+        "currency": {
+          "raw_exact": 19,
+          "final_exact": 19,
+          "engineering_semantic_correct": 20,
+          "total": 20
+        },
+        "telephone": {
+          "raw_exact": 19,
+          "final_exact": 19,
+          "engineering_semantic_correct": 19,
+          "total": 20
+        },
+        "percentages": {
+          "raw_exact": 20,
+          "final_exact": 20,
+          "engineering_semantic_correct": 20,
+          "total": 20
+        },
+        "ordinals": {
+          "raw_exact": 20,
+          "final_exact": 20,
+          "engineering_semantic_correct": 20,
+          "total": 20
+        },
+        "fractions_math": {
+          "raw_exact": 19,
+          "final_exact": 19,
+          "engineering_semantic_correct": 19,
+          "total": 20
+        },
+        "acronyms": {
+          "raw_exact": 20,
+          "final_exact": 20,
+          "engineering_semantic_correct": 20,
+          "total": 20
+        },
+        "urls_emails": {
+          "raw_exact": 13,
+          "final_exact": 13,
+          "engineering_semantic_correct": 13,
+          "total": 20
+        },
+        "addresses": {
+          "raw_exact": 13,
+          "final_exact": 13,
+          "engineering_semantic_correct": 17,
+          "total": 20
+        }
       }
+    },
+    "same_prompt_rerun_2026_08_06": {
+      "exact_correct": 223,
+      "total": 260,
+      "exact_accuracy": 0.8576923076923076,
+      "changed_tn_outputs": 8,
+      "prompt_exactly_equal": true,
+      "model_identifier_equal": true,
+      "note": "Reproducibility observation only; the better cached run remains the published result by user decision."
     },
     "nemo_text_processing_es_deterministic": {
-      "package_version": "1.2.0",
-      "configuration": "Normalizer(input_case='cased', lang='es', deterministic=True)",
       "exact_correct": 87,
       "total": 260,
-      "exact_accuracy": 0.3346153846,
-      "outputs_containing_arabic_digits": 36,
-      "runtime_errors": 0,
-      "by_category": {
-        "numbers": [12, 20],
-        "dates": [12, 20],
-        "times": [0, 20],
-        "units": [11, 20],
-        "model_ids": [0, 20],
-        "currency": [2, 20],
-        "telephone": [0, 20],
-        "percentages": [10, 20],
-        "ordinals": [16, 20],
-        "fractions_math": [8, 20],
-        "acronyms": [10, 20],
-        "urls_emails": [1, 20],
-        "addresses": [5, 20]
-      }
-    },
-    "historical_deepseek_prompt_v1": {
-      "exact_correct": 184,
-      "total": 260,
-      "exact_accuracy": 0.7076923077,
-      "engineering_human_correct": 233,
-      "engineering_human_accuracy": 0.8961538462,
-      "note": "The manual metric belongs to v1 outputs and must not be assigned to v4."
+      "exact_accuracy": 0.3346153846153846
     }
   },
   "g2p": {
     "words": 200,
-    "llm": "deepseek-v4-flash",
     "prompt_target": "NeMo-like Latin American Spanish IPA",
-    "actual_pipeline_g2p": "DeepSeek",
-    "open_source_comparison_baseline": "eSpeak-NG via phonemizer, es-419 voice",
-    "espeak_raw_strict_matches": 188,
-    "espeak_raw_strict_accuracy": 0.94,
-    "espeak_nemo_compatible_matches": 192,
-    "espeak_nemo_compatible_accuracy": 0.96,
-    "nemo_lexicon_words_found": 195,
-    "nemo_lexicon_raw_strict_matches": 184,
-    "nemo_lexicon_raw_strict_accuracy": 0.9435897436,
-    "nemo_lexicon_compatible_matches": 188,
-    "nemo_lexicon_compatible_accuracy": 0.9641025641,
     "checkpoint_compatible_words": 200,
-    "historical_broad_prompt": {
-      "raw_strict_matches": 22,
-      "raw_strict_accuracy": 0.11,
-      "relaxed_canonical_matches": 193,
-      "relaxed_canonical_accuracy": 0.965
+    "words_with_compatibility_rewrite": 164,
+    "espeak_ng": {
+      "raw_strict_matches": 188,
+      "raw_strict_agreement_rate": 0.94,
+      "nemo_compatible_matches": 192,
+      "nemo_compatible_agreement_rate": 0.96,
+      "raw_relaxed_agreement_rate": 0.96,
+      "adapted_relaxed_agreement_rate": 0.985,
+      "mean_raw_per": 0.01195256132756133,
+      "mean_adapted_per": 0.00806367243867244,
+      "residual_words": [
+        "entonces",
+        "alguien",
+        "estado",
+        "ayudar",
+        "ustedes",
+        "allí",
+        "preguntar",
+        "terminar"
+      ]
     },
-    "note": "Compatibility processing preserves stress, allophones and r/ɾ; it only repairs checkpoint notation, seseo symbols and stress-marker placement."
+    "nemo_checkpoint_lexicon": {
+      "words_found": 195,
+      "raw_strict_matches": 184,
+      "raw_strict_agreement_rate": 0.9435897435897436,
+      "nemo_compatible_matches": 188,
+      "nemo_compatible_agreement_rate": 0.9641025641025641,
+      "raw_relaxed_agreement_rate": 0.9641025641025641,
+      "adapted_relaxed_agreement_rate": 0.9897435897435898,
+      "mean_raw_per": 0.010390905390905389,
+      "mean_adapted_per": 0.006402301402301402,
+      "residual_words": [
+        "entonces",
+        "alguien",
+        "estado",
+        "ustedes",
+        "razón",
+        "preguntar",
+        "terminar"
+      ]
+    }
   },
   "tts": {
     "toolkit": "NVIDIA NeMo 2.7.3",
+    "torch": "2.11.0",
+    "platform": "macOS-12.7.4-arm64-arm-64bit",
     "fastpitch": "tts_es_fastpitch_multispeaker (NGC 1.15.0)",
     "vocoder": "tts_es_hifigan_ft_fastpitch_multispeaker (NGC 1.15.0)",
     "speaker_id": 5,
     "sample_rate_hz": 44100,
-    "natural_sentence_demos": 6,
-    "valid_audio_files": 6,
-    "actual_g2p": "DeepSeek NeMo-like IPA",
-    "g2p_comparison_baseline": "eSpeak-NG es-419",
+    "device": "cpu",
+    "ab_pairs": 6,
+    "audio_files": 12,
+    "valid_audio_files": 12,
     "demo_unique_words": 135,
     "demo_espeak_strict_matches": 111,
-    "demo_espeak_strict_accuracy": 0.8222222222,
+    "demo_espeak_strict_agreement_rate": 0.8222222222222222,
+    "demo_espeak_relaxed_matches": 127,
+    "demo_espeak_relaxed_agreement_rate": 0.9407407407407408,
+    "demo_mean_per": 0.029437928326817214,
     "zero_shot_voice_cloning": false
+  },
+  "validation_error_counts": {
+    "raw": {},
+    "final": {}
   }
 }

@@ -47,7 +47,7 @@ def adapt_ipa_for_nemo(value: str, *, reject_unsupported: bool = False) -> IpaAd
             pending_stress.append(char)
         elif char in IPA_VOWELS:
             if pending_stress:
-                stress_moved = bool(rendered and rendered[-1] not in IPA_VOWELS)
+                stress_moved = stress_moved or bool(rendered and rendered[-1] not in IPA_VOWELS)
                 rendered.extend(pending_stress)
                 pending_stress.clear()
             rendered.append(char)

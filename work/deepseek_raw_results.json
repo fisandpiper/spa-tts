@@ -11,7 +11,21 @@
       "deepseek_tn": "cero",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "cero",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-02",
@@ -21,7 +35,21 @@
       "deepseek_tn": "siete",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "siete",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-03",
@@ -31,7 +59,21 @@
       "deepseek_tn": "veintiuno",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "veintiuno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-04",
@@ -41,7 +83,21 @@
       "deepseek_tn": "treinta y uno",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "treinta y uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-05",
@@ -51,7 +107,21 @@
       "deepseek_tn": "noventa y nueve",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "noventa y nueve",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-06",
@@ -61,7 +131,21 @@
       "deepseek_tn": "cien",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "cien",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-07",
@@ -71,7 +155,21 @@
       "deepseek_tn": "ciento uno",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "ciento uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-08",
@@ -81,7 +179,21 @@
       "deepseek_tn": "novecientos noventa y nueve",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "novecientos noventa y nueve",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-09",
@@ -91,7 +203,21 @@
       "deepseek_tn": "mil",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "mil",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-10",
@@ -101,7 +227,21 @@
       "deepseek_tn": "mil doscientos treinta y cuatro",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "mil doscientos treinta y cuatro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-11",
@@ -111,7 +251,21 @@
       "deepseek_tn": "doce mil trescientos cuarenta y cinco",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "doce mil trescientos cuarenta y cinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-12",
@@ -121,7 +275,21 @@
       "deepseek_tn": "un millón",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "un millón",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-13",
@@ -131,7 +299,21 @@
       "deepseek_tn": "dos millones uno",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "dos millones uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-14",
@@ -141,7 +323,21 @@
       "deepseek_tn": "mil millones",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "mil millones",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-15",
@@ -151,7 +347,21 @@
       "deepseek_tn": "un billón",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "un billón",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-16",
@@ -161,7 +371,21 @@
       "deepseek_tn": "menos cuarenta y dos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "menos cuarenta y dos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-17",
@@ -171,7 +395,21 @@
       "deepseek_tn": "más dieciocho",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "más dieciocho",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-18",
@@ -181,7 +419,21 @@
       "deepseek_tn": "tres coma uno cuatro uno seis",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "tres coma uno cuatro uno seis",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-19",
@@ -191,7 +443,21 @@
       "deepseek_tn": "cero punto cero cinco",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "cero punto cero cinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-NUMBERS-20",
@@ -201,7 +467,21 @@
       "deepseek_tn": "código cero cero siete",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "código cero cero siete",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-01",
@@ -211,7 +491,21 @@
       "deepseek_tn": "primero de enero de dos mil veinticinco",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "primero de enero de dos mil veinticinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-02",
@@ -221,7 +515,21 @@
       "deepseek_tn": "veintiocho de febrero de dos mil veinticuatro",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "veintiocho de febrero de dos mil veinticuatro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-03",
@@ -231,7 +539,21 @@
       "deepseek_tn": "veintinueve de febrero de dos mil veinticuatro",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "veintinueve de febrero de dos mil veinticuatro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-04",
@@ -241,7 +563,21 @@
       "deepseek_tn": "treinta y uno de diciembre de mil novecientos noventa y nueve",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "treinta y uno de diciembre de mil novecientos noventa y nueve",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-05",
@@ -251,7 +587,21 @@
       "deepseek_tn": "quince de agosto de dos mil veintiséis",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "quince de agosto de dos mil veintiséis",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-06",
@@ -261,7 +611,21 @@
       "deepseek_tn": "siete de marzo de dos mil veinticinco",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "siete de marzo de dos mil veinticinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-07",
@@ -271,7 +635,21 @@
       "deepseek_tn": "siete de abril de dos mil veintiuno",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "siete de abril de dos mil veintiuno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-08",
@@ -281,7 +659,21 @@
       "deepseek_tn": "tres de abril de dos mil cinco",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "tres de abril de dos mil cinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-09",
@@ -291,7 +683,21 @@
       "deepseek_tn": "primero de mayo de dos mil veinticinco",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "primero de mayo de dos mil veinticinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-10",
@@ -301,7 +707,21 @@
       "deepseek_tn": "doce de enero de dos mil veintiséis",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "doce de enero de dos mil veintiséis",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-11",
@@ -311,7 +731,21 @@
       "deepseek_tn": "año dos mil veinte",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "año dos mil veinte",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-12",
@@ -321,7 +755,21 @@
       "deepseek_tn": "siglo veintiuno",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "siglo veintiuno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-13",
@@ -331,7 +779,21 @@
       "deepseek_tn": "de mil novecientos noventa y ocho a dos mil uno",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "de mil novecientos noventa y ocho a dos mil uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-14",
@@ -341,7 +803,21 @@
       "deepseek_tn": "cinco de septiembre",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "cinco de septiembre",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-15",
@@ -351,7 +827,21 @@
       "deepseek_tn": "lunes seis de octubre de dos mil veinticinco",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "lunes seis de octubre de dos mil veinticinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-16",
@@ -361,7 +851,21 @@
       "deepseek_tn": "veinticuatro de diciembre de dos mil veinticuatro",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "veinticuatro de diciembre de dos mil veinticuatro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-17",
@@ -371,7 +875,21 @@
       "deepseek_tn": "veintinueve de febrero de dos mil veinticuatro",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "veintinueve de febrero de dos mil veinticuatro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-18",
@@ -381,7 +899,21 @@
       "deepseek_tn": "treinta de junio de dos mil veintitrés",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "treinta de junio de dos mil veintitrés",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-19",
@@ -391,7 +923,21 @@
       "deepseek_tn": "dos de enero del dos mil",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "dos de enero del dos mil",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-DATES-20",
@@ -401,7 +947,21 @@
       "deepseek_tn": "once de septiembre de dos mil uno",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "once de septiembre de dos mil uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-01",
@@ -411,7 +971,21 @@
       "deepseek_tn": "medianoche",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "medianoche",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-02",
@@ -421,7 +995,21 @@
       "deepseek_tn": "la una en punto",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "la una en punto",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-03",
@@ -431,7 +1019,21 @@
       "deepseek_tn": "la una y cinco minutos",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "la una y cinco minutos",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-04",
@@ -441,7 +1043,21 @@
       "deepseek_tn": "las siete y treinta minutos",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "las siete y treinta minutos",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-05",
@@ -451,7 +1067,21 @@
       "deepseek_tn": "mediodía",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "mediodía",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-06",
@@ -461,7 +1091,21 @@
       "deepseek_tn": "las doce y treinta minutos de la tarde",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "las doce y treinta minutos de la tarde",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-07",
@@ -471,7 +1115,21 @@
       "deepseek_tn": "las trece cuarenta y cinco horas",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "las trece cuarenta y cinco horas",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-08",
@@ -481,7 +1139,21 @@
       "deepseek_tn": "las veintitrés cincuenta y nueve horas",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "las veintitrés cincuenta y nueve horas",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-09",
@@ -491,7 +1163,21 @@
       "deepseek_tn": "las siete y cinco minutos",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "las siete y cinco minutos",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-10",
@@ -501,7 +1187,21 @@
       "deepseek_tn": "las ocho y treinta minutos",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "las ocho y treinta minutos",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-11",
@@ -511,7 +1211,21 @@
       "deepseek_tn": "las nueve de la mañana",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "las nueve de la mañana",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-12",
@@ -521,7 +1235,21 @@
       "deepseek_tn": "las nueve y quince minutos de la mañana",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "las nueve y quince minutos de la mañana",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-13",
@@ -531,7 +1259,21 @@
       "deepseek_tn": "las cuatro y veinte minutos de la tarde",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "las cuatro y veinte minutos de la tarde",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-14",
@@ -541,7 +1283,21 @@
       "deepseek_tn": "las dieciocho horas",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "las dieciocho horas",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-15",
@@ -551,7 +1307,21 @@
       "deepseek_tn": "las diez horas, treinta minutos y cuarenta y cinco segundos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "las diez horas, treinta minutos y cuarenta y cinco segundos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-16",
@@ -561,7 +1331,21 @@
       "deepseek_tn": "de las catorce horas a las dieciséis horas y treinta minutos",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "de las catorce horas a las dieciséis horas y treinta minutos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-17",
@@ -571,7 +1355,21 @@
       "deepseek_tn": "las ocho horas, en horario de tiempo universal coordinado menos cinco",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "las ocho horas, en horario de tiempo universal coordinado menos cinco",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-18",
@@ -581,7 +1379,21 @@
       "deepseek_tn": "las veinte horas, en horario de tiempo medio de Greenwich más dos",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "las veinte horas, en horario de tiempo medio de Greenwich más dos",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-19",
@@ -591,7 +1403,21 @@
       "deepseek_tn": "medianoche",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "medianoche",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TIMES-20",
@@ -601,7 +1427,21 @@
       "deepseek_tn": "mediodía",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "mediodía",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-01",
@@ -611,7 +1451,21 @@
       "deepseek_tn": "un kilogramo",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "un kilogramo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-02",
@@ -621,7 +1475,21 @@
       "deepseek_tn": "dos kilogramos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "dos kilogramos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-03",
@@ -631,7 +1499,21 @@
       "deepseek_tn": "cero coma cinco kilogramos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cero coma cinco kilogramos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-04",
@@ -641,7 +1523,21 @@
       "deepseek_tn": "un gramo",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "un gramo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-05",
@@ -651,7 +1547,21 @@
       "deepseek_tn": "doscientos cincuenta miligramos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "doscientos cincuenta miligramos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-06",
@@ -661,7 +1571,21 @@
       "deepseek_tn": "uno coma setenta y cinco metros",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "uno coma setenta y cinco metros",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-07",
@@ -671,7 +1595,21 @@
       "deepseek_tn": "doce centímetros",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "doce centímetros",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-08",
@@ -681,7 +1619,21 @@
       "deepseek_tn": "tres milímetros",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "tres milímetros",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-09",
@@ -691,7 +1643,21 @@
       "deepseek_tn": "cinco kilómetros",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "cinco kilómetros",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-10",
@@ -701,7 +1667,21 @@
       "deepseek_tn": "sesenta kilómetros por hora",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "sesenta kilómetros por hora",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-11",
@@ -711,7 +1691,21 @@
       "deepseek_tn": "veinte metros por segundo",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "veinte metros por segundo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-12",
@@ -721,7 +1715,21 @@
       "deepseek_tn": "veinticinco grados Celsius",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "veinticinco grados Celsius",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-13",
@@ -731,7 +1739,21 @@
       "deepseek_tn": "menos cinco grados Celsius",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "menos cinco grados Celsius",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-14",
@@ -741,7 +1763,21 @@
       "deepseek_tn": "trescientos kelvin",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "trescientos kelvin",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-15",
@@ -751,7 +1787,21 @@
       "deepseek_tn": "doscientos veinte voltios",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "doscientos veinte voltios",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-16",
@@ -761,7 +1811,21 @@
       "deepseek_tn": "diez amperios",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "diez amperios",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-17",
@@ -771,7 +1835,21 @@
       "deepseek_tn": "cincuenta hercios",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cincuenta hercios",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-18",
@@ -781,7 +1859,21 @@
       "deepseek_tn": "dos coma cuatro gigahercios",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "dos coma cuatro gigahercios",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-19",
@@ -791,7 +1883,21 @@
       "deepseek_tn": "quinientos megabytes",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "quinientos megabytes",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-UNITS-20",
@@ -801,7 +1907,21 @@
       "deepseek_tn": "diez metros cuadrados",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "diez metros cuadrados",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-01",
@@ -811,7 +1931,21 @@
       "deepseek_tn": "erre te equis cuatro mil noventa",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "erre te equis cuatro mil noventa",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-02",
@@ -821,7 +1955,21 @@
       "deepseek_tn": "a tres veinte",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "a tres veinte",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-03",
@@ -831,7 +1979,21 @@
       "deepseek_tn": "be menos cincuenta y dos",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "be menos cincuenta y dos",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-04",
@@ -841,7 +2003,21 @@
       "deepseek_tn": "eme equis menos cinco",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "eme equis menos cinco",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-05",
@@ -851,7 +2027,21 @@
       "deepseek_tn": "pe ese cinco",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "pe ese cinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-06",
@@ -861,7 +2051,21 @@
       "deepseek_tn": "u ese be ce",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "u ese be ce",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-07",
@@ -871,7 +2075,21 @@
       "deepseek_tn": "wifi seis e",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "wifi seis e",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-08",
@@ -881,7 +2099,21 @@
       "deepseek_tn": "i ese o nueve mil uno dos puntos dos mil quince",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "i ese o nueve mil uno dos puntos dos mil quince",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-09",
@@ -891,7 +2123,21 @@
       "deepseek_tn": "ene uve i de a hache cien",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "ene uve i de a hache cien",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-10",
@@ -901,7 +2147,21 @@
       "deepseek_tn": "galaxy ese veinticuatro",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "galaxy ese veinticuatro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-11",
@@ -911,7 +2171,21 @@
       "deepseek_tn": "thinkpad equis uno",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "thinkpad equis uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-12",
@@ -921,7 +2195,21 @@
       "deepseek_tn": "xiaomi catorce te pro",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "xiaomi catorce te pro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-13",
@@ -931,7 +2219,21 @@
       "deepseek_tn": "a be guion mil doscientos treinta y cuatro guion equis",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "a be guion mil doscientos treinta y cuatro guion equis",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-14",
@@ -941,7 +2243,21 @@
       "deepseek_tn": "ese ene cero cero a siete",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "ese ene cero cero a siete",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-15",
@@ -951,7 +2267,21 @@
       "deepseek_tn": "versión dos punto diez punto tres",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "versión dos punto diez punto tres",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-16",
@@ -961,7 +2291,21 @@
       "deepseek_tn": "píton tres punto doce",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "píton tres punto doce",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-17",
@@ -971,7 +2315,21 @@
       "deepseek_tn": "i pe uve cuatro",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "i pe uve cuatro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-18",
@@ -981,7 +2339,21 @@
       "deepseek_tn": "cinco ge",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cinco ge",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-19",
@@ -991,7 +2363,21 @@
       "deepseek_tn": "cuatro ka",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cuatro ka",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-MODEL_IDS-20",
@@ -1001,7 +2387,21 @@
       "deepseek_tn": "hache de eme i dos punto uno",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "hache de eme i dos punto uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-01",
@@ -1011,7 +2411,21 @@
       "deepseek_tn": "veinte dólares",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "veinte dólares",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-02",
@@ -1021,7 +2435,21 @@
       "deepseek_tn": "veinte dólares estadounidenses",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "veinte dólares estadounidenses",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-03",
@@ -1031,7 +2459,21 @@
       "deepseek_tn": "mil doscientos cincuenta dólares estadounidenses con cincuenta centavos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "mil doscientos cincuenta dólares estadounidenses con cincuenta centavos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-04",
@@ -1041,7 +2483,21 @@
       "deepseek_tn": "mil doscientos cincuenta pesos mexicanos con cincuenta centavos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "mil doscientos cincuenta pesos mexicanos con cincuenta centavos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-05",
@@ -1051,7 +2507,21 @@
       "deepseek_tn": "nueve euros con noventa y nueve céntimos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "nueve euros con noventa y nueve céntimos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-06",
@@ -1061,7 +2531,21 @@
       "deepseek_tn": "mil euros",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "mil euros",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-07",
@@ -1071,7 +2555,21 @@
       "deepseek_tn": "quince libras esterlinas",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "quince libras esterlinas",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-08",
@@ -1081,7 +2579,21 @@
       "deepseek_tn": "quince libras esterlinas con setenta y cinco peniques",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "quince libras esterlinas con setenta y cinco peniques",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-09",
@@ -1091,7 +2603,21 @@
       "deepseek_tn": "quinientos yenes",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "quinientos yenes",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-10",
@@ -1101,7 +2627,21 @@
       "deepseek_tn": "quinientos yenes",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "quinientos yenes",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-11",
@@ -1111,7 +2651,21 @@
       "deepseek_tn": "ochenta y ocho yuanes chinos con ochenta centavos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "ochenta y ocho yuanes chinos con ochenta centavos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-12",
@@ -1121,7 +2675,21 @@
       "deepseek_tn": "diez mil pesos argentinos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "diez mil pesos argentinos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-13",
@@ -1131,7 +2699,21 @@
       "deepseek_tn": "veinticinco mil pesos chilenos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "veinticinco mil pesos chilenos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-14",
@@ -1141,7 +2723,21 @@
       "deepseek_tn": "un millón doscientos treinta y cuatro mil quinientos sesenta y siete pesos colombianos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "un millón doscientos treinta y cuatro mil quinientos sesenta y siete pesos colombianos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-15",
@@ -1151,7 +2747,21 @@
       "deepseek_tn": "cuarenta y nueve soles peruanos con noventa céntimos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "cuarenta y nueve soles peruanos con noventa céntimos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-16",
@@ -1161,7 +2771,21 @@
       "deepseek_tn": "un centavo de dólar estadounidense",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "un centavo de dólar estadounidense",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-17",
@@ -1171,7 +2795,21 @@
       "deepseek_tn": "un dólar estadounidense",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "un dólar estadounidense",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-18",
@@ -1181,7 +2819,21 @@
       "deepseek_tn": "dos dólares estadounidenses con cinco centavos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "dos dólares estadounidenses con cinco centavos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-19",
@@ -1191,7 +2843,21 @@
       "deepseek_tn": "menos doce euros con cincuenta céntimos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "menos doce euros con cincuenta céntimos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-CURRENCY-20",
@@ -1201,7 +2867,21 @@
       "deepseek_tn": "un millón de dólares estadounidenses",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "un millón de dólares estadounidenses",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-01",
@@ -1211,7 +2891,21 @@
       "deepseek_tn": "más cinco dos, cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "más cinco dos, cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-02",
@@ -1221,7 +2915,21 @@
       "deepseek_tn": "más tres cuatro, nueve uno, cuatro dos cero, uno cuatro, siete ocho",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "más tres cuatro, nueve uno, cuatro dos cero, uno cuatro, siete ocho",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-03",
@@ -1231,7 +2939,21 @@
       "deepseek_tn": "más cinco siete, seis cero uno, dos tres cuatro, cinco seis siete ocho",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "más cinco siete, seis cero uno, dos tres cuatro, cinco seis siete ocho",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-04",
@@ -1241,7 +2963,21 @@
       "deepseek_tn": "más cinco cuatro, uno uno, cuatro tres dos uno, nueve ocho siete seis",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "más cinco cuatro, uno uno, cuatro tres dos uno, nueve ocho siete seis",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-05",
@@ -1251,7 +2987,21 @@
       "deepseek_tn": "cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-06",
@@ -1261,7 +3011,21 @@
       "deepseek_tn": "cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-07",
@@ -1271,7 +3035,21 @@
       "deepseek_tn": "cero uno, ocho cero cero, uno dos tres, cuatro cinco seis siete",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "cero uno, ocho cero cero, uno dos tres, cuatro cinco seis siete",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-08",
@@ -1281,7 +3059,21 @@
       "deepseek_tn": "nueve uno uno",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "nueve uno uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-09",
@@ -1291,7 +3083,21 @@
       "deepseek_tn": "uno uno dos",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "uno uno dos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-10",
@@ -1301,7 +3107,21 @@
       "deepseek_tn": "teléfono cinco cinco cinco, cero uno dos tres",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "teléfono cinco cinco cinco, cero uno dos tres",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-11",
@@ -1311,7 +3131,21 @@
       "deepseek_tn": "cinco cinco cinco, cero cero cero, uno uno uno",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cinco cinco cinco, cero cero cero, uno uno uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-12",
@@ -1321,7 +3155,21 @@
       "deepseek_tn": "más uno, tres cero cinco, cinco cinco cinco, cero uno nueve nueve",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "más uno, tres cero cinco, cinco cinco cinco, cero uno nueve nueve",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-13",
@@ -1331,7 +3179,21 @@
       "deepseek_tn": "más cinco uno, uno, seis uno cinco, seis cero cero cero",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "más cinco uno, uno, seis uno cinco, seis cero cero cero",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-14",
@@ -1341,7 +3203,21 @@
       "deepseek_tn": "más cinco seis, dos, dos tres cuatro cinco, seis siete ocho nueve",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "más cinco seis, dos, dos tres cuatro cinco, seis siete ocho nueve",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-15",
@@ -1351,7 +3227,21 @@
       "deepseek_tn": "más cinco ocho, dos uno dos, cinco cinco cinco, cero uno cero uno",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "más cinco ocho, dos uno dos, cinco cinco cinco, cero uno cero uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-16",
@@ -1361,7 +3251,21 @@
       "deepseek_tn": "cinco cinco cinco, cero uno cero cero, extensión dos tres",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "cinco cinco cinco, cero uno cero cero, extensión dos tres",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-17",
@@ -1371,7 +3275,21 @@
       "deepseek_tn": "asterisco seis uno uno",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "asterisco seis uno uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-18",
@@ -1381,7 +3299,21 @@
       "deepseek_tn": "numeral uno dos tres numeral",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "numeral uno dos tres numeral",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-19",
@@ -1391,7 +3323,21 @@
       "deepseek_tn": "cero ocho cero cero, flores",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "cero ocho cero cero, flores",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-TELEPHONE-20",
@@ -1401,7 +3347,21 @@
       "deepseek_tn": "más cinco dos, cinco cinco, cero cero cero cero, cero cero cero cero",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "más cinco dos, cinco cinco, cero cero cero cero, cero cero cero cero",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-01",
@@ -1411,7 +3371,21 @@
       "deepseek_tn": "cero por ciento",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "cero por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-02",
@@ -1421,7 +3395,21 @@
       "deepseek_tn": "uno por ciento",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "uno por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-03",
@@ -1431,7 +3419,21 @@
       "deepseek_tn": "doce por ciento",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "doce por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-04",
@@ -1441,7 +3443,21 @@
       "deepseek_tn": "ciento por ciento",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "ciento por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-05",
@@ -1451,7 +3467,21 @@
       "deepseek_tn": "ciento cincuenta por ciento",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "ciento cincuenta por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-06",
@@ -1461,7 +3491,21 @@
       "deepseek_tn": "cero coma cinco por ciento",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cero coma cinco por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-07",
@@ -1471,7 +3515,21 @@
       "deepseek_tn": "cero punto cero cinco por ciento",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "cero punto cero cinco por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-08",
@@ -1481,7 +3539,21 @@
       "deepseek_tn": "doce coma setenta y cinco por ciento",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "doce coma setenta y cinco por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-09",
@@ -1491,7 +3563,21 @@
       "deepseek_tn": "noventa y nueve coma noventa y nueve por ciento",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "noventa y nueve coma noventa y nueve por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-10",
@@ -1501,7 +3587,21 @@
       "deepseek_tn": "menos tres por ciento",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "menos tres por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-11",
@@ -1511,7 +3611,21 @@
       "deepseek_tn": "más dos coma cinco por ciento",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "más dos coma cinco por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-12",
@@ -1521,7 +3635,21 @@
       "deepseek_tn": "del veinte al treinta por ciento",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "del veinte al treinta por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-13",
@@ -1531,7 +3659,21 @@
       "deepseek_tn": "del veinte por ciento al treinta por ciento",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "del veinte por ciento al treinta por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-14",
@@ -1541,7 +3683,21 @@
       "deepseek_tn": "cinco por mil",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cinco por mil",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-15",
@@ -1551,7 +3707,21 @@
       "deepseek_tn": "cero coma uno por mil",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cero coma uno por mil",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-16",
@@ -1561,7 +3731,21 @@
       "deepseek_tn": "veinticinco puntos porcentuales",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "veinticinco puntos porcentuales",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-17",
@@ -1571,7 +3755,21 @@
       "deepseek_tn": "más uno coma dos puntos porcentuales",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "más uno coma dos puntos porcentuales",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-18",
@@ -1581,7 +3779,21 @@
       "deepseek_tn": "cincuenta por ciento en volumen",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "cincuenta por ciento en volumen",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-19",
@@ -1591,7 +3803,21 @@
       "deepseek_tn": "tres por ciento anual",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "tres por ciento anual",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-PERCENTAGES-20",
@@ -1601,7 +3827,21 @@
       "deepseek_tn": "tasa: siete coma veinticinco por ciento",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "tasa: siete coma veinticinco por ciento",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-01",
@@ -1611,7 +3851,21 @@
       "deepseek_tn": "primero",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "primero",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-02",
@@ -1621,7 +3875,21 @@
       "deepseek_tn": "primera",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "primera",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-03",
@@ -1631,7 +3899,21 @@
       "deepseek_tn": "segundo",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "segundo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-04",
@@ -1641,7 +3923,21 @@
       "deepseek_tn": "tercer piso",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "tercer piso",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-05",
@@ -1651,7 +3947,21 @@
       "deepseek_tn": "cuarta edición",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "cuarta edición",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-06",
@@ -1661,7 +3971,21 @@
       "deepseek_tn": "décimo aniversario",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "décimo aniversario",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-07",
@@ -1671,7 +3995,21 @@
       "deepseek_tn": "undécimo puesto",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "undécimo puesto",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-08",
@@ -1681,7 +4019,21 @@
       "deepseek_tn": "duodécima planta",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "duodécima planta",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-09",
@@ -1691,7 +4043,21 @@
       "deepseek_tn": "vigésimo primer capítulo",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "vigésimo primer capítulo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-10",
@@ -1701,7 +4067,21 @@
       "deepseek_tn": "vigésima segunda reunión",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "vigésima segunda reunión",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-11",
@@ -1711,7 +4091,21 @@
       "deepseek_tn": "trigésimo",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "trigésimo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-12",
@@ -1721,7 +4115,21 @@
       "deepseek_tn": "quincuagésimo",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "quincuagésimo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-13",
@@ -1731,7 +4139,21 @@
       "deepseek_tn": "centésimo",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "centésimo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-14",
@@ -1741,7 +4163,21 @@
       "deepseek_tn": "centésimo primero",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "centésimo primero",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-15",
@@ -1751,7 +4187,21 @@
       "deepseek_tn": "milésimo",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "milésimo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-16",
@@ -1761,7 +4211,21 @@
       "deepseek_tn": "siglo veintiuno",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "siglo veintiuno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-17",
@@ -1771,7 +4235,21 @@
       "deepseek_tn": "Felipe sexto",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "Felipe sexto",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-18",
@@ -1781,7 +4259,21 @@
       "deepseek_tn": "Juan Pablo segundo",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "Juan Pablo segundo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-19",
@@ -1791,7 +4283,21 @@
       "deepseek_tn": "capítulo cuarto",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "capítulo cuarto",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ORDINALS-20",
@@ -1801,7 +4307,21 @@
       "deepseek_tn": "vigésimo quinto congreso",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "vigésimo quinto congreso",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-01",
@@ -1811,7 +4331,21 @@
       "deepseek_tn": "un medio",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "un medio",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-02",
@@ -1821,7 +4355,21 @@
       "deepseek_tn": "tres cuartos",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "tres cuartos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-03",
@@ -1831,7 +4379,21 @@
       "deepseek_tn": "dos tercios",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "dos tercios",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-04",
@@ -1841,7 +4403,21 @@
       "deepseek_tn": "cinco octavos",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cinco octavos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-05",
@@ -1851,7 +4427,21 @@
       "deepseek_tn": "un kilogramo y medio",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "un kilogramo y medio",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-06",
@@ -1861,7 +4451,21 @@
       "deepseek_tn": "cero coma cinco",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "cero coma cinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-07",
@@ -1871,7 +4475,21 @@
       "deepseek_tn": "dieciséis a nueve",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "dieciséis a nueve",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-08",
@@ -1881,7 +4499,21 @@
       "deepseek_tn": "dos más dos es igual a cuatro",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "dos más dos es igual a cuatro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-09",
@@ -1891,7 +4523,21 @@
       "deepseek_tn": "diez menos tres es igual a siete",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "diez menos tres es igual a siete",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-10",
@@ -1901,7 +4547,21 @@
       "deepseek_tn": "tres por cuatro es igual a doce",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "tres por cuatro es igual a doce",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-11",
@@ -1911,7 +4571,21 @@
       "deepseek_tn": "veinte dividido entre cinco es igual a cuatro",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "veinte dividido entre cinco es igual a cuatro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-12",
@@ -1921,7 +4595,21 @@
       "deepseek_tn": "equis al cuadrado",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "equis al cuadrado",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-13",
@@ -1931,7 +4619,21 @@
       "deepseek_tn": "diez al cubo",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "diez al cubo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-14",
@@ -1941,7 +4643,21 @@
       "deepseek_tn": "diez elevado a la sexta potencia",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "diez elevado a la sexta potencia",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-15",
@@ -1951,7 +4667,21 @@
       "deepseek_tn": "raíz cuadrada de nueve es igual a tres",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "raíz cuadrada de nueve es igual a tres",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-16",
@@ -1961,7 +4691,21 @@
       "deepseek_tn": "uno a mil",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "uno a mil",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-17",
@@ -1971,7 +4715,21 @@
       "deepseek_tn": "tres quintos de kilogramo",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "tres quintos de kilogramo",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-18",
@@ -1981,7 +4739,21 @@
       "deepseek_tn": "dos coma cinco sobre diez",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "dos coma cinco sobre diez",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-19",
@@ -1991,7 +4763,21 @@
       "deepseek_tn": "pi es aproximadamente igual a tres coma uno cuatro uno seis",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "pi es aproximadamente igual a tres coma uno cuatro uno seis",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-FRACTIONS_MATH-20",
@@ -2001,7 +4787,21 @@
       "deepseek_tn": "a sobre b",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "a sobre b",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-01",
@@ -2011,7 +4811,21 @@
       "deepseek_tn": "onu",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "onu",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-02",
@@ -2021,7 +4835,21 @@
       "deepseek_tn": "otan",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "otan",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-03",
@@ -2031,7 +4859,21 @@
       "deepseek_tn": "unesco",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "unesco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-04",
@@ -2041,7 +4883,21 @@
       "deepseek_tn": "nasa",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "nasa",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-05",
@@ -2051,7 +4907,21 @@
       "deepseek_tn": "fifa",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "fifa",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-06",
@@ -2061,7 +4931,21 @@
       "deepseek_tn": "de ene i",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "de ene i",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-07",
@@ -2071,7 +4955,21 @@
       "deepseek_tn": "pe de efe",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "pe de efe",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-08",
@@ -2081,7 +4979,21 @@
       "deepseek_tn": "ese eme ese",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "ese eme ese",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-09",
@@ -2091,7 +5003,21 @@
       "deepseek_tn": "ge pe ese",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "ge pe ese",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-10",
@@ -2101,7 +5027,21 @@
       "deepseek_tn": "ce e o",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "ce e o",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-11",
@@ -2111,7 +5051,21 @@
       "deepseek_tn": "Estados Unidos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Estados Unidos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-12",
@@ -2121,7 +5075,21 @@
       "deepseek_tn": "recursos humanos",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "recursos humanos",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-13",
@@ -2131,7 +5099,21 @@
       "deepseek_tn": "sociedad anónima",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "sociedad anónima",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-14",
@@ -2141,7 +5123,21 @@
       "deepseek_tn": "señor",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "señor",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-15",
@@ -2151,7 +5147,21 @@
       "deepseek_tn": "doctora",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "doctora",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-16",
@@ -2161,7 +5171,21 @@
       "deepseek_tn": "página doce",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "página doce",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-17",
@@ -2171,7 +5195,21 @@
       "deepseek_tn": "número cinco",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "número cinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-18",
@@ -2181,7 +5219,21 @@
       "deepseek_tn": "etcétera",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "low"
+      "difficulty": "low",
+      "deepseek_tn_raw": "etcétera",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-19",
@@ -2191,7 +5243,21 @@
       "deepseek_tn": "aproximadamente tres kilómetros",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "aproximadamente tres kilómetros",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ACRONYMS-20",
@@ -2201,7 +5267,21 @@
       "deepseek_tn": "covid diecinueve",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "covid diecinueve",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-01",
@@ -2211,7 +5291,21 @@
       "deepseek_tn": "www punto ejemplo punto com",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "www punto ejemplo punto com",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-02",
@@ -2221,7 +5315,21 @@
       "deepseek_tn": "ejemplo punto com",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "ejemplo punto com",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-03",
@@ -2231,7 +5339,21 @@
       "deepseek_tn": "empresa punto eme equis",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "empresa punto eme equis",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-04",
@@ -2241,7 +5363,21 @@
       "deepseek_tn": "gob punto eme equis",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "gob punto eme equis",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-05",
@@ -2251,7 +5387,21 @@
       "deepseek_tn": "ana arroba ejemplo punto com",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "ana arroba ejemplo punto com",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-06",
@@ -2261,7 +5411,21 @@
       "deepseek_tn": "ana punto perez arroba ejemplo punto com",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "ana punto perez arroba ejemplo punto com",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-07",
@@ -2271,7 +5435,21 @@
       "deepseek_tn": "soporte más ventas arroba empresa punto eme equis",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "soporte más ventas arroba empresa punto eme equis",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-08",
@@ -2281,7 +5459,21 @@
       "deepseek_tn": "a guion bajo b arroba dominio punto o erre ge",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "a guion bajo b arroba dominio punto o erre ge",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-09",
@@ -2291,7 +5483,21 @@
       "deepseek_tn": "info arroba uni punto e de u",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "info arroba uni punto e de u",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-10",
@@ -2301,7 +5507,21 @@
       "deepseek_tn": "hache te te pe ese dos puntos barra barra ejemplo punto com",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "hache te te pe ese dos puntos barra barra ejemplo punto com",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-11",
@@ -2311,7 +5531,21 @@
       "deepseek_tn": "hache te te pe dos puntos barra barra ejemplo punto com",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "hache te te pe dos puntos barra barra ejemplo punto com",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-12",
@@ -2321,7 +5555,21 @@
       "deepseek_tn": "hache te te pe ese dos puntos barra barra ejemplo punto com barra ruta",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "hache te te pe ese dos puntos barra barra ejemplo punto com barra ruta",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-13",
@@ -2331,7 +5579,21 @@
       "deepseek_tn": "ejemplo punto com barra a guion b",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "ejemplo punto com barra a guion b",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-14",
@@ -2341,7 +5603,21 @@
       "deepseek_tn": "ejemplo punto com signo de interrogación cu igual voz",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "ejemplo punto com signo de interrogación cu igual voz",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-15",
@@ -2351,7 +5627,21 @@
       "deepseek_tn": "bit punto ly barra tres a be ce",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "bit punto ly barra tres a be ce",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-16",
@@ -2361,7 +5651,21 @@
       "deepseek_tn": "efe te pe dos puntos barra barra datos punto o erre ge",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "efe te pe dos puntos barra barra datos punto o erre ge",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-17",
@@ -2371,7 +5675,21 @@
       "deepseek_tn": "mailto dos puntos ana arroba ejemplo punto com",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "mailto dos puntos ana arroba ejemplo punto com",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-18",
@@ -2381,7 +5699,21 @@
       "deepseek_tn": "usuario uno dos tres arroba correo punto net",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "usuario uno dos tres arroba correo punto net",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-19",
@@ -2391,7 +5723,21 @@
       "deepseek_tn": "equis punto i griega guion zeta arroba sub punto dominio punto co",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "equis punto i griega guion zeta arroba sub punto dominio punto co",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-URLS_EMAILS-20",
@@ -2401,7 +5747,21 @@
       "deepseek_tn": "uno nueve dos punto cero cero punto dos punto uno",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "uno nueve dos punto cero cero punto dos punto uno",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-01",
@@ -2411,7 +5771,21 @@
       "deepseek_tn": "Avenida Reforma ciento veintitrés",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "Avenida Reforma ciento veintitrés",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-02",
@@ -2421,7 +5795,21 @@
       "deepseek_tn": "Calle cinco, número doce guion treinta y cuatro",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Calle cinco, número doce guion treinta y cuatro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-03",
@@ -2431,7 +5819,21 @@
       "deepseek_tn": "Calle Mayor, ocho",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Calle Mayor, ocho",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-04",
@@ -2441,7 +5843,21 @@
       "deepseek_tn": "Paseo de la Castellana, cuarenta",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Paseo de la Castellana, cuarenta",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-05",
@@ -2451,7 +5867,21 @@
       "deepseek_tn": "Carrera siete, número setenta y dos guion cuarenta y uno",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Carrera siete, número setenta y dos guion cuarenta y uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-06",
@@ -2461,7 +5891,21 @@
       "deepseek_tn": "Kilómetro doce coma cinco",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Kilómetro doce coma cinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-07",
@@ -2471,7 +5915,21 @@
       "deepseek_tn": "Ruta sesenta y seis",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "Ruta sesenta y seis",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-08",
@@ -2481,7 +5939,21 @@
       "deepseek_tn": "A dos, salida quince",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "A dos, salida quince",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-09",
@@ -2491,7 +5963,21 @@
       "deepseek_tn": "N seiscientos cuarenta",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "N seiscientos cuarenta",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-10",
@@ -2501,7 +5987,21 @@
       "deepseek_tn": "Departamento cuatro B",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "Departamento cuatro B",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-11",
@@ -2511,7 +6011,21 @@
       "deepseek_tn": "Piso segundo, puerta A",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "Piso segundo, puerta A",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-12",
@@ -2521,7 +6035,21 @@
       "deepseek_tn": "Torre tres, apartamento mil doscientos cinco",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Torre tres, apartamento mil doscientos cinco",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-13",
@@ -2531,7 +6059,21 @@
       "deepseek_tn": "Código postal cero uno dos tres cuatro",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Código postal cero uno dos tres cuatro",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-14",
@@ -2541,7 +6083,21 @@
       "deepseek_tn": "Código postal uno uno cero uno uno uno",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Código postal uno uno cero uno uno uno",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-15",
@@ -2551,7 +6107,21 @@
       "deepseek_tn": "Manzana siete, lote cero tres",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "Manzana siete, lote cero tres",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-16",
@@ -2561,7 +6131,21 @@
       "deepseek_tn": "Casa diez bis",
       "exact_match": true,
       "needs_context": "no",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "deepseek_tn_raw": "Casa diez bis",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-17",
@@ -2571,7 +6155,21 @@
       "deepseek_tn": "Avenida nueve de Julio mil",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Avenida nueve de Julio mil",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-18",
@@ -2581,7 +6179,21 @@
       "deepseek_tn": "Calle veinte Sur, número cinco guion diez",
       "exact_match": true,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Calle veinte Sur, número cinco guion diez",
+      "raw_exact_match": true,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-19",
@@ -2591,7 +6203,21 @@
       "deepseek_tn": "Bloque dos, tercero D",
       "exact_match": false,
       "needs_context": "yes",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Bloque dos, tercero D",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     },
     {
       "id": "ES-ADDRESSES-20",
@@ -2601,7 +6227,21 @@
       "deepseek_tn": "Latitud diecinueve coma cuatro tres dos seis, longitud menos noventa y nueve coma uno tres tres dos",
       "exact_match": false,
       "needs_context": "no",
-      "difficulty": "high"
+      "difficulty": "high",
+      "deepseek_tn_raw": "Latitud diecinueve coma cuatro tres dos seis, longitud menos noventa y nueve coma uno tres tres dos",
+      "raw_exact_match": false,
+      "raw_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "final_validation": {
+        "valid": true,
+        "severe_errors": [],
+        "warnings": []
+      },
+      "repair_attempted": false,
+      "repaired": false
     }
   ],
   "llm_ipa": {
@@ -2981,5 +6621,15 @@
         "prompt_cache_miss_tokens": 268
       }
     ]
+  },
+  "api_base_url": "https://api.deepseek.com",
+  "tn_prompt_version": "v4-unified",
+  "ipa_prompt_version": "v4-nemo-like",
+  "tn_prompt_sha256": "287ef4253860ccedbd8260039db84a489b2154f55235fb3a023d9b638e666786",
+  "ipa_prompt_sha256": "a3dabd6568a00a1e4614193d75fdf66761841806e200fceaaee6c7159af724c9",
+  "reproducibility": {
+    "published_snapshot_promoted_at_utc": "2026-08-06T13:00:07.716258+00:00",
+    "selection_reason": "Same requested/returned model and identical prompt; retained the better cached run by user decision.",
+    "rerun_record": "outputs/tn_reproducibility_rerun_2026-08-06.json"
   }
 }
