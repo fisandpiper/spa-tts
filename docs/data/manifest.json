@@ -1,0 +1,2047 @@
+{
+  "pipeline": [
+    "raw_text",
+    "regex_hints",
+    "DeepSeek TN",
+    "DeepSeek NeMo-like G2P",
+    "NeMo FastPitch",
+    "NeMo HiFi-GAN",
+    "wav"
+  ],
+  "deepseek_model": "deepseek-v4-flash",
+  "deepseek_usage": {
+    "tn": {
+      "prompt_tokens": 3467,
+      "completion_tokens": 478,
+      "total_tokens": 3945,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3467
+    },
+    "g2p": [
+      {
+        "prompt_tokens": 1536,
+        "completion_tokens": 671,
+        "total_tokens": 2207,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 256
+      },
+      {
+        "prompt_tokens": 1536,
+        "completion_tokens": 646,
+        "total_tokens": 2182,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 256
+      },
+      {
+        "prompt_tokens": 1492,
+        "completion_tokens": 626,
+        "total_tokens": 2118,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 212
+      }
+    ]
+  },
+  "demos": [
+    {
+      "id": "natural_01_date_time_currency_unit",
+      "raw_text": "El 03/04/2025, Marta compró 2,5 kg de café por MXN 1.250,50 y pidió que se lo entregaran a las 13:45.",
+      "regex_hints": [
+        "time",
+        "date",
+        "currency",
+        "unit",
+        "ordinal_or_roman",
+        "math_or_fraction",
+        "version_or_model"
+      ],
+      "tn_es_419": "El tres de abril de dos mil veinticinco, Marta compró dos coma cinco kilogramos de café por mil doscientos cincuenta pesos mexicanos con cincuenta centavos y pidió que se lo entregaran a las trece cuarenta y cinco horas.",
+      "g2p_engine": "DeepSeek v4-nemo-like, NeMo-like es-419 IPA",
+      "g2p_comparison_baseline": "eSpeak-NG via phonemizer, voice es-419",
+      "g2p_words": [
+        {
+          "word": "El",
+          "deepseek_raw_ipa": "ˈel",
+          "deepseek_nemo_ipa": "ˈel",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈel",
+          "strict_match": true
+        },
+        {
+          "word": "tres",
+          "deepseek_raw_ipa": "tɾˈes",
+          "deepseek_nemo_ipa": "tɾˈes",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "tɾˈes",
+          "strict_match": true
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "abril",
+          "deepseek_raw_ipa": "aβɾˈil",
+          "deepseek_nemo_ipa": "aβɾˈil",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "aβɾˈil",
+          "strict_match": true
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "dos",
+          "deepseek_raw_ipa": "dˈos",
+          "deepseek_nemo_ipa": "dˈos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈos",
+          "strict_match": true
+        },
+        {
+          "word": "mil",
+          "deepseek_raw_ipa": "mˈil",
+          "deepseek_nemo_ipa": "mˈil",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mˈil",
+          "strict_match": true
+        },
+        {
+          "word": "veinticinco",
+          "deepseek_raw_ipa": "bˌejntisˈinko",
+          "deepseek_nemo_ipa": "bˌejntisˈinko",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "bˌeɪntisˈinko",
+          "strict_match": false
+        },
+        {
+          "word": "Marta",
+          "deepseek_raw_ipa": "mˈaɾta",
+          "deepseek_nemo_ipa": "mˈaɾta",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mˈaɾta",
+          "strict_match": true
+        },
+        {
+          "word": "compró",
+          "deepseek_raw_ipa": "kompɾˈo",
+          "deepseek_nemo_ipa": "kompɾˈo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kompɾˈo",
+          "strict_match": true
+        },
+        {
+          "word": "dos",
+          "deepseek_raw_ipa": "dˈos",
+          "deepseek_nemo_ipa": "dˈos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈos",
+          "strict_match": true
+        },
+        {
+          "word": "coma",
+          "deepseek_raw_ipa": "kˈoma",
+          "deepseek_nemo_ipa": "kˈoma",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kˈoma",
+          "strict_match": true
+        },
+        {
+          "word": "cinco",
+          "deepseek_raw_ipa": "sˈinko",
+          "deepseek_nemo_ipa": "sˈinko",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈinko",
+          "strict_match": true
+        },
+        {
+          "word": "kilogramos",
+          "deepseek_raw_ipa": "kilˌoɣɾˈamos",
+          "deepseek_nemo_ipa": "kilˌoɣɾˈamos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kˌiloɣɾˈamos",
+          "strict_match": false
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "café",
+          "deepseek_raw_ipa": "kafˈe",
+          "deepseek_nemo_ipa": "kafˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kafˈe",
+          "strict_match": true
+        },
+        {
+          "word": "por",
+          "deepseek_raw_ipa": "pˈoɾ",
+          "deepseek_nemo_ipa": "pˈoɾ",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "pˈoɾ",
+          "strict_match": true
+        },
+        {
+          "word": "mil",
+          "deepseek_raw_ipa": "mˈil",
+          "deepseek_nemo_ipa": "mˈil",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mˈil",
+          "strict_match": true
+        },
+        {
+          "word": "doscientos",
+          "deepseek_raw_ipa": "dˌosθjˈentos",
+          "deepseek_nemo_ipa": "dˌossjˈentos",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "dosjˈɛntos",
+          "strict_match": false
+        },
+        {
+          "word": "cincuenta",
+          "deepseek_raw_ipa": "sinkwˈɛnta",
+          "deepseek_nemo_ipa": "sinkwˈɛnta",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sinkwˈɛnta",
+          "strict_match": true
+        },
+        {
+          "word": "pesos",
+          "deepseek_raw_ipa": "pˈesos",
+          "deepseek_nemo_ipa": "pˈesos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "pˈesos",
+          "strict_match": true
+        },
+        {
+          "word": "mexicanos",
+          "deepseek_raw_ipa": "mˌexikˈanos",
+          "deepseek_nemo_ipa": "mˌexikˈanos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mˌexikˈanos",
+          "strict_match": true
+        },
+        {
+          "word": "con",
+          "deepseek_raw_ipa": "kˈon",
+          "deepseek_nemo_ipa": "kˈon",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kˈon",
+          "strict_match": true
+        },
+        {
+          "word": "cincuenta",
+          "deepseek_raw_ipa": "sinkwˈɛnta",
+          "deepseek_nemo_ipa": "sinkwˈɛnta",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sinkwˈɛnta",
+          "strict_match": true
+        },
+        {
+          "word": "centavos",
+          "deepseek_raw_ipa": "sˌentˈaβos",
+          "deepseek_nemo_ipa": "sˌentˈaβos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sentˈaβos",
+          "strict_match": false
+        },
+        {
+          "word": "y",
+          "deepseek_raw_ipa": "i",
+          "deepseek_nemo_ipa": "i",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "i",
+          "strict_match": true
+        },
+        {
+          "word": "pidió",
+          "deepseek_raw_ipa": "piðjˈo",
+          "deepseek_nemo_ipa": "piðjˈo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "piðjˈo",
+          "strict_match": true
+        },
+        {
+          "word": "que",
+          "deepseek_raw_ipa": "kˈe",
+          "deepseek_nemo_ipa": "kˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kˈe",
+          "strict_match": true
+        },
+        {
+          "word": "se",
+          "deepseek_raw_ipa": "sˈe",
+          "deepseek_nemo_ipa": "sˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈe",
+          "strict_match": true
+        },
+        {
+          "word": "lo",
+          "deepseek_raw_ipa": "lˈo",
+          "deepseek_nemo_ipa": "lˈo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈo",
+          "strict_match": true
+        },
+        {
+          "word": "entregaran",
+          "deepseek_raw_ipa": "ˌentɾeɣˈaɾan",
+          "deepseek_nemo_ipa": "ˌentɾeɣˈaɾan",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˌentɾeɣˈaɾan",
+          "strict_match": true
+        },
+        {
+          "word": "a",
+          "deepseek_raw_ipa": "a",
+          "deepseek_nemo_ipa": "a",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈa",
+          "strict_match": false
+        },
+        {
+          "word": "las",
+          "deepseek_raw_ipa": "lˈas",
+          "deepseek_nemo_ipa": "lˈas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈas",
+          "strict_match": true
+        },
+        {
+          "word": "trece",
+          "deepseek_raw_ipa": "tɾˈese",
+          "deepseek_nemo_ipa": "tɾˈese",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "tɾˈese",
+          "strict_match": true
+        },
+        {
+          "word": "cuarenta",
+          "deepseek_raw_ipa": "kwaɾˈɛnta",
+          "deepseek_nemo_ipa": "kwaɾˈɛnta",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kwaɾˈɛnta",
+          "strict_match": true
+        },
+        {
+          "word": "y",
+          "deepseek_raw_ipa": "i",
+          "deepseek_nemo_ipa": "i",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "i",
+          "strict_match": true
+        },
+        {
+          "word": "cinco",
+          "deepseek_raw_ipa": "sˈinko",
+          "deepseek_nemo_ipa": "sˈinko",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈinko",
+          "strict_match": true
+        },
+        {
+          "word": "horas",
+          "deepseek_raw_ipa": "ˈoɾas",
+          "deepseek_nemo_ipa": "ˈoɾas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈoɾas",
+          "strict_match": true
+        }
+      ],
+      "nemo_ipa_input": "|ˈ e l| |t ɾ ˈ e s| |d ˈ e| |a β ɾ ˈ i l| |d ˈ e| |d ˈ o s| |m ˈ i l| |b ˌ e j n t i s ˈ i n k o|, |m ˈ a ɾ t a| |k o m p ɾ ˈ o| |d ˈ o s| |k ˈ o m a| |s ˈ i n k o| |k i l ˌ o ɣ ɾ ˈ a m o s| |d ˈ e| |k a f ˈ e| |p ˈ o ɾ| |m ˈ i l| |d ˌ o s s j ˈ e n t o s| |s i n k w ˈ ɛ n t a| |p ˈ e s o s| |m ˌ e x i k ˈ a n o s| |k ˈ o n| |s i n k w ˈ ɛ n t a| |s ˌ e n t ˈ a β o s| |i| |p i ð j ˈ o| |k ˈ e| |s ˈ e| |l ˈ o| |ˌ e n t ɾ e ɣ ˈ a ɾ a n| |a| |l ˈ a s| |t ɾ ˈ e s e| |k w a ɾ ˈ ɛ n t a| |i| |s ˈ i n k o| |ˈ o ɾ a s|.",
+      "wav": "/Users/bilibili/Documents/Codex/2026-08-05/new-chat/outputs/nemo_demos_natural/natural_01_date_time_currency_unit.wav",
+      "speaker_id": 5,
+      "sample_rate_hz": 44100,
+      "duration_seconds": 11.204,
+      "samples": 494080,
+      "peak": 0.959467,
+      "rms": 0.144153,
+      "audio_valid": true
+    },
+    {
+      "id": "natural_02_phone_extension",
+      "raw_text": "Si necesitas confirmar la reserva, llama al +52 55 0070 1234 ext. 23 antes de las 12:00 p. m.; después de esa hora, la oficina estará cerrada.",
+      "regex_hints": [
+        "telephone_or_service_code",
+        "time",
+        "ordinal_or_roman",
+        "version_or_model"
+      ],
+      "tn_es_419": "Si necesitas confirmar la reserva, llama al número más cinco dos, cinco cinco, cero cero siete cero, uno dos tres cuatro, extensión dos tres antes de las doce del mediodía; después de esa hora, la oficina estará cerrada.",
+      "g2p_engine": "DeepSeek v4-nemo-like, NeMo-like es-419 IPA",
+      "g2p_comparison_baseline": "eSpeak-NG via phonemizer, voice es-419",
+      "g2p_words": [
+        {
+          "word": "Si",
+          "deepseek_raw_ipa": "sˈi",
+          "deepseek_nemo_ipa": "sˈi",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈi",
+          "strict_match": true
+        },
+        {
+          "word": "necesitas",
+          "deepseek_raw_ipa": "nˌesesˈitas",
+          "deepseek_nemo_ipa": "nˌesesˈitas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "nˌesesˈitas",
+          "strict_match": true
+        },
+        {
+          "word": "confirmar",
+          "deepseek_raw_ipa": "kˌonfiɾmˈaɾ",
+          "deepseek_nemo_ipa": "kˌonfiɾmˈaɾ",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kˌonfiɾmˈaɾ",
+          "strict_match": true
+        },
+        {
+          "word": "la",
+          "deepseek_raw_ipa": "lˈa",
+          "deepseek_nemo_ipa": "lˈa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈa",
+          "strict_match": true
+        },
+        {
+          "word": "reserva",
+          "deepseek_raw_ipa": "rˌeseɾˈβa",
+          "deepseek_nemo_ipa": "rˌeseɾβˈa",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "resˈeɾβa",
+          "strict_match": false
+        },
+        {
+          "word": "llama",
+          "deepseek_raw_ipa": "ʝˈama",
+          "deepseek_nemo_ipa": "ʝˈama",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ʝˈama",
+          "strict_match": true
+        },
+        {
+          "word": "al",
+          "deepseek_raw_ipa": "ˈal",
+          "deepseek_nemo_ipa": "ˈal",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈal",
+          "strict_match": true
+        },
+        {
+          "word": "número",
+          "deepseek_raw_ipa": "nˈumeɾo",
+          "deepseek_nemo_ipa": "nˈumeɾo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "nˈumeɾo",
+          "strict_match": true
+        },
+        {
+          "word": "más",
+          "deepseek_raw_ipa": "mˈas",
+          "deepseek_nemo_ipa": "mˈas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mˈas",
+          "strict_match": true
+        },
+        {
+          "word": "cinco",
+          "deepseek_raw_ipa": "sˈinko",
+          "deepseek_nemo_ipa": "sˈinko",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈinko",
+          "strict_match": true
+        },
+        {
+          "word": "dos",
+          "deepseek_raw_ipa": "dˈos",
+          "deepseek_nemo_ipa": "dˈos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈos",
+          "strict_match": true
+        },
+        {
+          "word": "cinco",
+          "deepseek_raw_ipa": "sˈinko",
+          "deepseek_nemo_ipa": "sˈinko",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈinko",
+          "strict_match": true
+        },
+        {
+          "word": "cinco",
+          "deepseek_raw_ipa": "sˈinko",
+          "deepseek_nemo_ipa": "sˈinko",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈinko",
+          "strict_match": true
+        },
+        {
+          "word": "cero",
+          "deepseek_raw_ipa": "sˈeɾo",
+          "deepseek_nemo_ipa": "sˈeɾo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈeɾo",
+          "strict_match": true
+        },
+        {
+          "word": "cero",
+          "deepseek_raw_ipa": "sˈeɾo",
+          "deepseek_nemo_ipa": "sˈeɾo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈeɾo",
+          "strict_match": true
+        },
+        {
+          "word": "siete",
+          "deepseek_raw_ipa": "sjˈete",
+          "deepseek_nemo_ipa": "sjˈete",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sjˈete",
+          "strict_match": true
+        },
+        {
+          "word": "cero",
+          "deepseek_raw_ipa": "sˈeɾo",
+          "deepseek_nemo_ipa": "sˈeɾo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈeɾo",
+          "strict_match": true
+        },
+        {
+          "word": "uno",
+          "deepseek_raw_ipa": "ˈuno",
+          "deepseek_nemo_ipa": "ˈuno",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈuno",
+          "strict_match": true
+        },
+        {
+          "word": "dos",
+          "deepseek_raw_ipa": "dˈos",
+          "deepseek_nemo_ipa": "dˈos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈos",
+          "strict_match": true
+        },
+        {
+          "word": "tres",
+          "deepseek_raw_ipa": "tɾˈes",
+          "deepseek_nemo_ipa": "tɾˈes",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "tɾˈes",
+          "strict_match": true
+        },
+        {
+          "word": "cuatro",
+          "deepseek_raw_ipa": "kwˈatɾo",
+          "deepseek_nemo_ipa": "kwˈatɾo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kwˈatɾo",
+          "strict_match": true
+        },
+        {
+          "word": "extensión",
+          "deepseek_raw_ipa": "ˌekstensjˈon",
+          "deepseek_nemo_ipa": "ˌekstensjˈon",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˌekstensjˈon",
+          "strict_match": true
+        },
+        {
+          "word": "dos",
+          "deepseek_raw_ipa": "dˈos",
+          "deepseek_nemo_ipa": "dˈos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈos",
+          "strict_match": true
+        },
+        {
+          "word": "tres",
+          "deepseek_raw_ipa": "tɾˈes",
+          "deepseek_nemo_ipa": "tɾˈes",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "tɾˈes",
+          "strict_match": true
+        },
+        {
+          "word": "antes",
+          "deepseek_raw_ipa": "ˈantes",
+          "deepseek_nemo_ipa": "ˈantes",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈantes",
+          "strict_match": true
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "las",
+          "deepseek_raw_ipa": "lˈas",
+          "deepseek_nemo_ipa": "lˈas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈas",
+          "strict_match": true
+        },
+        {
+          "word": "doce",
+          "deepseek_raw_ipa": "dˈose",
+          "deepseek_nemo_ipa": "dˈose",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈose",
+          "strict_match": true
+        },
+        {
+          "word": "del",
+          "deepseek_raw_ipa": "dˈel",
+          "deepseek_nemo_ipa": "dˈel",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈel",
+          "strict_match": true
+        },
+        {
+          "word": "mediodía",
+          "deepseek_raw_ipa": "mˌeðjoðˈia",
+          "deepseek_nemo_ipa": "mˌeðjoðˈia",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mˌeðjoðˈia",
+          "strict_match": true
+        },
+        {
+          "word": "después",
+          "deepseek_raw_ipa": "dˌespwˈes",
+          "deepseek_nemo_ipa": "dˌespwˈes",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "despwˈes",
+          "strict_match": false
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "esa",
+          "deepseek_raw_ipa": "ˈesa",
+          "deepseek_nemo_ipa": "ˈesa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈesa",
+          "strict_match": true
+        },
+        {
+          "word": "hora",
+          "deepseek_raw_ipa": "ˈoɾa",
+          "deepseek_nemo_ipa": "ˈoɾa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈoɾa",
+          "strict_match": true
+        },
+        {
+          "word": "la",
+          "deepseek_raw_ipa": "lˈa",
+          "deepseek_nemo_ipa": "lˈa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈa",
+          "strict_match": true
+        },
+        {
+          "word": "oficina",
+          "deepseek_raw_ipa": "ˌofisˈina",
+          "deepseek_nemo_ipa": "ˌofisˈina",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˌofisˈina",
+          "strict_match": true
+        },
+        {
+          "word": "estará",
+          "deepseek_raw_ipa": "ˌestaɾˈa",
+          "deepseek_nemo_ipa": "ˌestaɾˈa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˌestaɾˈa",
+          "strict_match": true
+        },
+        {
+          "word": "cerrada",
+          "deepseek_raw_ipa": "seˈraða",
+          "deepseek_nemo_ipa": "serˈaða",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "serˈaða",
+          "strict_match": true
+        }
+      ],
+      "nemo_ipa_input": "|s ˈ i| |n ˌ e s e s ˈ i t a s| |k ˌ o n f i ɾ m ˈ a ɾ| |l ˈ a| |r ˌ e s e ɾ β ˈ a|, |ʝ ˈ a m a| |ˈ a l| |n ˈ u m e ɾ o| |m ˈ a s| |s ˈ i n k o| |d ˈ o s|, |s ˈ i n k o| |s ˈ i n k o|, |s ˈ e ɾ o| |s ˈ e ɾ o| |s j ˈ e t e| |s ˈ e ɾ o|, |ˈ u n o| |d ˈ o s| |t ɾ ˈ e s| |k w ˈ a t ɾ o|, |ˌ e k s t e n s j ˈ o n| |d ˈ o s| |t ɾ ˈ e s| |ˈ a n t e s| |d ˈ e| |l ˈ a s| |d ˈ o s e| |d ˈ e l| |m ˌ e ð j o ð ˈ i a|; |d ˌ e s p w ˈ e s| |d ˈ e| |ˈ e s a| |ˈ o ɾ a|, |l ˈ a| |ˌ o f i s ˈ i n a| |ˌ e s t a ɾ ˈ a| |s e r ˈ a ð a|.",
+      "wav": "/Users/bilibili/Documents/Codex/2026-08-05/new-chat/outputs/nemo_demos_natural/natural_02_phone_extension.wav",
+      "speaker_id": 5,
+      "sample_rate_hz": 44100,
+      "duration_seconds": 12.074,
+      "samples": 532480,
+      "peak": 0.967127,
+      "rms": 0.135796,
+      "audio_valid": true
+    },
+    {
+      "id": "natural_03_version_model_unit",
+      "raw_text": "Para mejorar el rendimiento del estudio, Ana instaló la versión v2.10.3 en un equipo con RTX 4090, 16 GB de memoria y conexión Wi-Fi 6E.",
+      "regex_hints": [
+        "unit",
+        "ordinal_or_roman",
+        "version_or_model"
+      ],
+      "tn_es_419": "Para mejorar el rendimiento del estudio, Ana instaló la versión dos punto diez punto tres en un equipo con erre te equis cuatro mil noventa, dieciséis gigabytes de memoria y conexión wifi seis e.",
+      "g2p_engine": "DeepSeek v4-nemo-like, NeMo-like es-419 IPA",
+      "g2p_comparison_baseline": "eSpeak-NG via phonemizer, voice es-419",
+      "g2p_words": [
+        {
+          "word": "Para",
+          "deepseek_raw_ipa": "ˈpaɾa",
+          "deepseek_nemo_ipa": "pˈaɾa",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "pˈaɾa",
+          "strict_match": true
+        },
+        {
+          "word": "mejorar",
+          "deepseek_raw_ipa": "ˌmexoɾˈaɾ",
+          "deepseek_nemo_ipa": "mˌexoɾˈaɾ",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "mˌexoɾˈaɾ",
+          "strict_match": true
+        },
+        {
+          "word": "el",
+          "deepseek_raw_ipa": "ˈel",
+          "deepseek_nemo_ipa": "ˈel",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈel",
+          "strict_match": true
+        },
+        {
+          "word": "rendimiento",
+          "deepseek_raw_ipa": "ˌrendimˈjento",
+          "deepseek_nemo_ipa": "rˌendimjˈento",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "rˌendimjˈɛnto",
+          "strict_match": false
+        },
+        {
+          "word": "del",
+          "deepseek_raw_ipa": "dˈel",
+          "deepseek_nemo_ipa": "dˈel",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈel",
+          "strict_match": true
+        },
+        {
+          "word": "estudio",
+          "deepseek_raw_ipa": "ˌestˈuðjo",
+          "deepseek_nemo_ipa": "ˌestˈuðjo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "estˈuðjo",
+          "strict_match": false
+        },
+        {
+          "word": "Ana",
+          "deepseek_raw_ipa": "ˈana",
+          "deepseek_nemo_ipa": "ˈana",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈana",
+          "strict_match": true
+        },
+        {
+          "word": "instaló",
+          "deepseek_raw_ipa": "ˌinstalˈo",
+          "deepseek_nemo_ipa": "ˌinstalˈo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˌinstalˈo",
+          "strict_match": true
+        },
+        {
+          "word": "la",
+          "deepseek_raw_ipa": "lˈa",
+          "deepseek_nemo_ipa": "lˈa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈa",
+          "strict_match": true
+        },
+        {
+          "word": "versión",
+          "deepseek_raw_ipa": "beɾsˈjon",
+          "deepseek_nemo_ipa": "beɾsjˈon",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "beɾsjˈon",
+          "strict_match": true
+        },
+        {
+          "word": "dos",
+          "deepseek_raw_ipa": "dˈos",
+          "deepseek_nemo_ipa": "dˈos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈos",
+          "strict_match": true
+        },
+        {
+          "word": "punto",
+          "deepseek_raw_ipa": "ˈpunto",
+          "deepseek_nemo_ipa": "pˈunto",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "pˈunto",
+          "strict_match": true
+        },
+        {
+          "word": "diez",
+          "deepseek_raw_ipa": "dˈjes",
+          "deepseek_nemo_ipa": "djˈes",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "djˈes",
+          "strict_match": true
+        },
+        {
+          "word": "punto",
+          "deepseek_raw_ipa": "ˈpunto",
+          "deepseek_nemo_ipa": "pˈunto",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "pˈunto",
+          "strict_match": true
+        },
+        {
+          "word": "tres",
+          "deepseek_raw_ipa": "tɾˈes",
+          "deepseek_nemo_ipa": "tɾˈes",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "tɾˈes",
+          "strict_match": true
+        },
+        {
+          "word": "en",
+          "deepseek_raw_ipa": "ˈen",
+          "deepseek_nemo_ipa": "ˈen",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈen",
+          "strict_match": true
+        },
+        {
+          "word": "un",
+          "deepseek_raw_ipa": "ˈun",
+          "deepseek_nemo_ipa": "ˈun",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈun",
+          "strict_match": true
+        },
+        {
+          "word": "equipo",
+          "deepseek_raw_ipa": "eˈkipo",
+          "deepseek_nemo_ipa": "ekˈipo",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "ekˈipo",
+          "strict_match": true
+        },
+        {
+          "word": "con",
+          "deepseek_raw_ipa": "kˈon",
+          "deepseek_nemo_ipa": "kˈon",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kˈon",
+          "strict_match": true
+        },
+        {
+          "word": "erre",
+          "deepseek_raw_ipa": "ˈere",
+          "deepseek_nemo_ipa": "ˈere",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈere",
+          "strict_match": true
+        },
+        {
+          "word": "te",
+          "deepseek_raw_ipa": "tˈe",
+          "deepseek_nemo_ipa": "tˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "tˈe",
+          "strict_match": true
+        },
+        {
+          "word": "equis",
+          "deepseek_raw_ipa": "ˈekis",
+          "deepseek_nemo_ipa": "ˈekis",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈekis",
+          "strict_match": true
+        },
+        {
+          "word": "cuatro",
+          "deepseek_raw_ipa": "kwˈatɾo",
+          "deepseek_nemo_ipa": "kwˈatɾo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kwˈatɾo",
+          "strict_match": true
+        },
+        {
+          "word": "mil",
+          "deepseek_raw_ipa": "mˈil",
+          "deepseek_nemo_ipa": "mˈil",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mˈil",
+          "strict_match": true
+        },
+        {
+          "word": "noventa",
+          "deepseek_raw_ipa": "noˈβenta",
+          "deepseek_nemo_ipa": "noβˈenta",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "noβˈɛnta",
+          "strict_match": false
+        },
+        {
+          "word": "dieciséis",
+          "deepseek_raw_ipa": "ˌdjesisˈeis",
+          "deepseek_nemo_ipa": "djˌesisˈeis",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "djˌesisˈeis",
+          "strict_match": true
+        },
+        {
+          "word": "gigabytes",
+          "deepseek_raw_ipa": "xiɣaˈβites",
+          "deepseek_nemo_ipa": "xiɣaβˈites",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "xˌiɣaβˈites",
+          "strict_match": false
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "memoria",
+          "deepseek_raw_ipa": "meˈmoɾja",
+          "deepseek_nemo_ipa": "memˈoɾja",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "memˈoɾja",
+          "strict_match": true
+        },
+        {
+          "word": "y",
+          "deepseek_raw_ipa": "i",
+          "deepseek_nemo_ipa": "i",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "i",
+          "strict_match": true
+        },
+        {
+          "word": "conexión",
+          "deepseek_raw_ipa": "ˌkoneksˈjon",
+          "deepseek_nemo_ipa": "kˌoneksjˈon",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "kˌoneksjˈon",
+          "strict_match": true
+        },
+        {
+          "word": "wifi",
+          "deepseek_raw_ipa": "ˈwifi",
+          "deepseek_nemo_ipa": "wˈifi",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "wˈifi",
+          "strict_match": true
+        },
+        {
+          "word": "seis",
+          "deepseek_raw_ipa": "ˈseis",
+          "deepseek_nemo_ipa": "sˈeis",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "sˈeɪs",
+          "strict_match": false
+        },
+        {
+          "word": "e",
+          "deepseek_raw_ipa": "ˈe",
+          "deepseek_nemo_ipa": "ˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈe",
+          "strict_match": true
+        }
+      ],
+      "nemo_ipa_input": "|p ˈ a ɾ a| |m ˌ e x o ɾ ˈ a ɾ| |ˈ e l| |r ˌ e n d i m j ˈ e n t o| |d ˈ e l| |ˌ e s t ˈ u ð j o|, |ˈ a n a| |ˌ i n s t a l ˈ o| |l ˈ a| |b e ɾ s j ˈ o n| |d ˈ o s| |p ˈ u n t o| |d j ˈ e s| |p ˈ u n t o| |t ɾ ˈ e s| |ˈ e n| |ˈ u n| |e k ˈ i p o| |k ˈ o n| |ˈ e r e| |t ˈ e| |ˈ e k i s| |k w ˈ a t ɾ o| |m ˈ i l| |n o β ˈ e n t a|, |d j ˌ e s i s ˈ e i s| |x i ɣ a β ˈ i t e s| |d ˈ e| |m e m ˈ o ɾ j a| |i| |k ˌ o n e k s j ˈ o n| |w ˈ i f i| |s ˈ e i s| |ˈ e|.",
+      "wav": "/Users/bilibili/Documents/Codex/2026-08-05/new-chat/outputs/nemo_demos_natural/natural_03_version_model_unit.wav",
+      "speaker_id": 5,
+      "sample_rate_hz": 44100,
+      "duration_seconds": 10.182,
+      "samples": 449024,
+      "peak": 0.979309,
+      "rms": 0.154067,
+      "audio_valid": true
+    },
+    {
+      "id": "natural_04_url_email",
+      "raw_text": "Si quieres escuchar el informe completo, visita https://ejemplo.com/ruta?q=voz; si la página no responde, escribe a soporte+ventas@empresa.mx.",
+      "regex_hints": [
+        "url_or_email",
+        "unit",
+        "ordinal_or_roman",
+        "math_or_fraction"
+      ],
+      "tn_es_419": "Si quieres escuchar el informe completo, visita hache te te pe ese dos puntos barra barra ejemplo punto com barra ruta signo de interrogación cu igual voz; si la página no responde, escribe a soporte más ventas arroba empresa punto eme equis.",
+      "g2p_engine": "DeepSeek v4-nemo-like, NeMo-like es-419 IPA",
+      "g2p_comparison_baseline": "eSpeak-NG via phonemizer, voice es-419",
+      "g2p_words": [
+        {
+          "word": "Si",
+          "deepseek_raw_ipa": "sˈi",
+          "deepseek_nemo_ipa": "sˈi",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈi",
+          "strict_match": true
+        },
+        {
+          "word": "quieres",
+          "deepseek_raw_ipa": "kˈjeɾes",
+          "deepseek_nemo_ipa": "kjˈeɾes",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "kjˈeɾes",
+          "strict_match": true
+        },
+        {
+          "word": "escuchar",
+          "deepseek_raw_ipa": "ˌeskutʃˈaɾ",
+          "deepseek_nemo_ipa": "ˌeskutʃˈaɾ",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˌeskutʃˈaɾ",
+          "strict_match": true
+        },
+        {
+          "word": "el",
+          "deepseek_raw_ipa": "ˈel",
+          "deepseek_nemo_ipa": "ˈel",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈel",
+          "strict_match": true
+        },
+        {
+          "word": "informe",
+          "deepseek_raw_ipa": "ˌinfˈoɾme",
+          "deepseek_nemo_ipa": "ˌinfˈoɾme",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "infˈoɾme",
+          "strict_match": false
+        },
+        {
+          "word": "completo",
+          "deepseek_raw_ipa": "komplˈeto",
+          "deepseek_nemo_ipa": "komplˈeto",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "komplˈeto",
+          "strict_match": true
+        },
+        {
+          "word": "visita",
+          "deepseek_raw_ipa": "biˈsita",
+          "deepseek_nemo_ipa": "bisˈita",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "bisˈita",
+          "strict_match": true
+        },
+        {
+          "word": "hache",
+          "deepseek_raw_ipa": "ˈatʃe",
+          "deepseek_nemo_ipa": "ˈatʃe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈatʃe",
+          "strict_match": true
+        },
+        {
+          "word": "te",
+          "deepseek_raw_ipa": "tˈe",
+          "deepseek_nemo_ipa": "tˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "tˈe",
+          "strict_match": true
+        },
+        {
+          "word": "te",
+          "deepseek_raw_ipa": "tˈe",
+          "deepseek_nemo_ipa": "tˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "tˈe",
+          "strict_match": true
+        },
+        {
+          "word": "pe",
+          "deepseek_raw_ipa": "pˈe",
+          "deepseek_nemo_ipa": "pˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "pˈe",
+          "strict_match": true
+        },
+        {
+          "word": "ese",
+          "deepseek_raw_ipa": "ˈese",
+          "deepseek_nemo_ipa": "ˈese",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈese",
+          "strict_match": true
+        },
+        {
+          "word": "dos",
+          "deepseek_raw_ipa": "dˈos",
+          "deepseek_nemo_ipa": "dˈos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈos",
+          "strict_match": true
+        },
+        {
+          "word": "puntos",
+          "deepseek_raw_ipa": "ˈpuntos",
+          "deepseek_nemo_ipa": "pˈuntos",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "pˈuntos",
+          "strict_match": true
+        },
+        {
+          "word": "barra",
+          "deepseek_raw_ipa": "ˈbara",
+          "deepseek_nemo_ipa": "bˈara",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "bˈara",
+          "strict_match": true
+        },
+        {
+          "word": "barra",
+          "deepseek_raw_ipa": "ˈbara",
+          "deepseek_nemo_ipa": "bˈara",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "bˈara",
+          "strict_match": true
+        },
+        {
+          "word": "ejemplo",
+          "deepseek_raw_ipa": "eˈxemplo",
+          "deepseek_nemo_ipa": "exˈemplo",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "exˈemplo",
+          "strict_match": true
+        },
+        {
+          "word": "punto",
+          "deepseek_raw_ipa": "ˈpunto",
+          "deepseek_nemo_ipa": "pˈunto",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "pˈunto",
+          "strict_match": true
+        },
+        {
+          "word": "com",
+          "deepseek_raw_ipa": "ˈkom",
+          "deepseek_nemo_ipa": "kˈom",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "kˈom",
+          "strict_match": true
+        },
+        {
+          "word": "barra",
+          "deepseek_raw_ipa": "ˈbara",
+          "deepseek_nemo_ipa": "bˈara",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "bˈara",
+          "strict_match": true
+        },
+        {
+          "word": "ruta",
+          "deepseek_raw_ipa": "ˈruta",
+          "deepseek_nemo_ipa": "rˈuta",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "rˈuta",
+          "strict_match": true
+        },
+        {
+          "word": "signo",
+          "deepseek_raw_ipa": "ˈsiɣno",
+          "deepseek_nemo_ipa": "sˈiɣno",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "sˈiɡno",
+          "strict_match": false
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "interrogación",
+          "deepseek_raw_ipa": "ˌinteroɣasˈjon",
+          "deepseek_nemo_ipa": "ˌinteroɣasjˈon",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "ˌinterˌoɣasjˈon",
+          "strict_match": false
+        },
+        {
+          "word": "cu",
+          "deepseek_raw_ipa": "kˈu",
+          "deepseek_nemo_ipa": "kˈu",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kˈu",
+          "strict_match": true
+        },
+        {
+          "word": "igual",
+          "deepseek_raw_ipa": "iˈɣwal",
+          "deepseek_nemo_ipa": "iɣwˈal",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "iɣwˈal",
+          "strict_match": true
+        },
+        {
+          "word": "voz",
+          "deepseek_raw_ipa": "ˈbos",
+          "deepseek_nemo_ipa": "bˈos",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "bˈos",
+          "strict_match": true
+        },
+        {
+          "word": "si",
+          "deepseek_raw_ipa": "sˈi",
+          "deepseek_nemo_ipa": "sˈi",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈi",
+          "strict_match": true
+        },
+        {
+          "word": "la",
+          "deepseek_raw_ipa": "lˈa",
+          "deepseek_nemo_ipa": "lˈa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈa",
+          "strict_match": true
+        },
+        {
+          "word": "página",
+          "deepseek_raw_ipa": "ˈpaxina",
+          "deepseek_nemo_ipa": "pˈaxina",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "pˈaxina",
+          "strict_match": true
+        },
+        {
+          "word": "no",
+          "deepseek_raw_ipa": "nˈo",
+          "deepseek_nemo_ipa": "nˈo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "nˈo",
+          "strict_match": true
+        },
+        {
+          "word": "responde",
+          "deepseek_raw_ipa": "resˈponde",
+          "deepseek_nemo_ipa": "respˈonde",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "respˈonde",
+          "strict_match": true
+        },
+        {
+          "word": "escribe",
+          "deepseek_raw_ipa": "eskˈɾibe",
+          "deepseek_nemo_ipa": "eskɾˈibe",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "eskɾˈiβe",
+          "strict_match": false
+        },
+        {
+          "word": "a",
+          "deepseek_raw_ipa": "a",
+          "deepseek_nemo_ipa": "a",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈa",
+          "strict_match": false
+        },
+        {
+          "word": "soporte",
+          "deepseek_raw_ipa": "sopˈoɾte",
+          "deepseek_nemo_ipa": "sopˈoɾte",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sopˈoɾte",
+          "strict_match": true
+        },
+        {
+          "word": "más",
+          "deepseek_raw_ipa": "mˈas",
+          "deepseek_nemo_ipa": "mˈas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mˈas",
+          "strict_match": true
+        },
+        {
+          "word": "ventas",
+          "deepseek_raw_ipa": "bˈentas",
+          "deepseek_nemo_ipa": "bˈentas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "bˈɛntas",
+          "strict_match": false
+        },
+        {
+          "word": "arroba",
+          "deepseek_raw_ipa": "arˈoβa",
+          "deepseek_nemo_ipa": "arˈoβa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "arˈoβa",
+          "strict_match": true
+        },
+        {
+          "word": "empresa",
+          "deepseek_raw_ipa": "ˌempɾˈesa",
+          "deepseek_nemo_ipa": "ˌempɾˈesa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "empɾˈesa",
+          "strict_match": false
+        },
+        {
+          "word": "punto",
+          "deepseek_raw_ipa": "ˈpunto",
+          "deepseek_nemo_ipa": "pˈunto",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "pˈunto",
+          "strict_match": true
+        },
+        {
+          "word": "eme",
+          "deepseek_raw_ipa": "ˈeme",
+          "deepseek_nemo_ipa": "ˈeme",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈeme",
+          "strict_match": true
+        },
+        {
+          "word": "equis",
+          "deepseek_raw_ipa": "ˈekis",
+          "deepseek_nemo_ipa": "ˈekis",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈekis",
+          "strict_match": true
+        }
+      ],
+      "nemo_ipa_input": "|s ˈ i| |k j ˈ e ɾ e s| |ˌ e s k u t ʃ ˈ a ɾ| |ˈ e l| |ˌ i n f ˈ o ɾ m e| |k o m p l ˈ e t o|, |b i s ˈ i t a| |ˈ a t ʃ e| |t ˈ e| |t ˈ e| |p ˈ e| |ˈ e s e| |d ˈ o s| |p ˈ u n t o s| |b ˈ a r a| |b ˈ a r a| |e x ˈ e m p l o| |p ˈ u n t o| |k ˈ o m| |b ˈ a r a| |r ˈ u t a| |s ˈ i ɣ n o| |d ˈ e| |ˌ i n t e r o ɣ a s j ˈ o n| |k ˈ u| |i ɣ w ˈ a l| |b ˈ o s|; |s ˈ i| |l ˈ a| |p ˈ a x i n a| |n ˈ o| |r e s p ˈ o n d e|, |e s k ɾ ˈ i b e| |a| |s o p ˈ o ɾ t e| |m ˈ a s| |b ˈ e n t a s| |a r ˈ o β a| |ˌ e m p ɾ ˈ e s a| |p ˈ u n t o| |ˈ e m e| |ˈ e k i s|.",
+      "wav": "/Users/bilibili/Documents/Codex/2026-08-05/new-chat/outputs/nemo_demos_natural/natural_04_url_email.wav",
+      "speaker_id": 5,
+      "sample_rate_hz": 44100,
+      "duration_seconds": 11.947,
+      "samples": 526848,
+      "peak": 0.90063,
+      "rms": 0.141146,
+      "audio_valid": true
+    },
+    {
+      "id": "natural_05_percent_temperature",
+      "raw_text": "Durante la prueba, la eficiencia subió del 12,75% al 20%, mientras la temperatura del equipo bajó de 25 °C a -5 °C.",
+      "regex_hints": [
+        "percentage",
+        "unit",
+        "ordinal_or_roman",
+        "version_or_model"
+      ],
+      "tn_es_419": "Durante la prueba, la eficiencia subió del doce coma setenta y cinco por ciento al veinte por ciento, mientras la temperatura del equipo bajó de veinticinco grados Celsius a menos cinco grados Celsius.",
+      "g2p_engine": "DeepSeek v4-nemo-like, NeMo-like es-419 IPA",
+      "g2p_comparison_baseline": "eSpeak-NG via phonemizer, voice es-419",
+      "g2p_words": [
+        {
+          "word": "Durante",
+          "deepseek_raw_ipa": "duɾˈante",
+          "deepseek_nemo_ipa": "duɾˈante",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "duɾˈante",
+          "strict_match": true
+        },
+        {
+          "word": "la",
+          "deepseek_raw_ipa": "lˈa",
+          "deepseek_nemo_ipa": "lˈa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈa",
+          "strict_match": true
+        },
+        {
+          "word": "prueba",
+          "deepseek_raw_ipa": "pɾuˈeβa",
+          "deepseek_nemo_ipa": "pɾuˈeβa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "pɾuˈeβa",
+          "strict_match": true
+        },
+        {
+          "word": "la",
+          "deepseek_raw_ipa": "lˈa",
+          "deepseek_nemo_ipa": "lˈa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈa",
+          "strict_match": true
+        },
+        {
+          "word": "eficiencia",
+          "deepseek_raw_ipa": "ˌefisjˈɛnsja",
+          "deepseek_nemo_ipa": "ˌefisjˈɛnsja",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˌefisjˈɛnsja",
+          "strict_match": true
+        },
+        {
+          "word": "subió",
+          "deepseek_raw_ipa": "suβjˈo",
+          "deepseek_nemo_ipa": "suβjˈo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "suβjˈo",
+          "strict_match": true
+        },
+        {
+          "word": "del",
+          "deepseek_raw_ipa": "dˈel",
+          "deepseek_nemo_ipa": "dˈel",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈel",
+          "strict_match": true
+        },
+        {
+          "word": "doce",
+          "deepseek_raw_ipa": "dˈose",
+          "deepseek_nemo_ipa": "dˈose",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈose",
+          "strict_match": true
+        },
+        {
+          "word": "coma",
+          "deepseek_raw_ipa": "kˈoma",
+          "deepseek_nemo_ipa": "kˈoma",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "kˈoma",
+          "strict_match": true
+        },
+        {
+          "word": "setenta",
+          "deepseek_raw_ipa": "setˈenta",
+          "deepseek_nemo_ipa": "setˈenta",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "setˈɛnta",
+          "strict_match": false
+        },
+        {
+          "word": "y",
+          "deepseek_raw_ipa": "i",
+          "deepseek_nemo_ipa": "i",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "i",
+          "strict_match": true
+        },
+        {
+          "word": "cinco",
+          "deepseek_raw_ipa": "sˈinko",
+          "deepseek_nemo_ipa": "sˈinko",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈinko",
+          "strict_match": true
+        },
+        {
+          "word": "por",
+          "deepseek_raw_ipa": "pˈoɾ",
+          "deepseek_nemo_ipa": "pˈoɾ",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "pˈoɾ",
+          "strict_match": true
+        },
+        {
+          "word": "ciento",
+          "deepseek_raw_ipa": "sjˈɛnto",
+          "deepseek_nemo_ipa": "sjˈɛnto",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sjˈɛnto",
+          "strict_match": true
+        },
+        {
+          "word": "al",
+          "deepseek_raw_ipa": "ˈal",
+          "deepseek_nemo_ipa": "ˈal",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈal",
+          "strict_match": true
+        },
+        {
+          "word": "veinte",
+          "deepseek_raw_ipa": "bˈejnte",
+          "deepseek_nemo_ipa": "bˈejnte",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "bˈeɪnte",
+          "strict_match": false
+        },
+        {
+          "word": "por",
+          "deepseek_raw_ipa": "pˈoɾ",
+          "deepseek_nemo_ipa": "pˈoɾ",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "pˈoɾ",
+          "strict_match": true
+        },
+        {
+          "word": "ciento",
+          "deepseek_raw_ipa": "sjˈɛnto",
+          "deepseek_nemo_ipa": "sjˈɛnto",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sjˈɛnto",
+          "strict_match": true
+        },
+        {
+          "word": "mientras",
+          "deepseek_raw_ipa": "mjˈentɾas",
+          "deepseek_nemo_ipa": "mjˈentɾas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mjˈɛntɾas",
+          "strict_match": false
+        },
+        {
+          "word": "la",
+          "deepseek_raw_ipa": "lˈa",
+          "deepseek_nemo_ipa": "lˈa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈa",
+          "strict_match": true
+        },
+        {
+          "word": "temperatura",
+          "deepseek_raw_ipa": "ˌtempeɾatˈuɾa",
+          "deepseek_nemo_ipa": "tˌempeɾatˈuɾa",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "tˌempeɾatˈuɾa",
+          "strict_match": true
+        },
+        {
+          "word": "del",
+          "deepseek_raw_ipa": "dˈel",
+          "deepseek_nemo_ipa": "dˈel",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈel",
+          "strict_match": true
+        },
+        {
+          "word": "equipo",
+          "deepseek_raw_ipa": "eˈkipo",
+          "deepseek_nemo_ipa": "ekˈipo",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "ekˈipo",
+          "strict_match": true
+        },
+        {
+          "word": "bajó",
+          "deepseek_raw_ipa": "baxˈo",
+          "deepseek_nemo_ipa": "baxˈo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "baxˈo",
+          "strict_match": true
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "veinticinco",
+          "deepseek_raw_ipa": "bˌejntisˈinko",
+          "deepseek_nemo_ipa": "bˌejntisˈinko",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "bˌeɪntisˈinko",
+          "strict_match": false
+        },
+        {
+          "word": "grados",
+          "deepseek_raw_ipa": "ɡɾˈaðos",
+          "deepseek_nemo_ipa": "ɡɾˈaðos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ɡɾˈaðos",
+          "strict_match": true
+        },
+        {
+          "word": "Celsius",
+          "deepseek_raw_ipa": "sˈelsjus",
+          "deepseek_nemo_ipa": "sˈelsjus",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈelsjus",
+          "strict_match": true
+        },
+        {
+          "word": "a",
+          "deepseek_raw_ipa": "a",
+          "deepseek_nemo_ipa": "a",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈa",
+          "strict_match": false
+        },
+        {
+          "word": "menos",
+          "deepseek_raw_ipa": "mˈenos",
+          "deepseek_nemo_ipa": "mˈenos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mˈenos",
+          "strict_match": true
+        },
+        {
+          "word": "cinco",
+          "deepseek_raw_ipa": "sˈinko",
+          "deepseek_nemo_ipa": "sˈinko",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈinko",
+          "strict_match": true
+        },
+        {
+          "word": "grados",
+          "deepseek_raw_ipa": "ɡɾˈaðos",
+          "deepseek_nemo_ipa": "ɡɾˈaðos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ɡɾˈaðos",
+          "strict_match": true
+        },
+        {
+          "word": "Celsius",
+          "deepseek_raw_ipa": "sˈelsjus",
+          "deepseek_nemo_ipa": "sˈelsjus",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈelsjus",
+          "strict_match": true
+        }
+      ],
+      "nemo_ipa_input": "|d u ɾ ˈ a n t e| |l ˈ a| |p ɾ u ˈ e β a|, |l ˈ a| |ˌ e f i s j ˈ ɛ n s j a| |s u β j ˈ o| |d ˈ e l| |d ˈ o s e| |k ˈ o m a| |s e t ˈ e n t a| |i| |s ˈ i n k o| |p ˈ o ɾ| |s j ˈ ɛ n t o| |ˈ a l| |b ˈ e j n t e| |p ˈ o ɾ| |s j ˈ ɛ n t o|, |m j ˈ e n t ɾ a s| |l ˈ a| |t ˌ e m p e ɾ a t ˈ u ɾ a| |d ˈ e l| |e k ˈ i p o| |b a x ˈ o| |d ˈ e| |b ˌ e j n t i s ˈ i n k o| |ɡ ɾ ˈ a ð o s| |s ˈ e l s j u s| |a| |m ˈ e n o s| |s ˈ i n k o| |ɡ ɾ ˈ a ð o s| |s ˈ e l s j u s|.",
+      "wav": "/Users/bilibili/Documents/Codex/2026-08-05/new-chat/outputs/nemo_demos_natural/natural_05_percent_temperature.wav",
+      "speaker_id": 5,
+      "sample_rate_hz": 44100,
+      "duration_seconds": 10.344,
+      "samples": 456192,
+      "peak": 0.98714,
+      "rms": 0.147922,
+      "audio_valid": true
+    },
+    {
+      "id": "natural_06_date_range_timezone",
+      "raw_text": "La reunión del 24-XII-2024 se celebrará de 14:00 a 16:30 UTC-5 en la sala A-2, donde el equipo revisará los resultados del trimestre.",
+      "regex_hints": [
+        "time",
+        "date",
+        "unit",
+        "ordinal_or_roman",
+        "version_or_model"
+      ],
+      "tn_es_419": "La reunión del veinticuatro de diciembre de dos mil veinticuatro se celebrará de las catorce horas a las dieciséis horas y treinta minutos, en horario de tiempo universal coordinado menos cinco, en la sala a dos, donde el equipo revisará los resultados del trimestre.",
+      "g2p_engine": "DeepSeek v4-nemo-like, NeMo-like es-419 IPA",
+      "g2p_comparison_baseline": "eSpeak-NG via phonemizer, voice es-419",
+      "g2p_words": [
+        {
+          "word": "La",
+          "deepseek_raw_ipa": "lˈa",
+          "deepseek_nemo_ipa": "lˈa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈa",
+          "strict_match": true
+        },
+        {
+          "word": "reunión",
+          "deepseek_raw_ipa": "ˌreuŋjˈon",
+          "deepseek_nemo_ipa": "rˌeuŋjˈon",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "reʊnjˈon",
+          "strict_match": false
+        },
+        {
+          "word": "del",
+          "deepseek_raw_ipa": "dˈel",
+          "deepseek_nemo_ipa": "dˈel",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈel",
+          "strict_match": true
+        },
+        {
+          "word": "veinticuatro",
+          "deepseek_raw_ipa": "bˌejntikwˈatɾo",
+          "deepseek_nemo_ipa": "bˌejntikwˈatɾo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "bˌeɪntikwˈatɾo",
+          "strict_match": false
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "diciembre",
+          "deepseek_raw_ipa": "disjˈembɾe",
+          "deepseek_nemo_ipa": "disjˈembɾe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "disjˈembɾe",
+          "strict_match": true
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "dos",
+          "deepseek_raw_ipa": "dˈos",
+          "deepseek_nemo_ipa": "dˈos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈos",
+          "strict_match": true
+        },
+        {
+          "word": "mil",
+          "deepseek_raw_ipa": "mˈil",
+          "deepseek_nemo_ipa": "mˈil",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mˈil",
+          "strict_match": true
+        },
+        {
+          "word": "veinticuatro",
+          "deepseek_raw_ipa": "bˌejntikwˈatɾo",
+          "deepseek_nemo_ipa": "bˌejntikwˈatɾo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "bˌeɪntikwˈatɾo",
+          "strict_match": false
+        },
+        {
+          "word": "se",
+          "deepseek_raw_ipa": "sˈe",
+          "deepseek_nemo_ipa": "sˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈe",
+          "strict_match": true
+        },
+        {
+          "word": "celebrará",
+          "deepseek_raw_ipa": "ˌseleβɾaɾˈa",
+          "deepseek_nemo_ipa": "sˌeleβɾaɾˈa",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "sˌeleβɾaɾˈa",
+          "strict_match": true
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "las",
+          "deepseek_raw_ipa": "lˈas",
+          "deepseek_nemo_ipa": "lˈas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈas",
+          "strict_match": true
+        },
+        {
+          "word": "catorce",
+          "deepseek_raw_ipa": "katˈoɾse",
+          "deepseek_nemo_ipa": "katˈoɾse",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "katˈoɾse",
+          "strict_match": true
+        },
+        {
+          "word": "horas",
+          "deepseek_raw_ipa": "ˈoɾas",
+          "deepseek_nemo_ipa": "ˈoɾas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈoɾas",
+          "strict_match": true
+        },
+        {
+          "word": "a",
+          "deepseek_raw_ipa": "a",
+          "deepseek_nemo_ipa": "a",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈa",
+          "strict_match": false
+        },
+        {
+          "word": "las",
+          "deepseek_raw_ipa": "lˈas",
+          "deepseek_nemo_ipa": "lˈas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈas",
+          "strict_match": true
+        },
+        {
+          "word": "dieciséis",
+          "deepseek_raw_ipa": "ˌdjesisˈeis",
+          "deepseek_nemo_ipa": "djˌesisˈeis",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "djˌesisˈeis",
+          "strict_match": true
+        },
+        {
+          "word": "horas",
+          "deepseek_raw_ipa": "ˈoɾas",
+          "deepseek_nemo_ipa": "ˈoɾas",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈoɾas",
+          "strict_match": true
+        },
+        {
+          "word": "y",
+          "deepseek_raw_ipa": "i",
+          "deepseek_nemo_ipa": "i",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "i",
+          "strict_match": true
+        },
+        {
+          "word": "treinta",
+          "deepseek_raw_ipa": "tɾˈejnta",
+          "deepseek_nemo_ipa": "tɾˈejnta",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "tɾˈeɪnta",
+          "strict_match": false
+        },
+        {
+          "word": "minutos",
+          "deepseek_raw_ipa": "minˈutos",
+          "deepseek_nemo_ipa": "minˈutos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "minˈutos",
+          "strict_match": true
+        },
+        {
+          "word": "en",
+          "deepseek_raw_ipa": "ˈen",
+          "deepseek_nemo_ipa": "ˈen",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈen",
+          "strict_match": true
+        },
+        {
+          "word": "horario",
+          "deepseek_raw_ipa": "oɾˈaɾjo",
+          "deepseek_nemo_ipa": "oɾˈaɾjo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "oɾˈaɾjo",
+          "strict_match": true
+        },
+        {
+          "word": "de",
+          "deepseek_raw_ipa": "dˈe",
+          "deepseek_nemo_ipa": "dˈe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈe",
+          "strict_match": true
+        },
+        {
+          "word": "tiempo",
+          "deepseek_raw_ipa": "tjˈempo",
+          "deepseek_nemo_ipa": "tjˈempo",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "tjˈempo",
+          "strict_match": true
+        },
+        {
+          "word": "universal",
+          "deepseek_raw_ipa": "ˌuniβeɾsˈal",
+          "deepseek_nemo_ipa": "ˌuniβeɾsˈal",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˌuniβeɾsˈal",
+          "strict_match": true
+        },
+        {
+          "word": "coordinado",
+          "deepseek_raw_ipa": "ˌkooɾðinˈaðo",
+          "deepseek_nemo_ipa": "kˌooɾðinˈaðo",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "kˌooɾðinˈaðo",
+          "strict_match": true
+        },
+        {
+          "word": "menos",
+          "deepseek_raw_ipa": "mˈenos",
+          "deepseek_nemo_ipa": "mˈenos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "mˈenos",
+          "strict_match": true
+        },
+        {
+          "word": "cinco",
+          "deepseek_raw_ipa": "sˈinko",
+          "deepseek_nemo_ipa": "sˈinko",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈinko",
+          "strict_match": true
+        },
+        {
+          "word": "en",
+          "deepseek_raw_ipa": "ˈen",
+          "deepseek_nemo_ipa": "ˈen",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈen",
+          "strict_match": true
+        },
+        {
+          "word": "la",
+          "deepseek_raw_ipa": "lˈa",
+          "deepseek_nemo_ipa": "lˈa",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈa",
+          "strict_match": true
+        },
+        {
+          "word": "sala",
+          "deepseek_raw_ipa": "sˈala",
+          "deepseek_nemo_ipa": "sˈala",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "sˈala",
+          "strict_match": true
+        },
+        {
+          "word": "a",
+          "deepseek_raw_ipa": "a",
+          "deepseek_nemo_ipa": "a",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈa",
+          "strict_match": false
+        },
+        {
+          "word": "dos",
+          "deepseek_raw_ipa": "dˈos",
+          "deepseek_nemo_ipa": "dˈos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈos",
+          "strict_match": true
+        },
+        {
+          "word": "donde",
+          "deepseek_raw_ipa": "dˈonde",
+          "deepseek_nemo_ipa": "dˈonde",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈonde",
+          "strict_match": true
+        },
+        {
+          "word": "el",
+          "deepseek_raw_ipa": "ˈel",
+          "deepseek_nemo_ipa": "ˈel",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "ˈel",
+          "strict_match": true
+        },
+        {
+          "word": "equipo",
+          "deepseek_raw_ipa": "eˈkipo",
+          "deepseek_nemo_ipa": "ekˈipo",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "ekˈipo",
+          "strict_match": true
+        },
+        {
+          "word": "revisará",
+          "deepseek_raw_ipa": "ˌreβisaɾˈa",
+          "deepseek_nemo_ipa": "rˌeβisaɾˈa",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "rˌeβisaɾˈa",
+          "strict_match": true
+        },
+        {
+          "word": "los",
+          "deepseek_raw_ipa": "lˈos",
+          "deepseek_nemo_ipa": "lˈos",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "lˈos",
+          "strict_match": true
+        },
+        {
+          "word": "resultados",
+          "deepseek_raw_ipa": "ˌresultˈaðos",
+          "deepseek_nemo_ipa": "rˌesultˈaðos",
+          "compatibility_rewrite_applied": true,
+          "espeak_ng_es_419_ipa": "rˌesultˈaðos",
+          "strict_match": true
+        },
+        {
+          "word": "del",
+          "deepseek_raw_ipa": "dˈel",
+          "deepseek_nemo_ipa": "dˈel",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "dˈel",
+          "strict_match": true
+        },
+        {
+          "word": "trimestre",
+          "deepseek_raw_ipa": "tɾimˈestɾe",
+          "deepseek_nemo_ipa": "tɾimˈestɾe",
+          "compatibility_rewrite_applied": false,
+          "espeak_ng_es_419_ipa": "tɾimˈestɾe",
+          "strict_match": true
+        }
+      ],
+      "nemo_ipa_input": "|l ˈ a| |r ˌ e u ŋ j ˈ o n| |d ˈ e l| |b ˌ e j n t i k w ˈ a t ɾ o| |d ˈ e| |d i s j ˈ e m b ɾ e| |d ˈ e| |d ˈ o s| |m ˈ i l| |b ˌ e j n t i k w ˈ a t ɾ o| |s ˈ e| |s ˌ e l e β ɾ a ɾ ˈ a| |d ˈ e| |l ˈ a s| |k a t ˈ o ɾ s e| |ˈ o ɾ a s| |a| |l ˈ a s| |d j ˌ e s i s ˈ e i s| |ˈ o ɾ a s| |i| |t ɾ ˈ e j n t a| |m i n ˈ u t o s|, |ˈ e n| |o ɾ ˈ a ɾ j o| |d ˈ e| |t j ˈ e m p o| |ˌ u n i β e ɾ s ˈ a l| |k ˌ o o ɾ ð i n ˈ a ð o| |m ˈ e n o s| |s ˈ i n k o|, |ˈ e n| |l ˈ a| |s ˈ a l a| |a| |d ˈ o s|, |d ˈ o n d e| |ˈ e l| |e k ˈ i p o| |r ˌ e β i s a ɾ ˈ a| |l ˈ o s| |r ˌ e s u l t ˈ a ð o s| |d ˈ e l| |t ɾ i m ˈ e s t ɾ e|.",
+      "wav": "/Users/bilibili/Documents/Codex/2026-08-05/new-chat/outputs/nemo_demos_natural/natural_06_date_range_timezone.wav",
+      "speaker_id": 5,
+      "sample_rate_hz": 44100,
+      "duration_seconds": 13.874,
+      "samples": 611840,
+      "peak": 0.860799,
+      "rms": 0.137329,
+      "audio_valid": true
+    }
+  ],
+  "tts": {
+    "toolkit": "NVIDIA NeMo 2.7.3",
+    "torch": "2.11.0",
+    "platform": "macOS-12.7.4-arm64-arm-64bit",
+    "fastpitch": "tts_es_fastpitch_multispeaker (NGC 1.15.0)",
+    "vocoder": "tts_es_hifigan_ft_fastpitch_multispeaker (NGC 1.15.0)",
+    "speaker_id": 5,
+    "sample_rate_hz": 44100,
+    "device": "cpu"
+  }
+}

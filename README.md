@@ -17,6 +17,16 @@
 
 `eSpeak-NG` 仅用于离线对比，不参与实际 TTS 合成。
 
+## Demo 页面
+
+静态实验看板包含完整 TN/G2P 链路、严格与语义等价指标、错误归因以及 6 条可直接试听的 WAV：
+
+- GitHub Pages：<https://fisandpiper.github.io/spa-tts/>
+- 页面源码：`docs/index.html`
+- Pages 工作流：`.github/workflows/pages.yml`
+
+页面由 `main` 分支的 `docs/` 自动部署。如果仓库第一次使用 GitHub Pages，需要在 **Settings → Pages → Build and deployment → Source** 中选择 **GitHub Actions**。
+
 ## 当前结果
 
 | 模块 | 结果 |
