@@ -1,0 +1,1305 @@
+{
+  "criterion": "TTS-semantic equivalence and fully speakable output",
+  "judgments": [
+    {
+      "id": "ES-NUMBERS-01",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-02",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-03",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-04",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-05",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-06",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-07",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-08",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-09",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-10",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-11",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-12",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-13",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-14",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-15",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-16",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-17",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-18",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-19",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-NUMBERS-20",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-01",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-02",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-03",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-04",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-05",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-06",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-07",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-08",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-09",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-10",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-11",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-12",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-13",
+      "human_correct": true,
+      "reason": "Equivalent date/range wording; the spoken referent is unchanged."
+    },
+    {
+      "id": "ES-DATES-14",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-15",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-16",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-17",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-18",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-DATES-19",
+      "human_correct": true,
+      "reason": "Equivalent date/range wording; the spoken referent is unchanged."
+    },
+    {
+      "id": "ES-DATES-20",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TIMES-01",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TIMES-02",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TIMES-03",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TIMES-04",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-05",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-06",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-07",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-08",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-09",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-10",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-11",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-12",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-13",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-14",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-15",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-16",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-17",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-18",
+      "human_correct": true,
+      "reason": "Equivalent Spanish time expression (for example, media versus treinta minutos)."
+    },
+    {
+      "id": "ES-TIMES-19",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TIMES-20",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-01",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-02",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-03",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-04",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-05",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-06",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-07",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-08",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-09",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-10",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-11",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-12",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-13",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-14",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-15",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-16",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-17",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-18",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-19",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-UNITS-20",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-MODEL_IDS-01",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-MODEL_IDS-02",
+      "human_correct": true,
+      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+    },
+    {
+      "id": "ES-MODEL_IDS-03",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-MODEL_IDS-04",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-MODEL_IDS-05",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-MODEL_IDS-06",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-MODEL_IDS-07",
+      "human_correct": true,
+      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+    },
+    {
+      "id": "ES-MODEL_IDS-08",
+      "human_correct": true,
+      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+    },
+    {
+      "id": "ES-MODEL_IDS-09",
+      "human_correct": false,
+      "reason": "NVIDIA was misread as a sequence of incorrect letter names."
+    },
+    {
+      "id": "ES-MODEL_IDS-10",
+      "human_correct": true,
+      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+    },
+    {
+      "id": "ES-MODEL_IDS-11",
+      "human_correct": true,
+      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+    },
+    {
+      "id": "ES-MODEL_IDS-12",
+      "human_correct": true,
+      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+    },
+    {
+      "id": "ES-MODEL_IDS-13",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-MODEL_IDS-14",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-MODEL_IDS-15",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-MODEL_IDS-16",
+      "human_correct": true,
+      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+    },
+    {
+      "id": "ES-MODEL_IDS-17",
+      "human_correct": true,
+      "reason": "Accepted regional/brand pronunciation or equivalent identifier grouping."
+    },
+    {
+      "id": "ES-MODEL_IDS-18",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-MODEL_IDS-19",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-MODEL_IDS-20",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-01",
+      "human_correct": true,
+      "reason": "Equivalent currency name or valid ISO-specific subdivision."
+    },
+    {
+      "id": "ES-CURRENCY-02",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-03",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-04",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-05",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-06",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-07",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-08",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-09",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-10",
+      "human_correct": true,
+      "reason": "Equivalent currency name or valid ISO-specific subdivision."
+    },
+    {
+      "id": "ES-CURRENCY-11",
+      "human_correct": true,
+      "reason": "Equivalent currency name or valid ISO-specific subdivision."
+    },
+    {
+      "id": "ES-CURRENCY-12",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-13",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-14",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-15",
+      "human_correct": true,
+      "reason": "Equivalent currency name or valid ISO-specific subdivision."
+    },
+    {
+      "id": "ES-CURRENCY-16",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-17",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-18",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-19",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-CURRENCY-20",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-01",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-02",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-03",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-04",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-05",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-06",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-07",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-08",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-09",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-10",
+      "human_correct": true,
+      "reason": "Only punctuation/prosodic grouping differs; every digit is retained."
+    },
+    {
+      "id": "ES-TELEPHONE-11",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-12",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-13",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-14",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-15",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-16",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-17",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-18",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-TELEPHONE-19",
+      "human_correct": false,
+      "reason": "The vanity-phone suffix FLORES was split into words instead of being spelled as letters."
+    },
+    {
+      "id": "ES-TELEPHONE-20",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-01",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-02",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-03",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-04",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-05",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-06",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-07",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-08",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-09",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-10",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-11",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-12",
+      "human_correct": true,
+      "reason": "Equivalent range wording; both endpoints and percent semantics are retained."
+    },
+    {
+      "id": "ES-PERCENTAGES-13",
+      "human_correct": true,
+      "reason": "Equivalent range wording; both endpoints and percent semantics are retained."
+    },
+    {
+      "id": "ES-PERCENTAGES-14",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-15",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-16",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-17",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-18",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-19",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-PERCENTAGES-20",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-01",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-02",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-03",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-04",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-05",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-06",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-07",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-08",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-09",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-10",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-11",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-12",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-13",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-14",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-15",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-16",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-17",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-18",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-19",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ORDINALS-20",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-01",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-02",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-03",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-04",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-05",
+      "human_correct": true,
+      "reason": "Equivalent mathematical phrasing or common unit synonym."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-06",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-07",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-08",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-09",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-10",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-11",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-12",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-13",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-14",
+      "human_correct": true,
+      "reason": "Equivalent mathematical phrasing or common unit synonym."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-15",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-16",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-17",
+      "human_correct": true,
+      "reason": "Equivalent mathematical phrasing or common unit synonym."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-18",
+      "human_correct": true,
+      "reason": "Equivalent mathematical phrasing or common unit synonym."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-19",
+      "human_correct": true,
+      "reason": "Equivalent mathematical phrasing or common unit synonym."
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-20",
+      "human_correct": false,
+      "reason": "The letter b was left unexpanded, so the result is not fully speakable TN."
+    },
+    {
+      "id": "ES-ACRONYMS-01",
+      "human_correct": false,
+      "reason": "ONU was expanded to its full organization name instead of preserving its spoken acronym."
+    },
+    {
+      "id": "ES-ACRONYMS-02",
+      "human_correct": false,
+      "reason": "OTAN was expanded to its full organization name instead of preserving its spoken acronym."
+    },
+    {
+      "id": "ES-ACRONYMS-03",
+      "human_correct": false,
+      "reason": "UNESCO was expanded to its full organization name instead of preserving its spoken acronym."
+    },
+    {
+      "id": "ES-ACRONYMS-04",
+      "human_correct": false,
+      "reason": "NASA was expanded to its full organization name instead of preserving its spoken acronym."
+    },
+    {
+      "id": "ES-ACRONYMS-05",
+      "human_correct": false,
+      "reason": "FIFA was expanded to its full organization name instead of preserving its spoken acronym."
+    },
+    {
+      "id": "ES-ACRONYMS-06",
+      "human_correct": false,
+      "reason": "DNI was expanded semantically instead of spelling the input initials."
+    },
+    {
+      "id": "ES-ACRONYMS-07",
+      "human_correct": false,
+      "reason": "PDF was expanded semantically instead of spelling the input initials."
+    },
+    {
+      "id": "ES-ACRONYMS-08",
+      "human_correct": false,
+      "reason": "SMS was expanded semantically instead of spelling the input initials."
+    },
+    {
+      "id": "ES-ACRONYMS-09",
+      "human_correct": false,
+      "reason": "GPS was expanded semantically instead of spelling the input initials."
+    },
+    {
+      "id": "ES-ACRONYMS-10",
+      "human_correct": false,
+      "reason": "CEO was translated to a job title instead of spelling the input initials."
+    },
+    {
+      "id": "ES-ACRONYMS-11",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ACRONYMS-12",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ACRONYMS-13",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ACRONYMS-14",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ACRONYMS-15",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ACRONYMS-16",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ACRONYMS-17",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ACRONYMS-18",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ACRONYMS-19",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ACRONYMS-20",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-URLS_EMAILS-01",
+      "human_correct": true,
+      "reason": "Accepted regional letter-name variant with the symbol sequence retained."
+    },
+    {
+      "id": "ES-URLS_EMAILS-02",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-URLS_EMAILS-03",
+      "human_correct": false,
+      "reason": "The letter m in .mx was rendered as the English-like 'em', not Spanish 'eme'."
+    },
+    {
+      "id": "ES-URLS_EMAILS-04",
+      "human_correct": false,
+      "reason": "The letter m in .mx was rendered as the English-like 'em', not Spanish 'eme'."
+    },
+    {
+      "id": "ES-URLS_EMAILS-05",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-URLS_EMAILS-06",
+      "human_correct": false,
+      "reason": "Dropping the accent in Pérez changes the stress that a downstream Spanish G2P assigns."
+    },
+    {
+      "id": "ES-URLS_EMAILS-07",
+      "human_correct": false,
+      "reason": "The letter m in .mx was rendered as the English-like 'em', not Spanish 'eme'."
+    },
+    {
+      "id": "ES-URLS_EMAILS-08",
+      "human_correct": false,
+      "reason": "The isolated letter b was left unexpanded."
+    },
+    {
+      "id": "ES-URLS_EMAILS-09",
+      "human_correct": false,
+      "reason": "The .edu letters were reordered/misnamed."
+    },
+    {
+      "id": "ES-URLS_EMAILS-10",
+      "human_correct": false,
+      "reason": "The final S in HTTPS was read as the word 'es', not the letter name 'ese'."
+    },
+    {
+      "id": "ES-URLS_EMAILS-11",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-URLS_EMAILS-12",
+      "human_correct": false,
+      "reason": "The final S in HTTPS was read as the word 'es', not the letter name 'ese'."
+    },
+    {
+      "id": "ES-URLS_EMAILS-13",
+      "human_correct": false,
+      "reason": "The isolated letter b in the path was left unexpanded."
+    },
+    {
+      "id": "ES-URLS_EMAILS-14",
+      "human_correct": false,
+      "reason": "The query-key letter q was left unexpanded."
+    },
+    {
+      "id": "ES-URLS_EMAILS-15",
+      "human_correct": false,
+      "reason": "Several letters in the shortened URL were left as raw graphemes or grouped incorrectly."
+    },
+    {
+      "id": "ES-URLS_EMAILS-16",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-URLS_EMAILS-17",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-URLS_EMAILS-18",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-URLS_EMAILS-19",
+      "human_correct": false,
+      "reason": "The .co suffix was grouped as a word rather than spelled ce-o."
+    },
+    {
+      "id": "ES-URLS_EMAILS-20",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ADDRESSES-01",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ADDRESSES-02",
+      "human_correct": true,
+      "reason": "Only punctuation, capitalization, or an optional address label differs."
+    },
+    {
+      "id": "ES-ADDRESSES-03",
+      "human_correct": true,
+      "reason": "Only punctuation, capitalization, or an optional address label differs."
+    },
+    {
+      "id": "ES-ADDRESSES-04",
+      "human_correct": true,
+      "reason": "Only punctuation, capitalization, or an optional address label differs."
+    },
+    {
+      "id": "ES-ADDRESSES-05",
+      "human_correct": true,
+      "reason": "Only punctuation, capitalization, or an optional address label differs."
+    },
+    {
+      "id": "ES-ADDRESSES-06",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ADDRESSES-07",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ADDRESSES-08",
+      "human_correct": true,
+      "reason": "Only punctuation, capitalization, or an optional address label differs."
+    },
+    {
+      "id": "ES-ADDRESSES-09",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ADDRESSES-10",
+      "human_correct": false,
+      "reason": "The apartment suffix B was left as a raw grapheme."
+    },
+    {
+      "id": "ES-ADDRESSES-11",
+      "human_correct": true,
+      "reason": "Only punctuation, capitalization, or an optional address label differs."
+    },
+    {
+      "id": "ES-ADDRESSES-12",
+      "human_correct": true,
+      "reason": "Only punctuation, capitalization, or an optional address label differs."
+    },
+    {
+      "id": "ES-ADDRESSES-13",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ADDRESSES-14",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ADDRESSES-15",
+      "human_correct": true,
+      "reason": "Only punctuation, capitalization, or an optional address label differs."
+    },
+    {
+      "id": "ES-ADDRESSES-16",
+      "human_correct": true,
+      "reason": "Exact match after whitespace/case/final-period normalization."
+    },
+    {
+      "id": "ES-ADDRESSES-17",
+      "human_correct": true,
+      "reason": "Only punctuation, capitalization, or an optional address label differs."
+    },
+    {
+      "id": "ES-ADDRESSES-18",
+      "human_correct": true,
+      "reason": "Only punctuation, capitalization, or an optional address label differs."
+    },
+    {
+      "id": "ES-ADDRESSES-19",
+      "human_correct": false,
+      "reason": "The block suffix D was left as a raw grapheme."
+    },
+    {
+      "id": "ES-ADDRESSES-20",
+      "human_correct": true,
+      "reason": "Only punctuation, capitalization, or an optional address label differs."
+    }
+  ]
+}

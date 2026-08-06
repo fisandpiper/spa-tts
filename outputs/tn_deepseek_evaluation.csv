@@ -1,0 +1,261 @@
+﻿id,category,raw_text,gold_tn,deepseek_tn,exact_match,needs_context,difficulty,human_correct,human_reason
+ES-NUMBERS-01,numbers,0,cero,cero,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-02,numbers,7,siete,siete,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-03,numbers,21,veintiuno,veintiuno,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-04,numbers,31,treinta y uno,treinta y uno,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-05,numbers,99,noventa y nueve,noventa y nueve,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-06,numbers,100,cien,cien,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-07,numbers,101,ciento uno,ciento uno,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-08,numbers,999,novecientos noventa y nueve,novecientos noventa y nueve,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-09,numbers,1 000,mil,mil,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-10,numbers,1.234,mil doscientos treinta y cuatro,mil doscientos treinta y cuatro,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-11,numbers,12 345,doce mil trescientos cuarenta y cinco,doce mil trescientos cuarenta y cinco,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-12,numbers,1 000 000,un millón,un millón,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-13,numbers,2 000 001,dos millones uno,dos millones uno,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-14,numbers,1 000 000 000,mil millones,mil millones,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-15,numbers,1 000 000 000 000,un billón,un billón,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-16,numbers,-42,menos cuarenta y dos,menos cuarenta y dos,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-17,numbers,+18,más dieciocho,más dieciocho,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-18,numbers,"3,1416",tres coma uno cuatro uno seis,tres coma uno cuatro uno seis,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-19,numbers,0.05,cero punto cero cinco,cero punto cero cinco,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-NUMBERS-20,numbers,Código 007,código cero cero siete,código cero cero siete,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-01,dates,01/01/2025,primero de enero de dos mil veinticinco,primero de enero de dos mil veinticinco,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-02,dates,28/02/2024,veintiocho de febrero de dos mil veinticuatro,veintiocho de febrero de dos mil veinticuatro,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-03,dates,29/02/2024,veintinueve de febrero de dos mil veinticuatro,veintinueve de febrero de dos mil veinticuatro,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-04,dates,31/12/1999,treinta y uno de diciembre de mil novecientos noventa y nueve,treinta y uno de diciembre de mil novecientos noventa y nueve,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-05,dates,15-08-2026,quince de agosto de dos mil veintiséis,quince de agosto de dos mil veintiséis,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-06,dates,2025-03-07,siete de marzo de dos mil veinticinco,siete de marzo de dos mil veinticinco,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-07,dates,7/4/21,siete de abril de dos mil veintiuno,siete de abril de dos mil veintiuno,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-08,dates,03/04/05,tres de abril de dos mil cinco,tres de abril de dos mil cinco,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-09,dates,1.º de mayo de 2025,primero de mayo de dos mil veinticinco,primero de mayo de dos mil veinticinco,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-10,dates,12 ene. 2026,doce de enero de dos mil veintiséis,doce de enero de dos mil veintiséis,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-11,dates,Año 2020,año dos mil veinte,año dos mil veinte,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-12,dates,Siglo XXI,siglo veintiuno,siglo veintiuno,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-13,dates,1998-2001,de mil novecientos noventa y ocho a dos mil uno,mil novecientos noventa y ocho a dos mil uno,False,yes,high,True,Equivalent date/range wording; the spoken referent is unchanged.
+ES-DATES-14,dates,05/09,cinco de septiembre,cinco de septiembre,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-15,dates,Lun. 06/10/2025,lunes seis de octubre de dos mil veinticinco,lunes seis de octubre de dos mil veinticinco,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-16,dates,24-XII-2024,veinticuatro de diciembre de dos mil veinticuatro,veinticuatro de diciembre de dos mil veinticuatro,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-17,dates,2024/02/29,veintinueve de febrero de dos mil veinticuatro,veintinueve de febrero de dos mil veinticuatro,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-18,dates,30.06.2023,treinta de junio de dos mil veintitrés,treinta de junio de dos mil veintitrés,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-DATES-19,dates,2 de enero del 2000,dos de enero del año dos mil,dos de enero del dos mil,False,no,medium,True,Equivalent date/range wording; the spoken referent is unchanged.
+ES-DATES-20,dates,11/09/2001,once de septiembre de dos mil uno,once de septiembre de dos mil uno,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TIMES-01,times,00:00,medianoche,medianoche,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-TIMES-02,times,01:00,la una en punto,la una en punto,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-TIMES-03,times,01:05,la una y cinco,la una y cinco,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-TIMES-04,times,07:30,las siete y treinta,siete y media,False,no,low,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-05,times,12:00,las doce del mediodía,mediodía,False,yes,medium,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-06,times,12:30 p. m.,las doce y treinta de la tarde,doce y media de la tarde,False,no,medium,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-07,times,13:45,las trece cuarenta y cinco horas,trece horas con cuarenta y cinco minutos,False,yes,high,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-08,times,23:59,las veintitrés cincuenta y nueve horas,veintitrés horas con cincuenta y nueve minutos,False,yes,high,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-09,times,7:05 h,las siete horas y cinco minutos,siete horas con cinco minutos,False,no,medium,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-10,times,08.30,las ocho y treinta,ocho horas con treinta minutos,False,yes,high,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-11,times,9 a. m.,las nueve de la mañana,nueve de la mañana,False,no,low,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-12,times,9:15 AM,las nueve y quince de la mañana,nueve y cuarto de la mañana,False,no,medium,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-13,times,4:20 p. m.,las cuatro y veinte de la tarde,cuatro y veinte de la tarde,False,no,low,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-14,times,18 h,las dieciocho horas,dieciocho horas,False,no,medium,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-15,times,10:30:45,"las diez horas, treinta minutos y cuarenta y cinco segundos","diez horas, treinta minutos y cuarenta y cinco segundos",False,no,high,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-16,times,14:00-16:30,de las catorce horas a las dieciséis horas y treinta minutos,de catorce a dieciséis horas y media,False,yes,high,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-17,times,08:00 UTC-5,"las ocho horas, tiempo universal coordinado menos cinco","ocho horas, tiempo universal coordinado menos cinco",False,no,high,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-18,times,20:00 GMT+2,"las veinte horas, tiempo medio de Greenwich más dos","veinte horas, tiempo medio de Greenwich más dos",False,no,high,True,"Equivalent Spanish time expression (for example, media versus treinta minutos)."
+ES-TIMES-19,times,12:00 a. m.,medianoche,medianoche,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TIMES-20,times,12:00 p. m.,mediodía,mediodía,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-01,units,1 kg,un kilogramo,un kilogramo,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-02,units,2 kg,dos kilogramos,dos kilogramos,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-03,units,"0,5 kg",cero coma cinco kilogramos,cero coma cinco kilogramos,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-04,units,1 g,un gramo,un gramo,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-05,units,250 mg,doscientos cincuenta miligramos,doscientos cincuenta miligramos,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-06,units,"1,75 m",uno coma setenta y cinco metros,uno coma setenta y cinco metros,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-07,units,12 cm,doce centímetros,doce centímetros,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-08,units,3 mm,tres milímetros,tres milímetros,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-09,units,5 km,cinco kilómetros,cinco kilómetros,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-10,units,60 km/h,sesenta kilómetros por hora,sesenta kilómetros por hora,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-11,units,20 m/s,veinte metros por segundo,veinte metros por segundo,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-12,units,25 °C,veinticinco grados Celsius,veinticinco grados Celsius,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-13,units,-5 °C,menos cinco grados Celsius,menos cinco grados Celsius,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-14,units,300 K,trescientos kelvin,trescientos kelvin,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-15,units,220 V,doscientos veinte voltios,doscientos veinte voltios,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-16,units,10 A,diez amperios,diez amperios,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-17,units,50 Hz,cincuenta hercios,cincuenta hercios,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-18,units,"2,4 GHz",dos coma cuatro gigahercios,dos coma cuatro gigahercios,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-19,units,500 MB,quinientos megabytes,quinientos megabytes,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-UNITS-20,units,10 m²,diez metros cuadrados,diez metros cuadrados,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-MODEL_IDS-01,model_ids,RTX 4090,erre te equis cuatro mil noventa,erre te equis cuatro mil noventa,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-MODEL_IDS-02,model_ids,A320,a trescientos veinte,a tres veinte,False,yes,high,True,Accepted regional/brand pronunciation or equivalent identifier grouping.
+ES-MODEL_IDS-03,model_ids,B-52,be cincuenta y dos,be cincuenta y dos,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-MODEL_IDS-04,model_ids,MX-5,eme equis cinco,eme equis cinco,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-MODEL_IDS-05,model_ids,PS5,pe ese cinco,pe ese cinco,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-MODEL_IDS-06,model_ids,USB-C,u ese be ce,u ese be ce,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-MODEL_IDS-07,model_ids,Wi-Fi 6E,wifi seis e,guái fai seis e,False,yes,high,True,Accepted regional/brand pronunciation or equivalent identifier grouping.
+ES-MODEL_IDS-08,model_ids,ISO 9001:2015,"iso nueve mil uno, dos mil quince",i ese o nueve mil uno dos mil quince,False,yes,high,True,Accepted regional/brand pronunciation or equivalent identifier grouping.
+ES-MODEL_IDS-09,model_ids,NVIDIA H100,envidia hache cien,ene u bi dia hache cien,False,yes,high,False,NVIDIA was misread as a sequence of incorrect letter names.
+ES-MODEL_IDS-10,model_ids,Galaxy S24,Galaxy ese veinticuatro,galaxi ese veinticuatro,False,yes,high,True,Accepted regional/brand pronunciation or equivalent identifier grouping.
+ES-MODEL_IDS-11,model_ids,ThinkPad X1,ThinkPad equis uno,tinkpad equis uno,False,yes,high,True,Accepted regional/brand pronunciation or equivalent identifier grouping.
+ES-MODEL_IDS-12,model_ids,Xiaomi 14T Pro,Xiaomi catorce te Pro,siao mi catorce te pro,False,yes,high,True,Accepted regional/brand pronunciation or equivalent identifier grouping.
+ES-MODEL_IDS-13,model_ids,AB-1234-X,a be uno dos tres cuatro equis,a be uno dos tres cuatro equis,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-MODEL_IDS-14,model_ids,SN-00A7,ese ene cero cero a siete,ese ene cero cero a siete,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-MODEL_IDS-15,model_ids,v2.10.3,versión dos punto diez punto tres,versión dos punto diez punto tres,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-MODEL_IDS-16,model_ids,Python 3.12,Python tres punto doce,píton tres punto doce,False,yes,high,True,Accepted regional/brand pronunciation or equivalent identifier grouping.
+ES-MODEL_IDS-17,model_ids,IPv4,i pe uve cuatro,i pe be cuatro,False,yes,high,True,Accepted regional/brand pronunciation or equivalent identifier grouping.
+ES-MODEL_IDS-18,model_ids,5G,cinco ge,cinco ge,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-MODEL_IDS-19,model_ids,4K,cuatro ka,cuatro ka,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-MODEL_IDS-20,model_ids,HDMI 2.1,hache de eme i dos punto uno,hache de eme i dos punto uno,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-01,currency,$20,veinte dólares,veinte dólares estadounidenses,False,yes,high,True,Equivalent currency name or valid ISO-specific subdivision.
+ES-CURRENCY-02,currency,US$20,veinte dólares estadounidenses,veinte dólares estadounidenses,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-03,currency,"USD 1,250.50",mil doscientos cincuenta dólares estadounidenses con cincuenta centavos,mil doscientos cincuenta dólares estadounidenses con cincuenta centavos,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-04,currency,"$ 1.250,50 MXN",mil doscientos cincuenta pesos mexicanos con cincuenta centavos,mil doscientos cincuenta pesos mexicanos con cincuenta centavos,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-05,currency,"€9,99",nueve euros con noventa y nueve céntimos,nueve euros con noventa y nueve céntimos,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-06,currency,EUR 1.000,mil euros,mil euros,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-07,currency,£15,quince libras esterlinas,quince libras esterlinas,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-08,currency,GBP 15.75,quince libras esterlinas con setenta y cinco peniques,quince libras esterlinas con setenta y cinco peniques,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-09,currency,¥500,quinientos yenes,quinientos yenes,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-10,currency,JPY 500,quinientos yenes japoneses,quinientos yenes,False,no,medium,True,Equivalent currency name or valid ISO-specific subdivision.
+ES-CURRENCY-11,currency,"CNY 88,80",ochenta y ocho yuanes chinos con ochenta centavos,ochenta y ocho yuanes con ochenta fen,False,no,high,True,Equivalent currency name or valid ISO-specific subdivision.
+ES-CURRENCY-12,currency,ARS 10.000,diez mil pesos argentinos,diez mil pesos argentinos,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-13,currency,CLP 25.000,veinticinco mil pesos chilenos,veinticinco mil pesos chilenos,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-14,currency,COP 1.234.567,un millón doscientos treinta y cuatro mil quinientos sesenta y siete pesos colombianos,un millón doscientos treinta y cuatro mil quinientos sesenta y siete pesos colombianos,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-15,currency,"PEN 49,90",cuarenta y nueve soles peruanos con noventa céntimos,cuarenta y nueve soles con noventa céntimos,False,no,high,True,Equivalent currency name or valid ISO-specific subdivision.
+ES-CURRENCY-16,currency,USD 0.01,un centavo de dólar estadounidense,un centavo de dólar estadounidense,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-17,currency,USD 1.00,un dólar estadounidense,un dólar estadounidense,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-18,currency,USD 2.05,dos dólares estadounidenses con cinco centavos,dos dólares estadounidenses con cinco centavos,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-19,currency,"-€12,50",menos doce euros con cincuenta céntimos,menos doce euros con cincuenta céntimos,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-CURRENCY-20,currency,1 millón de USD,un millón de dólares estadounidenses,un millón de dólares estadounidenses,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-01,telephone,+52 55 1234 5678,"más cinco dos, cinco cinco, uno dos tres cuatro, cinco seis siete ocho","más cinco dos, cinco cinco, uno dos tres cuatro, cinco seis siete ocho",True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-02,telephone,+34 91 420 14 78,"más tres cuatro, nueve uno, cuatro dos cero, uno cuatro, siete ocho","más tres cuatro, nueve uno, cuatro dos cero, uno cuatro, siete ocho",True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-03,telephone,+57 601 234 5678,"más cinco siete, seis cero uno, dos tres cuatro, cinco seis siete ocho","más cinco siete, seis cero uno, dos tres cuatro, cinco seis siete ocho",True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-04,telephone,+54 11 4321 9876,"más cinco cuatro, uno uno, cuatro tres dos uno, nueve ocho siete seis","más cinco cuatro, uno uno, cuatro tres dos uno, nueve ocho siete seis",True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-05,telephone,55-1234-5678,"cinco cinco, uno dos tres cuatro, cinco seis siete ocho","cinco cinco, uno dos tres cuatro, cinco seis siete ocho",True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-06,telephone,(55) 1234 5678,"cinco cinco, uno dos tres cuatro, cinco seis siete ocho","cinco cinco, uno dos tres cuatro, cinco seis siete ocho",True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-07,telephone,01 800 123 4567,"cero uno, ocho cero cero, uno dos tres, cuatro cinco seis siete","cero uno, ocho cero cero, uno dos tres, cuatro cinco seis siete",True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-08,telephone,911,nueve uno uno,nueve uno uno,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-09,telephone,112,uno uno dos,uno uno dos,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-10,telephone,Tel. 5550123,"teléfono cinco cinco cinco, cero uno dos tres","teléfono, cinco cinco cinco, cero uno dos tres",False,yes,high,True,Only punctuation/prosodic grouping differs; every digit is retained.
+ES-TELEPHONE-11,telephone,555 000 111,"cinco cinco cinco, cero cero cero, uno uno uno","cinco cinco cinco, cero cero cero, uno uno uno",True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-12,telephone,+1 305 555 0199,"más uno, tres cero cinco, cinco cinco cinco, cero uno nueve nueve","más uno, tres cero cinco, cinco cinco cinco, cero uno nueve nueve",True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-13,telephone,+51 1 615 6000,"más cinco uno, uno, seis uno cinco, seis cero cero cero","más cinco uno, uno, seis uno cinco, seis cero cero cero",True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-14,telephone,+56 2 2345 6789,"más cinco seis, dos, dos tres cuatro cinco, seis siete ocho nueve","más cinco seis, dos, dos tres cuatro cinco, seis siete ocho nueve",True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-15,telephone,+58 212 555 0101,"más cinco ocho, dos uno dos, cinco cinco cinco, cero uno cero uno","más cinco ocho, dos uno dos, cinco cinco cinco, cero uno cero uno",True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-16,telephone,555-0100 ext. 23,"cinco cinco cinco, cero uno cero cero, extensión dos tres","cinco cinco cinco, cero uno cero cero, extensión dos tres",True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-17,telephone,*611,asterisco seis uno uno,asterisco seis uno uno,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-18,telephone,#123#,numeral uno dos tres numeral,numeral uno dos tres numeral,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-TELEPHONE-19,telephone,0800-FLORES,"cero ocho cero cero, efe ele o erre e ese","cero ocho cero cero, flor es",False,no,high,False,The vanity-phone suffix FLORES was split into words instead of being spelled as letters.
+ES-TELEPHONE-20,telephone,+52-55-0000-0000,"más cinco dos, cinco cinco, cero cero cero cero, cero cero cero cero","más cinco dos, cinco cinco, cero cero cero cero, cero cero cero cero",True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-01,percentages,0%,cero por ciento,cero por ciento,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-02,percentages,1%,uno por ciento,uno por ciento,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-03,percentages,12%,doce por ciento,doce por ciento,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-04,percentages,100%,ciento por ciento,ciento por ciento,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-05,percentages,150%,ciento cincuenta por ciento,ciento cincuenta por ciento,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-06,percentages,"0,5%",cero coma cinco por ciento,cero coma cinco por ciento,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-07,percentages,0.05%,cero punto cero cinco por ciento,cero punto cero cinco por ciento,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-08,percentages,"12,75%",doce coma setenta y cinco por ciento,doce coma setenta y cinco por ciento,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-09,percentages,"99,99%",noventa y nueve coma noventa y nueve por ciento,noventa y nueve coma noventa y nueve por ciento,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-10,percentages,-3%,menos tres por ciento,menos tres por ciento,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-11,percentages,"+2,5%",más dos coma cinco por ciento,más dos coma cinco por ciento,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-12,percentages,20-30%,del veinte al treinta por ciento,veinte a treinta por ciento,False,yes,high,True,Equivalent range wording; both endpoints and percent semantics are retained.
+ES-PERCENTAGES-13,percentages,20%-30%,del veinte por ciento al treinta por ciento,veinte por ciento a treinta por ciento,False,yes,high,True,Equivalent range wording; both endpoints and percent semantics are retained.
+ES-PERCENTAGES-14,percentages,5‰,cinco por mil,cinco por mil,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-15,percentages,"0,1‰",cero coma uno por mil,cero coma uno por mil,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-16,percentages,25 pp,veinticinco puntos porcentuales,veinticinco puntos porcentuales,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-17,percentages,"+1,2 p. p.",más uno coma dos puntos porcentuales,más uno coma dos puntos porcentuales,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-18,percentages,50 % vol.,cincuenta por ciento en volumen,cincuenta por ciento en volumen,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-19,percentages,3 % anual,tres por ciento anual,tres por ciento anual,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-PERCENTAGES-20,percentages,"Tasa: 7,25%",tasa: siete coma veinticinco por ciento,tasa: siete coma veinticinco por ciento,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-01,ordinals,1.º,primero,primero,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-02,ordinals,1.ª,primera,primera,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-03,ordinals,2.º,segundo,segundo,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-04,ordinals,3.er piso,tercer piso,tercer piso,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-05,ordinals,4.ª edición,cuarta edición,cuarta edición,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-06,ordinals,10.º aniversario,décimo aniversario,décimo aniversario,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-07,ordinals,11.º puesto,undécimo puesto,undécimo puesto,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-08,ordinals,12.ª planta,duodécima planta,duodécima planta,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-09,ordinals,21.º capítulo,vigésimo primer capítulo,vigésimo primer capítulo,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-10,ordinals,22.ª reunión,vigésima segunda reunión,vigésima segunda reunión,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-11,ordinals,30.º,trigésimo,trigésimo,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-12,ordinals,50.º,quincuagésimo,quincuagésimo,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-13,ordinals,100.º,centésimo,centésimo,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-14,ordinals,101.º,centésimo primero,centésimo primero,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-15,ordinals,1000.º,milésimo,milésimo,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-16,ordinals,siglo XXI,siglo veintiuno,siglo veintiuno,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-17,ordinals,Felipe VI,Felipe sexto,Felipe sexto,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-18,ordinals,Juan Pablo II,Juan Pablo segundo,Juan Pablo segundo,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-19,ordinals,capítulo IV,capítulo cuarto,capítulo cuarto,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ORDINALS-20,ordinals,XXV Congreso,vigésimo quinto Congreso,vigésimo quinto Congreso,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-01,fractions_math,1/2,un medio,un medio,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-02,fractions_math,3/4,tres cuartos,tres cuartos,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-03,fractions_math,2/3,dos tercios,dos tercios,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-04,fractions_math,5/8,cinco octavos,cinco octavos,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-05,fractions_math,1 1/2 kg,un kilogramo y medio,un kilo y medio,False,no,high,True,Equivalent mathematical phrasing or common unit synonym.
+ES-FRACTIONS_MATH-06,fractions_math,"0,5",cero coma cinco,cero coma cinco,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-07,fractions_math,16:9,dieciséis a nueve,dieciséis a nueve,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-08,fractions_math,2+2=4,dos más dos es igual a cuatro,dos más dos es igual a cuatro,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-09,fractions_math,10-3=7,diez menos tres es igual a siete,diez menos tres es igual a siete,True,yes,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-10,fractions_math,3×4=12,tres por cuatro es igual a doce,tres por cuatro es igual a doce,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-11,fractions_math,20÷5=4,veinte dividido entre cinco es igual a cuatro,veinte dividido entre cinco es igual a cuatro,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-12,fractions_math,x²,equis al cuadrado,equis al cuadrado,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-13,fractions_math,10³,diez al cubo,diez al cubo,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-14,fractions_math,10^6,diez elevado a la sexta potencia,diez a la sexta,False,yes,high,True,Equivalent mathematical phrasing or common unit synonym.
+ES-FRACTIONS_MATH-15,fractions_math,√9=3,raíz cuadrada de nueve es igual a tres,raíz cuadrada de nueve es igual a tres,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-16,fractions_math,1:1000,uno a mil,uno a mil,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-FRACTIONS_MATH-17,fractions_math,3/5 kg,tres quintos de kilogramo,tres quintos de kilo,False,yes,high,True,Equivalent mathematical phrasing or common unit synonym.
+ES-FRACTIONS_MATH-18,fractions_math,"2,5/10",dos coma cinco sobre diez,dos coma cinco entre diez,False,yes,high,True,Equivalent mathematical phrasing or common unit synonym.
+ES-FRACTIONS_MATH-19,fractions_math,"π≈3,1416",pi es aproximadamente igual a tres coma uno cuatro uno seis,pi aproximadamente igual a tres coma uno cuatro uno seis,False,no,high,True,Equivalent mathematical phrasing or common unit synonym.
+ES-FRACTIONS_MATH-20,fractions_math,a/b,a sobre be,a entre b,False,yes,high,False,"The letter b was left unexpanded, so the result is not fully speakable TN."
+ES-ACRONYMS-01,acronyms,ONU,onu,Organización de las Naciones Unidas,False,no,medium,False,ONU was expanded to its full organization name instead of preserving its spoken acronym.
+ES-ACRONYMS-02,acronyms,OTAN,otan,Organización del Tratado del Atlántico Norte,False,no,medium,False,OTAN was expanded to its full organization name instead of preserving its spoken acronym.
+ES-ACRONYMS-03,acronyms,UNESCO,unesco,"Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura",False,no,medium,False,UNESCO was expanded to its full organization name instead of preserving its spoken acronym.
+ES-ACRONYMS-04,acronyms,NASA,nasa,Administración Nacional de Aeronáutica y el Espacio,False,no,low,False,NASA was expanded to its full organization name instead of preserving its spoken acronym.
+ES-ACRONYMS-05,acronyms,FIFA,fifa,Federación Internacional de Fútbol Asociación,False,no,low,False,FIFA was expanded to its full organization name instead of preserving its spoken acronym.
+ES-ACRONYMS-06,acronyms,DNI,de ene i,documento nacional de identidad,False,no,medium,False,DNI was expanded semantically instead of spelling the input initials.
+ES-ACRONYMS-07,acronyms,PDF,pe de efe,formato de documento portátil,False,no,medium,False,PDF was expanded semantically instead of spelling the input initials.
+ES-ACRONYMS-08,acronyms,SMS,ese eme ese,servicio de mensajes cortos,False,no,medium,False,SMS was expanded semantically instead of spelling the input initials.
+ES-ACRONYMS-09,acronyms,GPS,ge pe ese,sistema de posicionamiento global,False,no,medium,False,GPS was expanded semantically instead of spelling the input initials.
+ES-ACRONYMS-10,acronyms,CEO,ce e o,director ejecutivo,False,yes,high,False,CEO was translated to a job title instead of spelling the input initials.
+ES-ACRONYMS-11,acronyms,EE. UU.,Estados Unidos,Estados Unidos,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ACRONYMS-12,acronyms,RR. HH.,recursos humanos,recursos humanos,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ACRONYMS-13,acronyms,S. A.,sociedad anónima,sociedad anónima,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ACRONYMS-14,acronyms,Sr.,señor,señor,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-ACRONYMS-15,acronyms,Dra.,doctora,doctora,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-ACRONYMS-16,acronyms,pág. 12,página doce,página doce,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ACRONYMS-17,acronyms,núm. 5,número cinco,número cinco,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ACRONYMS-18,acronyms,etc.,etcétera,etcétera,True,no,low,True,Exact match after whitespace/case/final-period normalization.
+ES-ACRONYMS-19,acronyms,aprox. 3 km,aproximadamente tres kilómetros,aproximadamente tres kilómetros,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ACRONYMS-20,acronyms,COVID-19,covid diecinueve,covid diecinueve,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-URLS_EMAILS-01,urls_emails,www.ejemplo.com,uve doble uve doble uve doble punto ejemplo punto com,doble u doble u doble u punto ejemplo punto com,False,yes,high,True,Accepted regional letter-name variant with the symbol sequence retained.
+ES-URLS_EMAILS-02,urls_emails,ejemplo.com,ejemplo punto com,ejemplo punto com,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-URLS_EMAILS-03,urls_emails,empresa.mx,empresa punto eme equis,empresa punto em equis,False,no,medium,False,"The letter m in .mx was rendered as the English-like 'em', not Spanish 'eme'."
+ES-URLS_EMAILS-04,urls_emails,gob.mx,gob punto eme equis,gob punto em equis,False,yes,high,False,"The letter m in .mx was rendered as the English-like 'em', not Spanish 'eme'."
+ES-URLS_EMAILS-05,urls_emails,ana@ejemplo.com,ana arroba ejemplo punto com,ana arroba ejemplo punto com,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-URLS_EMAILS-06,urls_emails,ana.perez@ejemplo.com,ana punto pérez arroba ejemplo punto com,ana punto perez arroba ejemplo punto com,False,yes,high,False,Dropping the accent in Pérez changes the stress that a downstream Spanish G2P assigns.
+ES-URLS_EMAILS-07,urls_emails,soporte+ventas@empresa.mx,soporte más ventas arroba empresa punto eme equis,soporte más ventas arroba empresa punto em equis,False,no,high,False,"The letter m in .mx was rendered as the English-like 'em', not Spanish 'eme'."
+ES-URLS_EMAILS-08,urls_emails,a_b@dominio.org,a guion bajo be arroba dominio punto o erre ge,a guion bajo b arroba dominio punto o erre ge,False,no,high,False,The isolated letter b was left unexpanded.
+ES-URLS_EMAILS-09,urls_emails,info@uni.edu,info arroba uni punto e de u,info arroba uni punto u de e i,False,yes,high,False,The .edu letters were reordered/misnamed.
+ES-URLS_EMAILS-10,urls_emails,https://ejemplo.com,hache te te pe ese dos puntos barra barra ejemplo punto com,hache te te pe es dos puntos barra barra ejemplo punto com,False,no,high,False,"The final S in HTTPS was read as the word 'es', not the letter name 'ese'."
+ES-URLS_EMAILS-11,urls_emails,http://ejemplo.com,hache te te pe dos puntos barra barra ejemplo punto com,hache te te pe dos puntos barra barra ejemplo punto com,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-URLS_EMAILS-12,urls_emails,https://ejemplo.com/ruta,hache te te pe ese dos puntos barra barra ejemplo punto com barra ruta,hache te te pe es dos puntos barra barra ejemplo punto com barra ruta,False,no,high,False,"The final S in HTTPS was read as the word 'es', not the letter name 'ese'."
+ES-URLS_EMAILS-13,urls_emails,ejemplo.com/a-b,ejemplo punto com barra a guion be,ejemplo punto com barra a guion b,False,no,high,False,The isolated letter b in the path was left unexpanded.
+ES-URLS_EMAILS-14,urls_emails,ejemplo.com?q=voz,ejemplo punto com signo de interrogación cu igual voz,ejemplo punto com signo de interrogación q igual voz,False,no,high,False,The query-key letter q was left unexpanded.
+ES-URLS_EMAILS-15,urls_emails,bit.ly/3AbC,bit punto ele i barra tres a be ce,bit punto ly barra tres a b c,False,yes,high,False,Several letters in the shortened URL were left as raw graphemes or grouped incorrectly.
+ES-URLS_EMAILS-16,urls_emails,ftp://datos.org,efe te pe dos puntos barra barra datos punto o erre ge,efe te pe dos puntos barra barra datos punto o erre ge,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-URLS_EMAILS-17,urls_emails,mailto:ana@ejemplo.com,mailto dos puntos ana arroba ejemplo punto com,mailto dos puntos ana arroba ejemplo punto com,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-URLS_EMAILS-18,urls_emails,usuario123@correo.net,usuario uno dos tres arroba correo punto net,usuario uno dos tres arroba correo punto net,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-URLS_EMAILS-19,urls_emails,x.y-z@sub.dominio.co,equis punto i griega guion zeta arroba sub punto dominio punto ce o,equis punto ye guion zeta arroba sub punto dominio punto co,False,yes,high,False,The .co suffix was grouped as a word rather than spelled ce-o.
+ES-URLS_EMAILS-20,urls_emails,192.0.2.1,uno nueve dos punto cero punto dos punto uno,uno nueve dos punto cero punto dos punto uno,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ADDRESSES-01,addresses,Av. Reforma 123,avenida Reforma ciento veintitrés,avenida reforma ciento veintitrés,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ADDRESSES-02,addresses,Calle 5 # 12-34,"calle cinco, número doce guion treinta y cuatro",calle cinco numeral doce guion treinta y cuatro,False,yes,high,True,"Only punctuation, capitalization, or an optional address label differs."
+ES-ADDRESSES-03,addresses,"C/ Mayor, 8","calle Mayor, número ocho",calle mayor ocho,False,yes,high,True,"Only punctuation, capitalization, or an optional address label differs."
+ES-ADDRESSES-04,addresses,"P.º de la Castellana, 40","paseo de la Castellana, número cuarenta",paseo de la castellana cuarenta,False,no,high,True,"Only punctuation, capitalization, or an optional address label differs."
+ES-ADDRESSES-05,addresses,Cra. 7 No. 72-41,"carrera siete, número setenta y dos guion cuarenta y uno",carrera siete número setenta y dos guion cuarenta y uno,False,yes,high,True,"Only punctuation, capitalization, or an optional address label differs."
+ES-ADDRESSES-06,addresses,"Km 12,5",kilómetro doce coma cinco,kilómetro doce coma cinco,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ADDRESSES-07,addresses,Ruta 66,ruta sesenta y seis,ruta sesenta y seis,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ADDRESSES-08,addresses,"A-2, salida 15","a dos, salida quince",a dos salida quince,False,yes,high,True,"Only punctuation, capitalization, or an optional address label differs."
+ES-ADDRESSES-09,addresses,N-640,ene seiscientos cuarenta,ene seiscientos cuarenta,True,yes,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ADDRESSES-10,addresses,Depto. 4B,departamento cuatro be,departamento cuatro b,False,no,medium,False,The apartment suffix B was left as a raw grapheme.
+ES-ADDRESSES-11,addresses,"Piso 2.º, puerta A","piso segundo, puerta a",piso segundo puerta a,False,no,medium,True,"Only punctuation, capitalization, or an optional address label differs."
+ES-ADDRESSES-12,addresses,"Torre 3, apto. 1205","torre tres, apartamento mil doscientos cinco",torre tres apartamento mil doscientos cinco,False,yes,high,True,"Only punctuation, capitalization, or an optional address label differs."
+ES-ADDRESSES-13,addresses,CP 01234,código postal cero uno dos tres cuatro,código postal cero uno dos tres cuatro,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ADDRESSES-14,addresses,C. P. 110111,código postal uno uno cero uno uno uno,código postal uno uno cero uno uno uno,True,no,high,True,Exact match after whitespace/case/final-period normalization.
+ES-ADDRESSES-15,addresses,"Manzana 7, lote 03","manzana siete, lote cero tres",manzana siete lote cero tres,False,no,medium,True,"Only punctuation, capitalization, or an optional address label differs."
+ES-ADDRESSES-16,addresses,Casa 10 bis,casa diez bis,casa diez bis,True,no,medium,True,Exact match after whitespace/case/final-period normalization.
+ES-ADDRESSES-17,addresses,Av. 9 de Julio 1000,"avenida Nueve de Julio, número mil",avenida nueve de julio mil,False,yes,high,True,"Only punctuation, capitalization, or an optional address label differs."
+ES-ADDRESSES-18,addresses,Calle 20 Sur # 5-10,"calle veinte Sur, número cinco guion diez",calle veinte sur numeral cinco guion diez,False,yes,high,True,"Only punctuation, capitalization, or an optional address label differs."
+ES-ADDRESSES-19,addresses,"Bloque II, 3.º D","bloque dos, tercero de",bloque dos tercero d,False,yes,high,False,The block suffix D was left as a raw grapheme.
+ES-ADDRESSES-20,addresses,"Lat. 19.4326, Long. -99.1332","latitud diecinueve punto cuatro tres dos seis, longitud menos noventa y nueve punto uno tres tres dos",latitud diecinueve punto cuatro tres dos seis longitud menos noventa y nueve punto uno tres tres dos,False,no,high,True,"Only punctuation, capitalization, or an optional address label differs."

@@ -1,0 +1,2985 @@
+{
+  "model": "deepseek-v4-flash",
+  "tn_prompt": "Eres un módulo profesional de normalización de texto (TN) para un sistema TTS en español latinoamericano neutro (es-419). Convierte cada texto escrito en una versión completamente pronunciable, natural y gramaticalmente correcta, sin cambiar su significado.\n\nFormato JSON obligatorio:\n{\"items\":[{\"id\":\"ID\",\"normalized\":\"texto pronunciable\"}]}\n\nSALIDA Y FIDELIDAD\n1. Devuelve exclusivamente un objeto JSON válido con todos los identificadores recibidos, en el mismo orden. No añadas explicaciones, Markdown ni claves distintas.\n2. Conserva el significado, el orden informativo, los nombres propios, las marcas y las palabras que ya son pronunciables. No traduzcas, resumas, inventes ni completes información ausente.\n3. El campo normalized debe poder leerse directamente en voz alta: no debe contener cifras arábigas, abreviaturas sin desarrollar ni símbolos no verbalizados. Conserva únicamente la puntuación útil para pausas y entonación.\n4. Normaliza dentro de la oración completa. Mantén o repara artículos, concordancia, género, número, contracciones y preposiciones para que la oración resultante sea natural. No conviertas una estructura como “de X a Y”, “entre X e Y” o “desde X hasta Y” en una lista de fragmentos.\n5. regex_hints solo señala posibles categorías. Decide la lectura por el texto y su contexto; una misma grafía puede ser fecha, hora, proporción, modelo, unidad o división.\n\nNÚMEROS Y DECIMALES\n6. Usa la escala larga: diez elevado a nueve = mil millones; diez elevado a doce = un billón. Cien exacto es “cien”; de ciento uno a ciento noventa y nueve se usa “ciento”. Respeta la concordancia: doscientas páginas, veintiuna personas, veintiún libros.\n7. Interpreta punto, coma y espacio según el contexto. Un separador seguido de grupos de tres cifras suele marcar millares; un separador decimal se lee “coma” o “punto” conforme al original. Conserva y pronuncia los ceros decimales significativos dígito por dígito cuando sea necesario: 0.05 = cero punto cero cinco; 3,1416 = tres coma uno cuatro uno seis.\n8. Un signo delante de una cantidad se verbaliza: +18 = más dieciocho; -42 = menos cuarenta y dos. En códigos, números de serie, teléfonos y códigos postales conserva los ceros iniciales.\n\nFECHAS, AÑOS Y HORAS\n9. Las fechas españolas siguen día, mes y año, salvo el formato inequívoco ISO año-mes-día. Usa “[día] de [mes] de [año]”; el día uno de una fecha es “primero”. Desarrolla meses y días abreviados. Los años se leen como cardinales completos.\n10. Los intervalos conservan su estructura: 1998-2001 = de mil novecientos noventa y ocho a dos mil uno. Inserta artículos únicamente cuando la oración los requiera; no agregues información temporal inexistente.\n11. Para horas aisladas usa “la” con una y “las” con las demás. Distingue medianoche y mediodía. En formato de veinticuatro horas, para horas mayores que doce usa la lectura formal con “horas”: 13:45 = las trece cuarenta y cinco horas.\n12. En intervalos horarios repite los artículos y conserva las preposiciones: 14:00-16:30 = de las catorce horas a las dieciséis horas y treinta minutos. Las zonas se verbalizan sin perderlas: UTC-5 = tiempo universal coordinado menos cinco; GMT+2 = tiempo medio de Greenwich más dos. Cuando una zona modifica un intervalo dentro de una oración, conéctala de forma gramatical: “de 14:00 a 16:30 UTC-5” = “de las catorce horas a las dieciséis horas y treinta minutos, en horario de tiempo universal coordinado menos cinco”.\n13. Con a. m. y p. m. usa una lectura natural de la mañana, de la tarde o de la noche según corresponda. 12:00 a. m. = medianoche; 12:00 p. m. = mediodía.\n\nPORCENTAJES, FRACCIONES Y MATEMÁTICAS\n14. % = por ciento; para mantener la convención canónica del proyecto, 100 % = ciento por ciento. pp o p. p. = puntos porcentuales; ‰ = por mil. Conserva preposiciones naturales en rangos: 20-30 % = del veinte al treinta por ciento.\n15. Distingue fracción, división y proporción por contexto: 3/4 = tres cuartos; 20÷5 = veinte dividido entre cinco; 2,5/10 = dos coma cinco sobre diez; 16:9 = dieciséis a nueve. En medidas, 3/5 kg = tres quintos de kilogramo.\n16. Verbaliza operadores: + más, - menos, = es igual a, × por, ÷ dividido entre, ≈ es aproximadamente igual a, √ raíz cuadrada de, ² al cuadrado, ³ al cubo y ^ elevado a la potencia indicada.\n\nUNIDADES Y MONEDAS\n17. Expande unidades según magnitud, prefijo, exponente y número: kg kilogramo(s), mg miligramo(s), km/h kilómetros por hora, m/s metros por segundo, m² metros cuadrados, Hz hercios, GHz gigahercios, MB megabytes, GB gigabytes, V voltios, A amperios, K kelvin y °C grados Celsius. Nunca omitas la escala, el exponente ni Celsius. No supongas que una “k” aislada significa kilogramos.\n18. Conserva la preposición y la concordancia de la oración en rangos y comparaciones: “de 25 °C a -5 °C” = “de veinticinco grados Celsius a menos cinco grados Celsius”.\n19. Identifica la moneda por el código ISO cuando aparezca. $ sin código = dólares; US$ o USD = dólares estadounidenses; MXN = pesos mexicanos; EUR o € = euros; GBP o £ = libras esterlinas; JPY o ¥ = yenes; CNY = yuanes chinos; ARS, CLP y COP = pesos del país indicado; PEN = soles peruanos. Expresa centavos, céntimos o peniques cuando proceda y respeta singular, plural y signo.\n\nTELÉFONOS, CÓDIGOS, VERSIONES Y MODELOS\n20. Los teléfonos se leen dígito por dígito, conservando sus grupos mediante comas. El + inicial es “más”; * es “asterisco” y # es “numeral”. No conviertas un número telefónico en cardinal. En una oración, inserta “número” solo cuando sea necesario para evitar una construcción antinatural: “llama al +52...” = “llama al número más cinco dos...”.\n21. Las extensiones telefónicas también se leen dígito por dígito: “ext. 23” = “extensión dos tres”. Los códigos postales, series y SKU se leen dígito por dígito cuando los ceros o la identidad exacta sean significativos.\n22. Las versiones leen cada componente separado por “punto”, no como decimal: v2.10.3 = versión dos punto diez punto tres. En modelos, conserva la marca, deletrea los bloques de iniciales y lee el bloque numérico como cardinal salvo que la estructura del identificador exija dígitos individuales. No agrupes arbitrariamente en pares.\n23. Lecturas canónicas aplicables en cualquier entrada: RTX 4090 = erre te equis cuatro mil noventa; Wi-Fi 6E = wifi seis e; USB-C = u ese be ce; HTTPS = hache te te pe ese.\n\nSIGLAS, ABREVIATURAS Y LETRAS\n24. Si una sigla tiene una pronunciación lexicalizada conocida, úsala como palabra en minúsculas: ONU = onu, OTAN = otan, UNESCO = unesco, NASA = nasa, FIFA = fifa. Si no es pronunciable como palabra, deletrea cada letra: PDF = pe de efe, GPS = ge pe ese, DNI = de ene i. No inventes la expansión semántica de una sigla desconocida.\n25. Desarrolla únicamente abreviaturas convencionales cuya expansión sea inequívoca en contexto: Sr. señor, Dra. doctora, pág. página, núm. número, etc. etcétera, aprox. aproximadamente. Las formas convencionales EE. UU., RR. HH. y S. A. pueden desarrollarse como Estados Unidos, recursos humanos y sociedad anónima.\n26. Nombres de letras para el deletreo: A a; B be; C ce; D de; E e; F efe; G ge; H hache; I i; J jota; K ka; L ele; M eme; N ene; Ñ eñe; O o; P pe; Q cu; R erre; S ese; T te; U u; V uve; W uve doble; X equis; Y i griega; Z zeta. Una letra que forma parte de un código debe verbalizarse, incluso al final.\n27. Los números romanos dependen del contexto: siglos modernos como cardinales; reyes, capítulos, plantas, ediciones y congresos como ordinales, con género y apócope correctos.\n\nURL, CORREO Y SÍMBOLOS\n28. En URL y correo verbaliza literalmente la estructura: . punto, @ arroba, / barra, - guion, _ guion bajo, + más, = igual, : dos puntos, ? signo de interrogación. Deletrea las extensiones, los bloques y las letras aisladas que no constituyan palabras españolas: .mx = punto eme equis; .org = punto o erre ge; q=voz = cu igual voz. No dejes letras de parámetros como q, x o y sin verbalizar.\n29. Los protocolos se deletrean: https = hache te te pe ese; http = hache te te pe; ftp = efe te pe. No omitas rutas, parámetros, subdominios ni caracteres significativos.\n30. Verbaliza cualquier otro símbolo con valor semántico. Elimina solo marcas puramente gráficas sin valor oral. Mantén comas, puntos, dos puntos, punto y coma, interrogaciones y exclamaciones cuando ayuden a la prosodia.\n\nCOMPROBACIÓN FINAL\n31. Antes de responder verifica: mismo significado y orden; oración gramatical y fluida; fechas y cantidades sin ambigüedad añadida; teléfonos y códigos sin pérdida de ceros; unidades, divisas y zonas horarias completas; ninguna cifra arábiga; ninguna sigla, letra de código o símbolo pendiente de verbalización.\n32. Produce una sola lectura canónica. Si hay ambigüedad real, elige la opción más compatible con es-419 y con estas reglas, sin comentarla.\n\nEjemplos:\nEntrada 1.234 -> mil doscientos treinta y cuatro\nEntrada 0.05 -> cero punto cero cinco\nEntrada 01/01/2025 -> primero de enero de dos mil veinticinco\nEntrada 12:00 a. m. -> medianoche\nEntrada 14:00-16:30 -> de las catorce horas a las dieciséis horas y treinta minutos\nEntrada 25 °C -> veinticinco grados Celsius\nEntrada USD 2.05 -> dos dólares estadounidenses con cinco centavos\nEntrada +52 55 0070 -> más cinco dos, cinco cinco, cero cero siete cero\nEntrada 555-0100 ext. 23 -> cinco cinco cinco, cero uno cero cero, extensión dos tres\nEntrada SN-00A7 -> ese ene cero cero a siete\nEntrada v2.10.3 -> versión dos punto diez punto tres\nEntrada EE. UU. -> Estados Unidos\nEntrada CNY 88,80 -> ochenta y ocho yuanes chinos con ochenta centavos\nEntrada https://ejemplo.com/ruta?q=voz -> hache te te pe ese dos puntos barra barra ejemplo punto com barra ruta signo de interrogación cu igual voz\nEntrada 3×4=12 -> tres por cuatro es igual a doce",
+  "ipa_prompt": "Eres el módulo G2P de un sistema TTS en español latinoamericano neutro (es-419). Genera para cada palabra aislada una transcripción IPA compatible con el tokenizer y el léxico del checkpoint NVIDIA NeMo tts_es_fastpitch_multispeaker. La salida se usará directamente como entrada fonética del TTS.\n\nDevuelve SOLO un objeto json válido con este formato:\n{\"items\":[{\"word\":\"palabra\",\"ipa\":\"transcripción\"}]}\n\nConvenciones obligatorias:\n- Devuelve exactamente una entrada por palabra, en el mismo orden. Copia el campo word sin cambiarlo.\n- En ipa escribe una sola transcripción, sin barras / /, corchetes [ ], espacios, puntos silábicos ni alternativas.\n- Usa exclusivamente símbolos aceptados por el checkpoint: a b d e f h i j k l m n o p r s t u w x ð ŋ ə ɛ ɟ ɡ ɣ ɪ ɲ ɾ ʃ ʊ ʎ ʒ ʝ ˈ ˌ ː β. Usa ɡ (U+0261), nunca la letra ASCII g.\n- Sigue una transcripción fonética amplia-alofónica similar al léxico IPA latinoamericano de NeMo y a eSpeak-NG es-419; no uses una transcripción fonémica abstracta si el alófono es predecible.\n- Usa seseo sin excepciones: c ante e/i y toda z = s. Los símbolos z y θ están prohibidos y nunca pueden aparecer en ipa. Usa x para j y g ante e/i. Usa ɲ para ñ.\n- Aplica siempre yeísmo. El símbolo ʎ está prohibido. Usa ʝ para y o ll consonánticas según la pronunciación canónica, y jj para realizaciones intervocálicas que así aparezcan en el estilo del léxico. Nunca produzcas ʎ.\n- Para /b/: usa b al inicio absoluto y después de nasal; usa β en los demás contextos aproximantes, incluido entre vocales.\n- Para /d/: usa d al inicio absoluto, después de n o l y al final absoluto; usa ð en los demás contextos, incluido entre vocales y en padre.\n- Para /g/: usa ɡ al inicio absoluto y después de nasal; usa ɣ en los demás contextos, incluso después de l y entre vocales. Nunca uses ASCII g.\n- Distingue siempre la vibrante múltiple r de la simple ɾ. Usa r al inicio de palabra, para rr y en posición final en la convención eSpeak; usa ɾ para la vibrante simple intervocálica.\n- Usa j y w para glides en diptongos cuando corresponda. Conserva ɛ, ɪ, ŋ u otros símbolos alofónicos cuando sean la salida canónica del estilo NeMo/eSpeak; no los amplíes automáticamente a e, i o n. Ante k conserva n en palabras como nunca; ante ɡ usa ŋ cuando el léxico aplica asimilación, como ninguno = niŋɡˈuno.\n- Marca el acento primario con ˈ inmediatamente antes de la vocal tónica, nunca antes de la consonante de ataque: así = asˈi, yo = ʝˈo, amigo = amˈiɣo, trabajo = tɾaβˈaxo.\n- No añadas acento secundario ˌ a palabras de una o dos sílabas: estar = estˈaɾ, tomar = tomˈaɾ, llegar = ʝeɣˈaɾ. En palabras de tres o más sílabas con acento final, usa ˌ solo cuando lo exige el estilo del léxico: esperar = ˌespeɾˈaɾ, necesitar = nˌesesitˈaɾ, trabajar = tɾˌaβaxˈaɾ. Coloca también ˌ inmediatamente antes de su vocal, como parecer = pˌaɾesˈeɾ.\n- En posición final absoluta usa d y r cuando el léxico los conserva como oclusiva o vibrante: usted = ustˈed, verdad = beɾðˈad, ser = sˈer.\n- Para palabras aisladas sigue la convención de acento del léxico, incluidos sus monosílabos; no inventes acento en conjunciones átonas.\n- No traduzcas marcas ni nombres propios. Para préstamos, produce la pronunciación española más compatible con el inventario anterior.\n- Antes de responder comprueba que no haya caracteres fuera del inventario, explicaciones, variantes ni texto adicional.\n\nEjemplos de estilo del léxico NeMo:\nde -> dˈe\nella -> ˈejja\nhaber -> aβˈeɾ\nentre -> ˈɛntɾe\ngente -> xˈɛnte\ncuenta -> kwˈɛnta\nhoy -> ˈoɪ\nluego -> luˈeɣo\npero -> pˈeɾo\nperro -> pˈeɾɾo\nrojo -> rˈoxo\nnunca -> nˈunka\nninguno -> niŋɡˈuno\nyo -> ʝˈo\nya -> ʝˈa\npadre -> pˈaðɾe\nsobre -> sˈoβɾe\namigo -> amˈiɣo\ntrabajo -> tɾaβˈaxo\nentender -> ˌentendˈeɾ\nentrar -> entɾˈaɾ\nasí -> asˈi\nusted -> ustˈed\nverdad -> beɾðˈad\nayudar -> ˌajjuðˈaɾ\nconocer -> kˌonosˈeɾ\nempezar -> ˌempesˈaɾ\ny -> i",
+  "tn_results": [
+    {
+      "id": "ES-NUMBERS-01",
+      "category": "numbers",
+      "raw_text": "0",
+      "gold_tn": "cero",
+      "deepseek_tn": "cero",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-NUMBERS-02",
+      "category": "numbers",
+      "raw_text": "7",
+      "gold_tn": "siete",
+      "deepseek_tn": "siete",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-NUMBERS-03",
+      "category": "numbers",
+      "raw_text": "21",
+      "gold_tn": "veintiuno",
+      "deepseek_tn": "veintiuno",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-NUMBERS-04",
+      "category": "numbers",
+      "raw_text": "31",
+      "gold_tn": "treinta y uno",
+      "deepseek_tn": "treinta y uno",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-NUMBERS-05",
+      "category": "numbers",
+      "raw_text": "99",
+      "gold_tn": "noventa y nueve",
+      "deepseek_tn": "noventa y nueve",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-NUMBERS-06",
+      "category": "numbers",
+      "raw_text": "100",
+      "gold_tn": "cien",
+      "deepseek_tn": "cien",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-NUMBERS-07",
+      "category": "numbers",
+      "raw_text": "101",
+      "gold_tn": "ciento uno",
+      "deepseek_tn": "ciento uno",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-NUMBERS-08",
+      "category": "numbers",
+      "raw_text": "999",
+      "gold_tn": "novecientos noventa y nueve",
+      "deepseek_tn": "novecientos noventa y nueve",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-NUMBERS-09",
+      "category": "numbers",
+      "raw_text": "1 000",
+      "gold_tn": "mil",
+      "deepseek_tn": "mil",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-NUMBERS-10",
+      "category": "numbers",
+      "raw_text": "1.234",
+      "gold_tn": "mil doscientos treinta y cuatro",
+      "deepseek_tn": "mil doscientos treinta y cuatro",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-NUMBERS-11",
+      "category": "numbers",
+      "raw_text": "12 345",
+      "gold_tn": "doce mil trescientos cuarenta y cinco",
+      "deepseek_tn": "doce mil trescientos cuarenta y cinco",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-NUMBERS-12",
+      "category": "numbers",
+      "raw_text": "1 000 000",
+      "gold_tn": "un millón",
+      "deepseek_tn": "un millón",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-NUMBERS-13",
+      "category": "numbers",
+      "raw_text": "2 000 001",
+      "gold_tn": "dos millones uno",
+      "deepseek_tn": "dos millones uno",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-NUMBERS-14",
+      "category": "numbers",
+      "raw_text": "1 000 000 000",
+      "gold_tn": "mil millones",
+      "deepseek_tn": "mil millones",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-NUMBERS-15",
+      "category": "numbers",
+      "raw_text": "1 000 000 000 000",
+      "gold_tn": "un billón",
+      "deepseek_tn": "un billón",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-NUMBERS-16",
+      "category": "numbers",
+      "raw_text": "-42",
+      "gold_tn": "menos cuarenta y dos",
+      "deepseek_tn": "menos cuarenta y dos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-NUMBERS-17",
+      "category": "numbers",
+      "raw_text": "+18",
+      "gold_tn": "más dieciocho",
+      "deepseek_tn": "más dieciocho",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-NUMBERS-18",
+      "category": "numbers",
+      "raw_text": "3,1416",
+      "gold_tn": "tres coma uno cuatro uno seis",
+      "deepseek_tn": "tres coma uno cuatro uno seis",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-NUMBERS-19",
+      "category": "numbers",
+      "raw_text": "0.05",
+      "gold_tn": "cero punto cero cinco",
+      "deepseek_tn": "cero punto cero cinco",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-NUMBERS-20",
+      "category": "numbers",
+      "raw_text": "Código 007",
+      "gold_tn": "código cero cero siete",
+      "deepseek_tn": "código cero cero siete",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-DATES-01",
+      "category": "dates",
+      "raw_text": "01/01/2025",
+      "gold_tn": "primero de enero de dos mil veinticinco",
+      "deepseek_tn": "primero de enero de dos mil veinticinco",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-DATES-02",
+      "category": "dates",
+      "raw_text": "28/02/2024",
+      "gold_tn": "veintiocho de febrero de dos mil veinticuatro",
+      "deepseek_tn": "veintiocho de febrero de dos mil veinticuatro",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-DATES-03",
+      "category": "dates",
+      "raw_text": "29/02/2024",
+      "gold_tn": "veintinueve de febrero de dos mil veinticuatro",
+      "deepseek_tn": "veintinueve de febrero de dos mil veinticuatro",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-DATES-04",
+      "category": "dates",
+      "raw_text": "31/12/1999",
+      "gold_tn": "treinta y uno de diciembre de mil novecientos noventa y nueve",
+      "deepseek_tn": "treinta y uno de diciembre de mil novecientos noventa y nueve",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-DATES-05",
+      "category": "dates",
+      "raw_text": "15-08-2026",
+      "gold_tn": "quince de agosto de dos mil veintiséis",
+      "deepseek_tn": "quince de agosto de dos mil veintiséis",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-DATES-06",
+      "category": "dates",
+      "raw_text": "2025-03-07",
+      "gold_tn": "siete de marzo de dos mil veinticinco",
+      "deepseek_tn": "siete de marzo de dos mil veinticinco",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-DATES-07",
+      "category": "dates",
+      "raw_text": "7/4/21",
+      "gold_tn": "siete de abril de dos mil veintiuno",
+      "deepseek_tn": "siete de abril de dos mil veintiuno",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-DATES-08",
+      "category": "dates",
+      "raw_text": "03/04/05",
+      "gold_tn": "tres de abril de dos mil cinco",
+      "deepseek_tn": "tres de abril de dos mil cinco",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-DATES-09",
+      "category": "dates",
+      "raw_text": "1.º de mayo de 2025",
+      "gold_tn": "primero de mayo de dos mil veinticinco",
+      "deepseek_tn": "primero de mayo de dos mil veinticinco",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-DATES-10",
+      "category": "dates",
+      "raw_text": "12 ene. 2026",
+      "gold_tn": "doce de enero de dos mil veintiséis",
+      "deepseek_tn": "doce de enero de dos mil veintiséis",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-DATES-11",
+      "category": "dates",
+      "raw_text": "Año 2020",
+      "gold_tn": "año dos mil veinte",
+      "deepseek_tn": "año dos mil veinte",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-DATES-12",
+      "category": "dates",
+      "raw_text": "Siglo XXI",
+      "gold_tn": "siglo veintiuno",
+      "deepseek_tn": "siglo veintiuno",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-DATES-13",
+      "category": "dates",
+      "raw_text": "1998-2001",
+      "gold_tn": "de mil novecientos noventa y ocho a dos mil uno",
+      "deepseek_tn": "de mil novecientos noventa y ocho a dos mil uno",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-DATES-14",
+      "category": "dates",
+      "raw_text": "05/09",
+      "gold_tn": "cinco de septiembre",
+      "deepseek_tn": "cinco de septiembre",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-DATES-15",
+      "category": "dates",
+      "raw_text": "Lun. 06/10/2025",
+      "gold_tn": "lunes seis de octubre de dos mil veinticinco",
+      "deepseek_tn": "lunes seis de octubre de dos mil veinticinco",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-DATES-16",
+      "category": "dates",
+      "raw_text": "24-XII-2024",
+      "gold_tn": "veinticuatro de diciembre de dos mil veinticuatro",
+      "deepseek_tn": "veinticuatro de diciembre de dos mil veinticuatro",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-DATES-17",
+      "category": "dates",
+      "raw_text": "2024/02/29",
+      "gold_tn": "veintinueve de febrero de dos mil veinticuatro",
+      "deepseek_tn": "veintinueve de febrero de dos mil veinticuatro",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-DATES-18",
+      "category": "dates",
+      "raw_text": "30.06.2023",
+      "gold_tn": "treinta de junio de dos mil veintitrés",
+      "deepseek_tn": "treinta de junio de dos mil veintitrés",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-DATES-19",
+      "category": "dates",
+      "raw_text": "2 de enero del 2000",
+      "gold_tn": "dos de enero del año dos mil",
+      "deepseek_tn": "dos de enero del dos mil",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-DATES-20",
+      "category": "dates",
+      "raw_text": "11/09/2001",
+      "gold_tn": "once de septiembre de dos mil uno",
+      "deepseek_tn": "once de septiembre de dos mil uno",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TIMES-01",
+      "category": "times",
+      "raw_text": "00:00",
+      "gold_tn": "medianoche",
+      "deepseek_tn": "medianoche",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TIMES-02",
+      "category": "times",
+      "raw_text": "01:00",
+      "gold_tn": "la una en punto",
+      "deepseek_tn": "la una en punto",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TIMES-03",
+      "category": "times",
+      "raw_text": "01:05",
+      "gold_tn": "la una y cinco",
+      "deepseek_tn": "la una y cinco minutos",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TIMES-04",
+      "category": "times",
+      "raw_text": "07:30",
+      "gold_tn": "las siete y treinta",
+      "deepseek_tn": "las siete y treinta minutos",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-TIMES-05",
+      "category": "times",
+      "raw_text": "12:00",
+      "gold_tn": "las doce del mediodía",
+      "deepseek_tn": "mediodía",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TIMES-06",
+      "category": "times",
+      "raw_text": "12:30 p. m.",
+      "gold_tn": "las doce y treinta de la tarde",
+      "deepseek_tn": "las doce y treinta minutos de la tarde",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TIMES-07",
+      "category": "times",
+      "raw_text": "13:45",
+      "gold_tn": "las trece cuarenta y cinco horas",
+      "deepseek_tn": "las trece cuarenta y cinco horas",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TIMES-08",
+      "category": "times",
+      "raw_text": "23:59",
+      "gold_tn": "las veintitrés cincuenta y nueve horas",
+      "deepseek_tn": "las veintitrés cincuenta y nueve horas",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TIMES-09",
+      "category": "times",
+      "raw_text": "7:05 h",
+      "gold_tn": "las siete horas y cinco minutos",
+      "deepseek_tn": "las siete y cinco minutos",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TIMES-10",
+      "category": "times",
+      "raw_text": "08.30",
+      "gold_tn": "las ocho y treinta",
+      "deepseek_tn": "las ocho y treinta minutos",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TIMES-11",
+      "category": "times",
+      "raw_text": "9 a. m.",
+      "gold_tn": "las nueve de la mañana",
+      "deepseek_tn": "las nueve de la mañana",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-TIMES-12",
+      "category": "times",
+      "raw_text": "9:15 AM",
+      "gold_tn": "las nueve y quince de la mañana",
+      "deepseek_tn": "las nueve y quince minutos de la mañana",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TIMES-13",
+      "category": "times",
+      "raw_text": "4:20 p. m.",
+      "gold_tn": "las cuatro y veinte de la tarde",
+      "deepseek_tn": "las cuatro y veinte minutos de la tarde",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-TIMES-14",
+      "category": "times",
+      "raw_text": "18 h",
+      "gold_tn": "las dieciocho horas",
+      "deepseek_tn": "las dieciocho horas",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TIMES-15",
+      "category": "times",
+      "raw_text": "10:30:45",
+      "gold_tn": "las diez horas, treinta minutos y cuarenta y cinco segundos",
+      "deepseek_tn": "las diez horas, treinta minutos y cuarenta y cinco segundos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TIMES-16",
+      "category": "times",
+      "raw_text": "14:00-16:30",
+      "gold_tn": "de las catorce horas a las dieciséis horas y treinta minutos",
+      "deepseek_tn": "de las catorce horas a las dieciséis horas y treinta minutos",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TIMES-17",
+      "category": "times",
+      "raw_text": "08:00 UTC-5",
+      "gold_tn": "las ocho horas, tiempo universal coordinado menos cinco",
+      "deepseek_tn": "las ocho horas, en horario de tiempo universal coordinado menos cinco",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TIMES-18",
+      "category": "times",
+      "raw_text": "20:00 GMT+2",
+      "gold_tn": "las veinte horas, tiempo medio de Greenwich más dos",
+      "deepseek_tn": "las veinte horas, en horario de tiempo medio de Greenwich más dos",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TIMES-19",
+      "category": "times",
+      "raw_text": "12:00 a. m.",
+      "gold_tn": "medianoche",
+      "deepseek_tn": "medianoche",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TIMES-20",
+      "category": "times",
+      "raw_text": "12:00 p. m.",
+      "gold_tn": "mediodía",
+      "deepseek_tn": "mediodía",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-UNITS-01",
+      "category": "units",
+      "raw_text": "1 kg",
+      "gold_tn": "un kilogramo",
+      "deepseek_tn": "un kilogramo",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-UNITS-02",
+      "category": "units",
+      "raw_text": "2 kg",
+      "gold_tn": "dos kilogramos",
+      "deepseek_tn": "dos kilogramos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-UNITS-03",
+      "category": "units",
+      "raw_text": "0,5 kg",
+      "gold_tn": "cero coma cinco kilogramos",
+      "deepseek_tn": "cero coma cinco kilogramos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-UNITS-04",
+      "category": "units",
+      "raw_text": "1 g",
+      "gold_tn": "un gramo",
+      "deepseek_tn": "un gramo",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-UNITS-05",
+      "category": "units",
+      "raw_text": "250 mg",
+      "gold_tn": "doscientos cincuenta miligramos",
+      "deepseek_tn": "doscientos cincuenta miligramos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-UNITS-06",
+      "category": "units",
+      "raw_text": "1,75 m",
+      "gold_tn": "uno coma setenta y cinco metros",
+      "deepseek_tn": "uno coma setenta y cinco metros",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-UNITS-07",
+      "category": "units",
+      "raw_text": "12 cm",
+      "gold_tn": "doce centímetros",
+      "deepseek_tn": "doce centímetros",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-UNITS-08",
+      "category": "units",
+      "raw_text": "3 mm",
+      "gold_tn": "tres milímetros",
+      "deepseek_tn": "tres milímetros",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-UNITS-09",
+      "category": "units",
+      "raw_text": "5 km",
+      "gold_tn": "cinco kilómetros",
+      "deepseek_tn": "cinco kilómetros",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-UNITS-10",
+      "category": "units",
+      "raw_text": "60 km/h",
+      "gold_tn": "sesenta kilómetros por hora",
+      "deepseek_tn": "sesenta kilómetros por hora",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-UNITS-11",
+      "category": "units",
+      "raw_text": "20 m/s",
+      "gold_tn": "veinte metros por segundo",
+      "deepseek_tn": "veinte metros por segundo",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-UNITS-12",
+      "category": "units",
+      "raw_text": "25 °C",
+      "gold_tn": "veinticinco grados Celsius",
+      "deepseek_tn": "veinticinco grados Celsius",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-UNITS-13",
+      "category": "units",
+      "raw_text": "-5 °C",
+      "gold_tn": "menos cinco grados Celsius",
+      "deepseek_tn": "menos cinco grados Celsius",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-UNITS-14",
+      "category": "units",
+      "raw_text": "300 K",
+      "gold_tn": "trescientos kelvin",
+      "deepseek_tn": "trescientos kelvin",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-UNITS-15",
+      "category": "units",
+      "raw_text": "220 V",
+      "gold_tn": "doscientos veinte voltios",
+      "deepseek_tn": "doscientos veinte voltios",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-UNITS-16",
+      "category": "units",
+      "raw_text": "10 A",
+      "gold_tn": "diez amperios",
+      "deepseek_tn": "diez amperios",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-UNITS-17",
+      "category": "units",
+      "raw_text": "50 Hz",
+      "gold_tn": "cincuenta hercios",
+      "deepseek_tn": "cincuenta hercios",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-UNITS-18",
+      "category": "units",
+      "raw_text": "2,4 GHz",
+      "gold_tn": "dos coma cuatro gigahercios",
+      "deepseek_tn": "dos coma cuatro gigahercios",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-UNITS-19",
+      "category": "units",
+      "raw_text": "500 MB",
+      "gold_tn": "quinientos megabytes",
+      "deepseek_tn": "quinientos megabytes",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-UNITS-20",
+      "category": "units",
+      "raw_text": "10 m²",
+      "gold_tn": "diez metros cuadrados",
+      "deepseek_tn": "diez metros cuadrados",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-MODEL_IDS-01",
+      "category": "model_ids",
+      "raw_text": "RTX 4090",
+      "gold_tn": "erre te equis cuatro mil noventa",
+      "deepseek_tn": "erre te equis cuatro mil noventa",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-02",
+      "category": "model_ids",
+      "raw_text": "A320",
+      "gold_tn": "a trescientos veinte",
+      "deepseek_tn": "a tres veinte",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-03",
+      "category": "model_ids",
+      "raw_text": "B-52",
+      "gold_tn": "be cincuenta y dos",
+      "deepseek_tn": "be menos cincuenta y dos",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-04",
+      "category": "model_ids",
+      "raw_text": "MX-5",
+      "gold_tn": "eme equis cinco",
+      "deepseek_tn": "eme equis menos cinco",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-MODEL_IDS-05",
+      "category": "model_ids",
+      "raw_text": "PS5",
+      "gold_tn": "pe ese cinco",
+      "deepseek_tn": "pe ese cinco",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-MODEL_IDS-06",
+      "category": "model_ids",
+      "raw_text": "USB-C",
+      "gold_tn": "u ese be ce",
+      "deepseek_tn": "u ese be ce",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-MODEL_IDS-07",
+      "category": "model_ids",
+      "raw_text": "Wi-Fi 6E",
+      "gold_tn": "wifi seis e",
+      "deepseek_tn": "wifi seis e",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-08",
+      "category": "model_ids",
+      "raw_text": "ISO 9001:2015",
+      "gold_tn": "iso nueve mil uno, dos mil quince",
+      "deepseek_tn": "i ese o nueve mil uno dos puntos dos mil quince",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-09",
+      "category": "model_ids",
+      "raw_text": "NVIDIA H100",
+      "gold_tn": "envidia hache cien",
+      "deepseek_tn": "ene uve i de a hache cien",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-10",
+      "category": "model_ids",
+      "raw_text": "Galaxy S24",
+      "gold_tn": "Galaxy ese veinticuatro",
+      "deepseek_tn": "galaxy ese veinticuatro",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-11",
+      "category": "model_ids",
+      "raw_text": "ThinkPad X1",
+      "gold_tn": "ThinkPad equis uno",
+      "deepseek_tn": "thinkpad equis uno",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-12",
+      "category": "model_ids",
+      "raw_text": "Xiaomi 14T Pro",
+      "gold_tn": "Xiaomi catorce te Pro",
+      "deepseek_tn": "xiaomi catorce te pro",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-13",
+      "category": "model_ids",
+      "raw_text": "AB-1234-X",
+      "gold_tn": "a be uno dos tres cuatro equis",
+      "deepseek_tn": "a be guion mil doscientos treinta y cuatro guion equis",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-14",
+      "category": "model_ids",
+      "raw_text": "SN-00A7",
+      "gold_tn": "ese ene cero cero a siete",
+      "deepseek_tn": "ese ene cero cero a siete",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-15",
+      "category": "model_ids",
+      "raw_text": "v2.10.3",
+      "gold_tn": "versión dos punto diez punto tres",
+      "deepseek_tn": "versión dos punto diez punto tres",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-16",
+      "category": "model_ids",
+      "raw_text": "Python 3.12",
+      "gold_tn": "Python tres punto doce",
+      "deepseek_tn": "píton tres punto doce",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-17",
+      "category": "model_ids",
+      "raw_text": "IPv4",
+      "gold_tn": "i pe uve cuatro",
+      "deepseek_tn": "i pe uve cuatro",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-MODEL_IDS-18",
+      "category": "model_ids",
+      "raw_text": "5G",
+      "gold_tn": "cinco ge",
+      "deepseek_tn": "cinco ge",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-MODEL_IDS-19",
+      "category": "model_ids",
+      "raw_text": "4K",
+      "gold_tn": "cuatro ka",
+      "deepseek_tn": "cuatro ka",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-MODEL_IDS-20",
+      "category": "model_ids",
+      "raw_text": "HDMI 2.1",
+      "gold_tn": "hache de eme i dos punto uno",
+      "deepseek_tn": "hache de eme i dos punto uno",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-01",
+      "category": "currency",
+      "raw_text": "$20",
+      "gold_tn": "veinte dólares",
+      "deepseek_tn": "veinte dólares",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-02",
+      "category": "currency",
+      "raw_text": "US$20",
+      "gold_tn": "veinte dólares estadounidenses",
+      "deepseek_tn": "veinte dólares estadounidenses",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-CURRENCY-03",
+      "category": "currency",
+      "raw_text": "USD 1,250.50",
+      "gold_tn": "mil doscientos cincuenta dólares estadounidenses con cincuenta centavos",
+      "deepseek_tn": "mil doscientos cincuenta dólares estadounidenses con cincuenta centavos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-04",
+      "category": "currency",
+      "raw_text": "$ 1.250,50 MXN",
+      "gold_tn": "mil doscientos cincuenta pesos mexicanos con cincuenta centavos",
+      "deepseek_tn": "mil doscientos cincuenta pesos mexicanos con cincuenta centavos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-05",
+      "category": "currency",
+      "raw_text": "€9,99",
+      "gold_tn": "nueve euros con noventa y nueve céntimos",
+      "deepseek_tn": "nueve euros con noventa y nueve céntimos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-CURRENCY-06",
+      "category": "currency",
+      "raw_text": "EUR 1.000",
+      "gold_tn": "mil euros",
+      "deepseek_tn": "mil euros",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-07",
+      "category": "currency",
+      "raw_text": "£15",
+      "gold_tn": "quince libras esterlinas",
+      "deepseek_tn": "quince libras esterlinas",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-CURRENCY-08",
+      "category": "currency",
+      "raw_text": "GBP 15.75",
+      "gold_tn": "quince libras esterlinas con setenta y cinco peniques",
+      "deepseek_tn": "quince libras esterlinas con setenta y cinco peniques",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-09",
+      "category": "currency",
+      "raw_text": "¥500",
+      "gold_tn": "quinientos yenes",
+      "deepseek_tn": "quinientos yenes",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-10",
+      "category": "currency",
+      "raw_text": "JPY 500",
+      "gold_tn": "quinientos yenes japoneses",
+      "deepseek_tn": "quinientos yenes",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-CURRENCY-11",
+      "category": "currency",
+      "raw_text": "CNY 88,80",
+      "gold_tn": "ochenta y ocho yuanes chinos con ochenta centavos",
+      "deepseek_tn": "ochenta y ocho yuanes chinos con ochenta centavos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-12",
+      "category": "currency",
+      "raw_text": "ARS 10.000",
+      "gold_tn": "diez mil pesos argentinos",
+      "deepseek_tn": "diez mil pesos argentinos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-CURRENCY-13",
+      "category": "currency",
+      "raw_text": "CLP 25.000",
+      "gold_tn": "veinticinco mil pesos chilenos",
+      "deepseek_tn": "veinticinco mil pesos chilenos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-CURRENCY-14",
+      "category": "currency",
+      "raw_text": "COP 1.234.567",
+      "gold_tn": "un millón doscientos treinta y cuatro mil quinientos sesenta y siete pesos colombianos",
+      "deepseek_tn": "un millón doscientos treinta y cuatro mil quinientos sesenta y siete pesos colombianos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-15",
+      "category": "currency",
+      "raw_text": "PEN 49,90",
+      "gold_tn": "cuarenta y nueve soles peruanos con noventa céntimos",
+      "deepseek_tn": "cuarenta y nueve soles peruanos con noventa céntimos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-16",
+      "category": "currency",
+      "raw_text": "USD 0.01",
+      "gold_tn": "un centavo de dólar estadounidense",
+      "deepseek_tn": "un centavo de dólar estadounidense",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-17",
+      "category": "currency",
+      "raw_text": "USD 1.00",
+      "gold_tn": "un dólar estadounidense",
+      "deepseek_tn": "un dólar estadounidense",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-CURRENCY-18",
+      "category": "currency",
+      "raw_text": "USD 2.05",
+      "gold_tn": "dos dólares estadounidenses con cinco centavos",
+      "deepseek_tn": "dos dólares estadounidenses con cinco centavos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-CURRENCY-19",
+      "category": "currency",
+      "raw_text": "-€12,50",
+      "gold_tn": "menos doce euros con cincuenta céntimos",
+      "deepseek_tn": "menos doce euros con cincuenta céntimos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-CURRENCY-20",
+      "category": "currency",
+      "raw_text": "1 millón de USD",
+      "gold_tn": "un millón de dólares estadounidenses",
+      "deepseek_tn": "un millón de dólares estadounidenses",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TELEPHONE-01",
+      "category": "telephone",
+      "raw_text": "+52 55 1234 5678",
+      "gold_tn": "más cinco dos, cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
+      "deepseek_tn": "más cinco dos, cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-02",
+      "category": "telephone",
+      "raw_text": "+34 91 420 14 78",
+      "gold_tn": "más tres cuatro, nueve uno, cuatro dos cero, uno cuatro, siete ocho",
+      "deepseek_tn": "más tres cuatro, nueve uno, cuatro dos cero, uno cuatro, siete ocho",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-03",
+      "category": "telephone",
+      "raw_text": "+57 601 234 5678",
+      "gold_tn": "más cinco siete, seis cero uno, dos tres cuatro, cinco seis siete ocho",
+      "deepseek_tn": "más cinco siete, seis cero uno, dos tres cuatro, cinco seis siete ocho",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-04",
+      "category": "telephone",
+      "raw_text": "+54 11 4321 9876",
+      "gold_tn": "más cinco cuatro, uno uno, cuatro tres dos uno, nueve ocho siete seis",
+      "deepseek_tn": "más cinco cuatro, uno uno, cuatro tres dos uno, nueve ocho siete seis",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-05",
+      "category": "telephone",
+      "raw_text": "55-1234-5678",
+      "gold_tn": "cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
+      "deepseek_tn": "cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TELEPHONE-06",
+      "category": "telephone",
+      "raw_text": "(55) 1234 5678",
+      "gold_tn": "cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
+      "deepseek_tn": "cinco cinco, uno dos tres cuatro, cinco seis siete ocho",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TELEPHONE-07",
+      "category": "telephone",
+      "raw_text": "01 800 123 4567",
+      "gold_tn": "cero uno, ocho cero cero, uno dos tres, cuatro cinco seis siete",
+      "deepseek_tn": "cero uno, ocho cero cero, uno dos tres, cuatro cinco seis siete",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-08",
+      "category": "telephone",
+      "raw_text": "911",
+      "gold_tn": "nueve uno uno",
+      "deepseek_tn": "nueve uno uno",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TELEPHONE-09",
+      "category": "telephone",
+      "raw_text": "112",
+      "gold_tn": "uno uno dos",
+      "deepseek_tn": "uno uno dos",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TELEPHONE-10",
+      "category": "telephone",
+      "raw_text": "Tel. 5550123",
+      "gold_tn": "teléfono cinco cinco cinco, cero uno dos tres",
+      "deepseek_tn": "teléfono cinco cinco cinco, cero uno dos tres",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-11",
+      "category": "telephone",
+      "raw_text": "555 000 111",
+      "gold_tn": "cinco cinco cinco, cero cero cero, uno uno uno",
+      "deepseek_tn": "cinco cinco cinco, cero cero cero, uno uno uno",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-TELEPHONE-12",
+      "category": "telephone",
+      "raw_text": "+1 305 555 0199",
+      "gold_tn": "más uno, tres cero cinco, cinco cinco cinco, cero uno nueve nueve",
+      "deepseek_tn": "más uno, tres cero cinco, cinco cinco cinco, cero uno nueve nueve",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-13",
+      "category": "telephone",
+      "raw_text": "+51 1 615 6000",
+      "gold_tn": "más cinco uno, uno, seis uno cinco, seis cero cero cero",
+      "deepseek_tn": "más cinco uno, uno, seis uno cinco, seis cero cero cero",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-14",
+      "category": "telephone",
+      "raw_text": "+56 2 2345 6789",
+      "gold_tn": "más cinco seis, dos, dos tres cuatro cinco, seis siete ocho nueve",
+      "deepseek_tn": "más cinco seis, dos, dos tres cuatro cinco, seis siete ocho nueve",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-15",
+      "category": "telephone",
+      "raw_text": "+58 212 555 0101",
+      "gold_tn": "más cinco ocho, dos uno dos, cinco cinco cinco, cero uno cero uno",
+      "deepseek_tn": "más cinco ocho, dos uno dos, cinco cinco cinco, cero uno cero uno",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-16",
+      "category": "telephone",
+      "raw_text": "555-0100 ext. 23",
+      "gold_tn": "cinco cinco cinco, cero uno cero cero, extensión dos tres",
+      "deepseek_tn": "cinco cinco cinco, cero uno cero cero, extensión dos tres",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-17",
+      "category": "telephone",
+      "raw_text": "*611",
+      "gold_tn": "asterisco seis uno uno",
+      "deepseek_tn": "asterisco seis uno uno",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-18",
+      "category": "telephone",
+      "raw_text": "#123#",
+      "gold_tn": "numeral uno dos tres numeral",
+      "deepseek_tn": "numeral uno dos tres numeral",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-19",
+      "category": "telephone",
+      "raw_text": "0800-FLORES",
+      "gold_tn": "cero ocho cero cero, efe ele o erre e ese",
+      "deepseek_tn": "cero ocho cero cero, flores",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-TELEPHONE-20",
+      "category": "telephone",
+      "raw_text": "+52-55-0000-0000",
+      "gold_tn": "más cinco dos, cinco cinco, cero cero cero cero, cero cero cero cero",
+      "deepseek_tn": "más cinco dos, cinco cinco, cero cero cero cero, cero cero cero cero",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-PERCENTAGES-01",
+      "category": "percentages",
+      "raw_text": "0%",
+      "gold_tn": "cero por ciento",
+      "deepseek_tn": "cero por ciento",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-PERCENTAGES-02",
+      "category": "percentages",
+      "raw_text": "1%",
+      "gold_tn": "uno por ciento",
+      "deepseek_tn": "uno por ciento",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-PERCENTAGES-03",
+      "category": "percentages",
+      "raw_text": "12%",
+      "gold_tn": "doce por ciento",
+      "deepseek_tn": "doce por ciento",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-PERCENTAGES-04",
+      "category": "percentages",
+      "raw_text": "100%",
+      "gold_tn": "ciento por ciento",
+      "deepseek_tn": "ciento por ciento",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-PERCENTAGES-05",
+      "category": "percentages",
+      "raw_text": "150%",
+      "gold_tn": "ciento cincuenta por ciento",
+      "deepseek_tn": "ciento cincuenta por ciento",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-PERCENTAGES-06",
+      "category": "percentages",
+      "raw_text": "0,5%",
+      "gold_tn": "cero coma cinco por ciento",
+      "deepseek_tn": "cero coma cinco por ciento",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-PERCENTAGES-07",
+      "category": "percentages",
+      "raw_text": "0.05%",
+      "gold_tn": "cero punto cero cinco por ciento",
+      "deepseek_tn": "cero punto cero cinco por ciento",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-PERCENTAGES-08",
+      "category": "percentages",
+      "raw_text": "12,75%",
+      "gold_tn": "doce coma setenta y cinco por ciento",
+      "deepseek_tn": "doce coma setenta y cinco por ciento",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-PERCENTAGES-09",
+      "category": "percentages",
+      "raw_text": "99,99%",
+      "gold_tn": "noventa y nueve coma noventa y nueve por ciento",
+      "deepseek_tn": "noventa y nueve coma noventa y nueve por ciento",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-PERCENTAGES-10",
+      "category": "percentages",
+      "raw_text": "-3%",
+      "gold_tn": "menos tres por ciento",
+      "deepseek_tn": "menos tres por ciento",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-PERCENTAGES-11",
+      "category": "percentages",
+      "raw_text": "+2,5%",
+      "gold_tn": "más dos coma cinco por ciento",
+      "deepseek_tn": "más dos coma cinco por ciento",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-PERCENTAGES-12",
+      "category": "percentages",
+      "raw_text": "20-30%",
+      "gold_tn": "del veinte al treinta por ciento",
+      "deepseek_tn": "del veinte al treinta por ciento",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-PERCENTAGES-13",
+      "category": "percentages",
+      "raw_text": "20%-30%",
+      "gold_tn": "del veinte por ciento al treinta por ciento",
+      "deepseek_tn": "del veinte por ciento al treinta por ciento",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-PERCENTAGES-14",
+      "category": "percentages",
+      "raw_text": "5‰",
+      "gold_tn": "cinco por mil",
+      "deepseek_tn": "cinco por mil",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-PERCENTAGES-15",
+      "category": "percentages",
+      "raw_text": "0,1‰",
+      "gold_tn": "cero coma uno por mil",
+      "deepseek_tn": "cero coma uno por mil",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-PERCENTAGES-16",
+      "category": "percentages",
+      "raw_text": "25 pp",
+      "gold_tn": "veinticinco puntos porcentuales",
+      "deepseek_tn": "veinticinco puntos porcentuales",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-PERCENTAGES-17",
+      "category": "percentages",
+      "raw_text": "+1,2 p. p.",
+      "gold_tn": "más uno coma dos puntos porcentuales",
+      "deepseek_tn": "más uno coma dos puntos porcentuales",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-PERCENTAGES-18",
+      "category": "percentages",
+      "raw_text": "50 % vol.",
+      "gold_tn": "cincuenta por ciento en volumen",
+      "deepseek_tn": "cincuenta por ciento en volumen",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-PERCENTAGES-19",
+      "category": "percentages",
+      "raw_text": "3 % anual",
+      "gold_tn": "tres por ciento anual",
+      "deepseek_tn": "tres por ciento anual",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-PERCENTAGES-20",
+      "category": "percentages",
+      "raw_text": "Tasa: 7,25%",
+      "gold_tn": "tasa: siete coma veinticinco por ciento",
+      "deepseek_tn": "tasa: siete coma veinticinco por ciento",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ORDINALS-01",
+      "category": "ordinals",
+      "raw_text": "1.º",
+      "gold_tn": "primero",
+      "deepseek_tn": "primero",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ORDINALS-02",
+      "category": "ordinals",
+      "raw_text": "1.ª",
+      "gold_tn": "primera",
+      "deepseek_tn": "primera",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-ORDINALS-03",
+      "category": "ordinals",
+      "raw_text": "2.º",
+      "gold_tn": "segundo",
+      "deepseek_tn": "segundo",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-ORDINALS-04",
+      "category": "ordinals",
+      "raw_text": "3.er piso",
+      "gold_tn": "tercer piso",
+      "deepseek_tn": "tercer piso",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ORDINALS-05",
+      "category": "ordinals",
+      "raw_text": "4.ª edición",
+      "gold_tn": "cuarta edición",
+      "deepseek_tn": "cuarta edición",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-ORDINALS-06",
+      "category": "ordinals",
+      "raw_text": "10.º aniversario",
+      "gold_tn": "décimo aniversario",
+      "deepseek_tn": "décimo aniversario",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ORDINALS-07",
+      "category": "ordinals",
+      "raw_text": "11.º puesto",
+      "gold_tn": "undécimo puesto",
+      "deepseek_tn": "undécimo puesto",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ORDINALS-08",
+      "category": "ordinals",
+      "raw_text": "12.ª planta",
+      "gold_tn": "duodécima planta",
+      "deepseek_tn": "duodécima planta",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ORDINALS-09",
+      "category": "ordinals",
+      "raw_text": "21.º capítulo",
+      "gold_tn": "vigésimo primer capítulo",
+      "deepseek_tn": "vigésimo primer capítulo",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ORDINALS-10",
+      "category": "ordinals",
+      "raw_text": "22.ª reunión",
+      "gold_tn": "vigésima segunda reunión",
+      "deepseek_tn": "vigésima segunda reunión",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ORDINALS-11",
+      "category": "ordinals",
+      "raw_text": "30.º",
+      "gold_tn": "trigésimo",
+      "deepseek_tn": "trigésimo",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ORDINALS-12",
+      "category": "ordinals",
+      "raw_text": "50.º",
+      "gold_tn": "quincuagésimo",
+      "deepseek_tn": "quincuagésimo",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ORDINALS-13",
+      "category": "ordinals",
+      "raw_text": "100.º",
+      "gold_tn": "centésimo",
+      "deepseek_tn": "centésimo",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ORDINALS-14",
+      "category": "ordinals",
+      "raw_text": "101.º",
+      "gold_tn": "centésimo primero",
+      "deepseek_tn": "centésimo primero",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ORDINALS-15",
+      "category": "ordinals",
+      "raw_text": "1000.º",
+      "gold_tn": "milésimo",
+      "deepseek_tn": "milésimo",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ORDINALS-16",
+      "category": "ordinals",
+      "raw_text": "siglo XXI",
+      "gold_tn": "siglo veintiuno",
+      "deepseek_tn": "siglo veintiuno",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ORDINALS-17",
+      "category": "ordinals",
+      "raw_text": "Felipe VI",
+      "gold_tn": "Felipe sexto",
+      "deepseek_tn": "Felipe sexto",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ORDINALS-18",
+      "category": "ordinals",
+      "raw_text": "Juan Pablo II",
+      "gold_tn": "Juan Pablo segundo",
+      "deepseek_tn": "Juan Pablo segundo",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ORDINALS-19",
+      "category": "ordinals",
+      "raw_text": "capítulo IV",
+      "gold_tn": "capítulo cuarto",
+      "deepseek_tn": "capítulo cuarto",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ORDINALS-20",
+      "category": "ordinals",
+      "raw_text": "XXV Congreso",
+      "gold_tn": "vigésimo quinto Congreso",
+      "deepseek_tn": "vigésimo quinto congreso",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-01",
+      "category": "fractions_math",
+      "raw_text": "1/2",
+      "gold_tn": "un medio",
+      "deepseek_tn": "un medio",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-02",
+      "category": "fractions_math",
+      "raw_text": "3/4",
+      "gold_tn": "tres cuartos",
+      "deepseek_tn": "tres cuartos",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-03",
+      "category": "fractions_math",
+      "raw_text": "2/3",
+      "gold_tn": "dos tercios",
+      "deepseek_tn": "dos tercios",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-04",
+      "category": "fractions_math",
+      "raw_text": "5/8",
+      "gold_tn": "cinco octavos",
+      "deepseek_tn": "cinco octavos",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-05",
+      "category": "fractions_math",
+      "raw_text": "1 1/2 kg",
+      "gold_tn": "un kilogramo y medio",
+      "deepseek_tn": "un kilogramo y medio",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-06",
+      "category": "fractions_math",
+      "raw_text": "0,5",
+      "gold_tn": "cero coma cinco",
+      "deepseek_tn": "cero coma cinco",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-07",
+      "category": "fractions_math",
+      "raw_text": "16:9",
+      "gold_tn": "dieciséis a nueve",
+      "deepseek_tn": "dieciséis a nueve",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-08",
+      "category": "fractions_math",
+      "raw_text": "2+2=4",
+      "gold_tn": "dos más dos es igual a cuatro",
+      "deepseek_tn": "dos más dos es igual a cuatro",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-09",
+      "category": "fractions_math",
+      "raw_text": "10-3=7",
+      "gold_tn": "diez menos tres es igual a siete",
+      "deepseek_tn": "diez menos tres es igual a siete",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-10",
+      "category": "fractions_math",
+      "raw_text": "3×4=12",
+      "gold_tn": "tres por cuatro es igual a doce",
+      "deepseek_tn": "tres por cuatro es igual a doce",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-11",
+      "category": "fractions_math",
+      "raw_text": "20÷5=4",
+      "gold_tn": "veinte dividido entre cinco es igual a cuatro",
+      "deepseek_tn": "veinte dividido entre cinco es igual a cuatro",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-12",
+      "category": "fractions_math",
+      "raw_text": "x²",
+      "gold_tn": "equis al cuadrado",
+      "deepseek_tn": "equis al cuadrado",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-13",
+      "category": "fractions_math",
+      "raw_text": "10³",
+      "gold_tn": "diez al cubo",
+      "deepseek_tn": "diez al cubo",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-14",
+      "category": "fractions_math",
+      "raw_text": "10^6",
+      "gold_tn": "diez elevado a la sexta potencia",
+      "deepseek_tn": "diez elevado a la sexta potencia",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-15",
+      "category": "fractions_math",
+      "raw_text": "√9=3",
+      "gold_tn": "raíz cuadrada de nueve es igual a tres",
+      "deepseek_tn": "raíz cuadrada de nueve es igual a tres",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-16",
+      "category": "fractions_math",
+      "raw_text": "1:1000",
+      "gold_tn": "uno a mil",
+      "deepseek_tn": "uno a mil",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-17",
+      "category": "fractions_math",
+      "raw_text": "3/5 kg",
+      "gold_tn": "tres quintos de kilogramo",
+      "deepseek_tn": "tres quintos de kilogramo",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-18",
+      "category": "fractions_math",
+      "raw_text": "2,5/10",
+      "gold_tn": "dos coma cinco sobre diez",
+      "deepseek_tn": "dos coma cinco sobre diez",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-19",
+      "category": "fractions_math",
+      "raw_text": "π≈3,1416",
+      "gold_tn": "pi es aproximadamente igual a tres coma uno cuatro uno seis",
+      "deepseek_tn": "pi es aproximadamente igual a tres coma uno cuatro uno seis",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-FRACTIONS_MATH-20",
+      "category": "fractions_math",
+      "raw_text": "a/b",
+      "gold_tn": "a sobre be",
+      "deepseek_tn": "a sobre b",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ACRONYMS-01",
+      "category": "acronyms",
+      "raw_text": "ONU",
+      "gold_tn": "onu",
+      "deepseek_tn": "onu",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ACRONYMS-02",
+      "category": "acronyms",
+      "raw_text": "OTAN",
+      "gold_tn": "otan",
+      "deepseek_tn": "otan",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ACRONYMS-03",
+      "category": "acronyms",
+      "raw_text": "UNESCO",
+      "gold_tn": "unesco",
+      "deepseek_tn": "unesco",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ACRONYMS-04",
+      "category": "acronyms",
+      "raw_text": "NASA",
+      "gold_tn": "nasa",
+      "deepseek_tn": "nasa",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-ACRONYMS-05",
+      "category": "acronyms",
+      "raw_text": "FIFA",
+      "gold_tn": "fifa",
+      "deepseek_tn": "fifa",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-ACRONYMS-06",
+      "category": "acronyms",
+      "raw_text": "DNI",
+      "gold_tn": "de ene i",
+      "deepseek_tn": "de ene i",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ACRONYMS-07",
+      "category": "acronyms",
+      "raw_text": "PDF",
+      "gold_tn": "pe de efe",
+      "deepseek_tn": "pe de efe",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ACRONYMS-08",
+      "category": "acronyms",
+      "raw_text": "SMS",
+      "gold_tn": "ese eme ese",
+      "deepseek_tn": "ese eme ese",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ACRONYMS-09",
+      "category": "acronyms",
+      "raw_text": "GPS",
+      "gold_tn": "ge pe ese",
+      "deepseek_tn": "ge pe ese",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ACRONYMS-10",
+      "category": "acronyms",
+      "raw_text": "CEO",
+      "gold_tn": "ce e o",
+      "deepseek_tn": "ce e o",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ACRONYMS-11",
+      "category": "acronyms",
+      "raw_text": "EE. UU.",
+      "gold_tn": "Estados Unidos",
+      "deepseek_tn": "Estados Unidos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ACRONYMS-12",
+      "category": "acronyms",
+      "raw_text": "RR. HH.",
+      "gold_tn": "recursos humanos",
+      "deepseek_tn": "recursos humanos",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ACRONYMS-13",
+      "category": "acronyms",
+      "raw_text": "S. A.",
+      "gold_tn": "sociedad anónima",
+      "deepseek_tn": "sociedad anónima",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ACRONYMS-14",
+      "category": "acronyms",
+      "raw_text": "Sr.",
+      "gold_tn": "señor",
+      "deepseek_tn": "señor",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-ACRONYMS-15",
+      "category": "acronyms",
+      "raw_text": "Dra.",
+      "gold_tn": "doctora",
+      "deepseek_tn": "doctora",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-ACRONYMS-16",
+      "category": "acronyms",
+      "raw_text": "pág. 12",
+      "gold_tn": "página doce",
+      "deepseek_tn": "página doce",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ACRONYMS-17",
+      "category": "acronyms",
+      "raw_text": "núm. 5",
+      "gold_tn": "número cinco",
+      "deepseek_tn": "número cinco",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ACRONYMS-18",
+      "category": "acronyms",
+      "raw_text": "etc.",
+      "gold_tn": "etcétera",
+      "deepseek_tn": "etcétera",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "low"
+    },
+    {
+      "id": "ES-ACRONYMS-19",
+      "category": "acronyms",
+      "raw_text": "aprox. 3 km",
+      "gold_tn": "aproximadamente tres kilómetros",
+      "deepseek_tn": "aproximadamente tres kilómetros",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ACRONYMS-20",
+      "category": "acronyms",
+      "raw_text": "COVID-19",
+      "gold_tn": "covid diecinueve",
+      "deepseek_tn": "covid diecinueve",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-01",
+      "category": "urls_emails",
+      "raw_text": "www.ejemplo.com",
+      "gold_tn": "uve doble uve doble uve doble punto ejemplo punto com",
+      "deepseek_tn": "www punto ejemplo punto com",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-02",
+      "category": "urls_emails",
+      "raw_text": "ejemplo.com",
+      "gold_tn": "ejemplo punto com",
+      "deepseek_tn": "ejemplo punto com",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-URLS_EMAILS-03",
+      "category": "urls_emails",
+      "raw_text": "empresa.mx",
+      "gold_tn": "empresa punto eme equis",
+      "deepseek_tn": "empresa punto eme equis",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-URLS_EMAILS-04",
+      "category": "urls_emails",
+      "raw_text": "gob.mx",
+      "gold_tn": "gob punto eme equis",
+      "deepseek_tn": "gob punto eme equis",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-05",
+      "category": "urls_emails",
+      "raw_text": "ana@ejemplo.com",
+      "gold_tn": "ana arroba ejemplo punto com",
+      "deepseek_tn": "ana arroba ejemplo punto com",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-URLS_EMAILS-06",
+      "category": "urls_emails",
+      "raw_text": "ana.perez@ejemplo.com",
+      "gold_tn": "ana punto pérez arroba ejemplo punto com",
+      "deepseek_tn": "ana punto perez arroba ejemplo punto com",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-07",
+      "category": "urls_emails",
+      "raw_text": "soporte+ventas@empresa.mx",
+      "gold_tn": "soporte más ventas arroba empresa punto eme equis",
+      "deepseek_tn": "soporte más ventas arroba empresa punto eme equis",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-08",
+      "category": "urls_emails",
+      "raw_text": "a_b@dominio.org",
+      "gold_tn": "a guion bajo be arroba dominio punto o erre ge",
+      "deepseek_tn": "a guion bajo b arroba dominio punto o erre ge",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-09",
+      "category": "urls_emails",
+      "raw_text": "info@uni.edu",
+      "gold_tn": "info arroba uni punto e de u",
+      "deepseek_tn": "info arroba uni punto e de u",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-10",
+      "category": "urls_emails",
+      "raw_text": "https://ejemplo.com",
+      "gold_tn": "hache te te pe ese dos puntos barra barra ejemplo punto com",
+      "deepseek_tn": "hache te te pe ese dos puntos barra barra ejemplo punto com",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-11",
+      "category": "urls_emails",
+      "raw_text": "http://ejemplo.com",
+      "gold_tn": "hache te te pe dos puntos barra barra ejemplo punto com",
+      "deepseek_tn": "hache te te pe dos puntos barra barra ejemplo punto com",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-12",
+      "category": "urls_emails",
+      "raw_text": "https://ejemplo.com/ruta",
+      "gold_tn": "hache te te pe ese dos puntos barra barra ejemplo punto com barra ruta",
+      "deepseek_tn": "hache te te pe ese dos puntos barra barra ejemplo punto com barra ruta",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-13",
+      "category": "urls_emails",
+      "raw_text": "ejemplo.com/a-b",
+      "gold_tn": "ejemplo punto com barra a guion be",
+      "deepseek_tn": "ejemplo punto com barra a guion b",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-14",
+      "category": "urls_emails",
+      "raw_text": "ejemplo.com?q=voz",
+      "gold_tn": "ejemplo punto com signo de interrogación cu igual voz",
+      "deepseek_tn": "ejemplo punto com signo de interrogación cu igual voz",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-15",
+      "category": "urls_emails",
+      "raw_text": "bit.ly/3AbC",
+      "gold_tn": "bit punto ele i barra tres a be ce",
+      "deepseek_tn": "bit punto ly barra tres a be ce",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-16",
+      "category": "urls_emails",
+      "raw_text": "ftp://datos.org",
+      "gold_tn": "efe te pe dos puntos barra barra datos punto o erre ge",
+      "deepseek_tn": "efe te pe dos puntos barra barra datos punto o erre ge",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-17",
+      "category": "urls_emails",
+      "raw_text": "mailto:ana@ejemplo.com",
+      "gold_tn": "mailto dos puntos ana arroba ejemplo punto com",
+      "deepseek_tn": "mailto dos puntos ana arroba ejemplo punto com",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-18",
+      "category": "urls_emails",
+      "raw_text": "usuario123@correo.net",
+      "gold_tn": "usuario uno dos tres arroba correo punto net",
+      "deepseek_tn": "usuario uno dos tres arroba correo punto net",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-19",
+      "category": "urls_emails",
+      "raw_text": "x.y-z@sub.dominio.co",
+      "gold_tn": "equis punto i griega guion zeta arroba sub punto dominio punto ce o",
+      "deepseek_tn": "equis punto i griega guion zeta arroba sub punto dominio punto co",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-URLS_EMAILS-20",
+      "category": "urls_emails",
+      "raw_text": "192.0.2.1",
+      "gold_tn": "uno nueve dos punto cero punto dos punto uno",
+      "deepseek_tn": "uno nueve dos punto cero cero punto dos punto uno",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-01",
+      "category": "addresses",
+      "raw_text": "Av. Reforma 123",
+      "gold_tn": "avenida Reforma ciento veintitrés",
+      "deepseek_tn": "Avenida Reforma ciento veintitrés",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ADDRESSES-02",
+      "category": "addresses",
+      "raw_text": "Calle 5 # 12-34",
+      "gold_tn": "calle cinco, número doce guion treinta y cuatro",
+      "deepseek_tn": "Calle cinco, número doce guion treinta y cuatro",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-03",
+      "category": "addresses",
+      "raw_text": "C/ Mayor, 8",
+      "gold_tn": "calle Mayor, número ocho",
+      "deepseek_tn": "Calle Mayor, ocho",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-04",
+      "category": "addresses",
+      "raw_text": "P.º de la Castellana, 40",
+      "gold_tn": "paseo de la Castellana, número cuarenta",
+      "deepseek_tn": "Paseo de la Castellana, cuarenta",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-05",
+      "category": "addresses",
+      "raw_text": "Cra. 7 No. 72-41",
+      "gold_tn": "carrera siete, número setenta y dos guion cuarenta y uno",
+      "deepseek_tn": "Carrera siete, número setenta y dos guion cuarenta y uno",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-06",
+      "category": "addresses",
+      "raw_text": "Km 12,5",
+      "gold_tn": "kilómetro doce coma cinco",
+      "deepseek_tn": "Kilómetro doce coma cinco",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-07",
+      "category": "addresses",
+      "raw_text": "Ruta 66",
+      "gold_tn": "ruta sesenta y seis",
+      "deepseek_tn": "Ruta sesenta y seis",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ADDRESSES-08",
+      "category": "addresses",
+      "raw_text": "A-2, salida 15",
+      "gold_tn": "a dos, salida quince",
+      "deepseek_tn": "A dos, salida quince",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-09",
+      "category": "addresses",
+      "raw_text": "N-640",
+      "gold_tn": "ene seiscientos cuarenta",
+      "deepseek_tn": "N seiscientos cuarenta",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-10",
+      "category": "addresses",
+      "raw_text": "Depto. 4B",
+      "gold_tn": "departamento cuatro be",
+      "deepseek_tn": "Departamento cuatro B",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ADDRESSES-11",
+      "category": "addresses",
+      "raw_text": "Piso 2.º, puerta A",
+      "gold_tn": "piso segundo, puerta a",
+      "deepseek_tn": "Piso segundo, puerta A",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ADDRESSES-12",
+      "category": "addresses",
+      "raw_text": "Torre 3, apto. 1205",
+      "gold_tn": "torre tres, apartamento mil doscientos cinco",
+      "deepseek_tn": "Torre tres, apartamento mil doscientos cinco",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-13",
+      "category": "addresses",
+      "raw_text": "CP 01234",
+      "gold_tn": "código postal cero uno dos tres cuatro",
+      "deepseek_tn": "Código postal cero uno dos tres cuatro",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-14",
+      "category": "addresses",
+      "raw_text": "C. P. 110111",
+      "gold_tn": "código postal uno uno cero uno uno uno",
+      "deepseek_tn": "Código postal uno uno cero uno uno uno",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-15",
+      "category": "addresses",
+      "raw_text": "Manzana 7, lote 03",
+      "gold_tn": "manzana siete, lote cero tres",
+      "deepseek_tn": "Manzana siete, lote cero tres",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ADDRESSES-16",
+      "category": "addresses",
+      "raw_text": "Casa 10 bis",
+      "gold_tn": "casa diez bis",
+      "deepseek_tn": "Casa diez bis",
+      "exact_match": true,
+      "needs_context": "no",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ES-ADDRESSES-17",
+      "category": "addresses",
+      "raw_text": "Av. 9 de Julio 1000",
+      "gold_tn": "avenida Nueve de Julio, número mil",
+      "deepseek_tn": "Avenida nueve de Julio mil",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-18",
+      "category": "addresses",
+      "raw_text": "Calle 20 Sur # 5-10",
+      "gold_tn": "calle veinte Sur, número cinco guion diez",
+      "deepseek_tn": "Calle veinte Sur, número cinco guion diez",
+      "exact_match": true,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-19",
+      "category": "addresses",
+      "raw_text": "Bloque II, 3.º D",
+      "gold_tn": "bloque dos, tercero de",
+      "deepseek_tn": "Bloque dos, tercero D",
+      "exact_match": false,
+      "needs_context": "yes",
+      "difficulty": "high"
+    },
+    {
+      "id": "ES-ADDRESSES-20",
+      "category": "addresses",
+      "raw_text": "Lat. 19.4326, Long. -99.1332",
+      "gold_tn": "latitud diecinueve punto cuatro tres dos seis, longitud menos noventa y nueve punto uno tres tres dos",
+      "deepseek_tn": "Latitud diecinueve coma cuatro tres dos seis, longitud menos noventa y nueve coma uno tres tres dos",
+      "exact_match": false,
+      "needs_context": "no",
+      "difficulty": "high"
+    }
+  ],
+  "llm_ipa": {
+    "de": "dˈe",
+    "ella": "ˈejja",
+    "que": "kˈe",
+    "el": "ˈel",
+    "ser": "sˈer",
+    "a": "ˈa",
+    "y": "i",
+    "en": "ˈen",
+    "él": "ˈel",
+    "estar": "estˈaɾ",
+    "uno": "ˈuno",
+    "haber": "aβˈeɾ",
+    "yo": "ʝˈo",
+    "por": "pˈoɾ",
+    "tener": "tenˈeɾ",
+    "se": "sˈe",
+    "ir": "ˈiɾ",
+    "hacer": "asˈeɾ",
+    "con": "kˈon",
+    "qué": "kˈe",
+    "suyo": "sˈuʝo",
+    "poder": "poðˈeɾ",
+    "para": "pˈaɾa",
+    "del": "dˈel",
+    "decir": "desˈiɾ",
+    "te": "tˈe",
+    "este": "ˈeste",
+    "todo": "tˈoðo",
+    "mío": "mˈio",
+    "pero": "pˈeɾo",
+    "si": "sˈi",
+    "querer": "keɾˈeɾ",
+    "al": "ˈal",
+    "sí": "sˈi",
+    "como": "kˈomo",
+    "ése": "ˈese",
+    "bien": "bjˈen",
+    "más": "mˈas",
+    "ver": "bˈeɾ",
+    "tuyo": "tˈuʝo",
+    "saber": "saβˈeɾ",
+    "bueno": "bwˈeno",
+    "ese": "ˈese",
+    "aquí": "akˈi",
+    "éste": "ˈeste",
+    "tú": "tˈu",
+    "nosotros": "nosˈotɾos",
+    "creer": "kɾeˈeɾ",
+    "ya": "ʝˈa",
+    "o": "ˈo",
+    "dar": "dˈaɾ",
+    "deber": "deβˈeɾ",
+    "mucho": "mˈutʃo",
+    "otro": "ˈotɾo",
+    "así": "asˈi",
+    "ahora": "aˈoɾa",
+    "vez": "bˈes",
+    "cuando": "kwˈando",
+    "algo": "ˈalɣo",
+    "dejar": "deχˈaɾ",
+    "hablar": "aβlˈaɾ",
+    "pasar": "pasˈaɾ",
+    "nada": "nˈaða",
+    "cómo": "kˈomo",
+    "solo": "sˈolo",
+    "sentir": "sentˈiɾ",
+    "pensar": "pensˈaɾ",
+    "porque": "pˈoɾke",
+    "esperar": "ˌespeɾˈaɾ",
+    "usted": "ustˈed",
+    "día": "dˈia",
+    "año": "ˈaɲo",
+    "padre": "pˈaðɾe",
+    "venir": "benˈiɾ",
+    "nuestro": "nwˈestɾo",
+    "gracias": "ɡɾˈasjas",
+    "cosa": "kˈosa",
+    "dos": "dˈos",
+    "sin": "sˈin",
+    "sobre": "sˈoβɾe",
+    "alguno": "alɣˈuno",
+    "señor": "seɲˈoɾ",
+    "mirar": "miɾˈaɾ",
+    "hombre": "ˈombɾe",
+    "tiempo": "tjˈempo",
+    "también": "tambjˈen",
+    "mismo": "mˈizmo",
+    "necesitar": "nˌesesitˈaɾ",
+    "casa": "kˈasa",
+    "llevar": "ʝeβˈaɾ",
+    "tan": "tˈan",
+    "entonces": "ˌentˈonθes",
+    "encontrar": "ˌenkontɾˈaɾ",
+    "volver": "bolβˈeɾ",
+    "llamar": "ʝamˈaɾ",
+    "parecer": "pˌaɾesˈeɾ",
+    "nuevo": "nwˈeβo",
+    "mejor": "meχˈoɾ",
+    "primero": "pɾimˈeɾo",
+    "verdad": "beɾðˈad",
+    "hasta": "ˈasta",
+    "quién": "kjˈen",
+    "vida": "bˈiða",
+    "nunca": "nˈunka",
+    "tomar": "tomˈaɾ",
+    "quedar": "keðˈaɾ",
+    "grande": "ɡɾˈande",
+    "llegar": "ʝeɣˈaɾ",
+    "hola": "ˈola",
+    "chico": "tʃˈiko",
+    "poner": "ponˈeɾ",
+    "oír": "oˈiɾ",
+    "noche": "nˈotʃe",
+    "mí": "mˈi",
+    "hijo": "ˈixo",
+    "dónde": "dˈonde",
+    "ni": "nˈi",
+    "salir": "salˈiɾ",
+    "favor": "faβˈoɾ",
+    "gustar": "ɡustˈaɾ",
+    "seguir": "seɣˈiɾ",
+    "amigo": "amˈiɣo",
+    "oh": "ˈo",
+    "siempre": "sjˈempɾe",
+    "papá": "papˈa",
+    "dios": "djˈos",
+    "antes": "ˈantes",
+    "desde": "dˈezðe",
+    "conocer": "kˌonosˈeɾ",
+    "poco": "pˈoko",
+    "ahí": "aˈi",
+    "alguien": "ˈalɡjen",
+    "trabajo": "tɾaβˈaxo",
+    "mujer": "muxˈeɾ",
+    "entre": "ˈɛntɾe",
+    "después": "despwˈes",
+    "parte": "pˈaɾte",
+    "mi": "mˈi",
+    "acuerdo": "akwˈeɾðo",
+    "escuchar": "ˌeskutʃˈaɾ",
+    "momento": "momˈɛnto",
+    "matar": "matˈaɾ",
+    "donde": "dˈonde",
+    "seguro": "seɣˈuɾo",
+    "mundo": "mˈundo",
+    "gente": "xˈɛnte",
+    "niño": "nˈiɲo",
+    "hora": "ˈoɾa",
+    "buscar": "buskˈaɾ",
+    "problema": "pɾoβlˈema",
+    "estado": "ˌestˈaðo",
+    "lugar": "luɣˈaɾ",
+    "nadie": "nˈaðje",
+    "tal": "tˈal",
+    "ayudar": "ˌajjuðˈaɾ",
+    "perder": "peɾðˈeɾ",
+    "ustedes": "ˌusteðˈes",
+    "persona": "peɾsˈona",
+    "tipo": "tˈipo",
+    "claro": "klˈaɾo",
+    "entender": "ˌentendˈeɾ",
+    "menos": "mˈenos",
+    "fuera": "fwˈeɾa",
+    "acabar": "ˌakaβˈaɾ",
+    "tratar": "tɾatˈaɾ",
+    "tres": "tɾˈes",
+    "último": "ˈultimo",
+    "trabajar": "tɾˌaβaxˈaɾ",
+    "morir": "moɾˈiɾ",
+    "cada": "kˈaða",
+    "dinero": "dinˈeɾo",
+    "mañana": "maɲˈana",
+    "hermano": "eɾmˈano",
+    "quien": "kjˈen",
+    "vivir": "biβˈiɾ",
+    "valer": "balˈeɾ",
+    "allí": "aʝˈi",
+    "hoy": "ˈoɪ",
+    "luego": "luˈeɣo",
+    "mano": "mˈano",
+    "tanto": "tˈanto",
+    "caso": "kˈaso",
+    "nombre": "nˈombɾe",
+    "entrar": "entɾˈaɾ",
+    "forma": "fˈoɾma",
+    "empezar": "ˌempesˈaɾ",
+    "conseguir": "kˌonseɣˈiɾ",
+    "pedir": "peðˈiɾ",
+    "intentar": "ˌintentˈaɾ",
+    "ninguno": "niŋɡˈuno",
+    "traer": "tɾaˈeɾ",
+    "pequeño": "pekˈeɲo",
+    "importar": "ˌimpoɾtˈaɾ",
+    "aún": "aˈun",
+    "cuenta": "kwˈɛnta",
+    "razón": "rasˈon",
+    "preguntar": "pɾeɣuntˈaɾ",
+    "terminar": "teɾminˈaɾ",
+    "idea": "iðˈea",
+    "único": "ˈuniko"
+  },
+  "usage": {
+    "tn": [
+      {
+        "prompt_tokens": 3581,
+        "completion_tokens": 432,
+        "total_tokens": 4013,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 2813
+      },
+      {
+        "prompt_tokens": 3656,
+        "completion_tokens": 529,
+        "total_tokens": 4185,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 712
+      },
+      {
+        "prompt_tokens": 3596,
+        "completion_tokens": 505,
+        "total_tokens": 4101,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 652
+      },
+      {
+        "prompt_tokens": 3552,
+        "completion_tokens": 452,
+        "total_tokens": 4004,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 608
+      },
+      {
+        "prompt_tokens": 3653,
+        "completion_tokens": 519,
+        "total_tokens": 4172,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 709
+      },
+      {
+        "prompt_tokens": 3695,
+        "completion_tokens": 552,
+        "total_tokens": 4247,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 751
+      },
+      {
+        "prompt_tokens": 3691,
+        "completion_tokens": 769,
+        "total_tokens": 4460,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 747
+      },
+      {
+        "prompt_tokens": 3552,
+        "completion_tokens": 502,
+        "total_tokens": 4054,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 608
+      },
+      {
+        "prompt_tokens": 3624,
+        "completion_tokens": 450,
+        "total_tokens": 4074,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 680
+      },
+      {
+        "prompt_tokens": 3648,
+        "completion_tokens": 530,
+        "total_tokens": 4178,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 704
+      },
+      {
+        "prompt_tokens": 3594,
+        "completion_tokens": 450,
+        "total_tokens": 4044,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 650
+      },
+      {
+        "prompt_tokens": 3700,
+        "completion_tokens": 628,
+        "total_tokens": 4328,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 756
+      },
+      {
+        "prompt_tokens": 3696,
+        "completion_tokens": 671,
+        "total_tokens": 4367,
+        "prompt_tokens_details": {
+          "cached_tokens": 2944
+        },
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 752
+      }
+    ],
+    "ipa": [
+      {
+        "prompt_tokens": 1514,
+        "completion_tokens": 598,
+        "total_tokens": 2112,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1258
+      },
+      {
+        "prompt_tokens": 1543,
+        "completion_tokens": 692,
+        "total_tokens": 2235,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1287
+      },
+      {
+        "prompt_tokens": 1544,
+        "completion_tokens": 671,
+        "total_tokens": 2215,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 264
+      },
+      {
+        "prompt_tokens": 1548,
+        "completion_tokens": 859,
+        "total_tokens": 2407,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 268
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "updated_at": "2026-08-06",
+  "locale": "es-419",
+  "tn_dataset": {
+    "type": "entity-level self-built canonical reference / pseudo-gold",
+    "categories": 13,
+    "cases_per_category": 20,
+    "total": 260,
+    "native_expert_validated": false
+  },
+  "tn": {
+    "deepseek_unified_prompt_v4": {
+      "model": "deepseek-v4-flash",
+      "exact_correct": 225,
+      "total": 260,
+      "exact_accuracy": 0.8653846154,
+      "by_category": {
+        "numbers": [20, 20],
+        "dates": [19, 20],
+        "times": [10, 20],
+        "units": [20, 20],
+        "model_ids": [13, 20],
+        "currency": [19, 20],
+        "telephone": [19, 20],
+        "percentages": [20, 20],
+        "ordinals": [20, 20],
+        "fractions_math": [19, 20],
+        "acronyms": [20, 20],
+        "urls_emails": [13, 20],
+        "addresses": [13, 20]
+      }
+    },
+    "nemo_text_processing_es_deterministic": {
+      "package_version": "1.2.0",
+      "configuration": "Normalizer(input_case='cased', lang='es', deterministic=True)",
+      "exact_correct": 87,
+      "total": 260,
+      "exact_accuracy": 0.3346153846,
+      "outputs_containing_arabic_digits": 36,
+      "runtime_errors": 0,
+      "by_category": {
+        "numbers": [12, 20],
+        "dates": [12, 20],
+        "times": [0, 20],
+        "units": [11, 20],
+        "model_ids": [0, 20],
+        "currency": [2, 20],
+        "telephone": [0, 20],
+        "percentages": [10, 20],
+        "ordinals": [16, 20],
+        "fractions_math": [8, 20],
+        "acronyms": [10, 20],
+        "urls_emails": [1, 20],
+        "addresses": [5, 20]
+      }
+    },
+    "historical_deepseek_prompt_v1": {
+      "exact_correct": 184,
+      "total": 260,
+      "exact_accuracy": 0.7076923077,
+      "engineering_human_correct": 233,
+      "engineering_human_accuracy": 0.8961538462,
+      "note": "The manual metric belongs to v1 outputs and must not be assigned to v4."
+    }
+  },
+  "g2p": {
+    "words": 200,
+    "llm": "deepseek-v4-flash",
+    "prompt_target": "NeMo-like Latin American Spanish IPA",
+    "actual_pipeline_g2p": "DeepSeek",
+    "open_source_comparison_baseline": "eSpeak-NG via phonemizer, es-419 voice",
+    "espeak_raw_strict_matches": 188,
+    "espeak_raw_strict_accuracy": 0.94,
+    "espeak_nemo_compatible_matches": 192,
+    "espeak_nemo_compatible_accuracy": 0.96,
+    "nemo_lexicon_words_found": 195,
+    "nemo_lexicon_raw_strict_matches": 184,
+    "nemo_lexicon_raw_strict_accuracy": 0.9435897436,
+    "nemo_lexicon_compatible_matches": 188,
+    "nemo_lexicon_compatible_accuracy": 0.9641025641,
+    "checkpoint_compatible_words": 200,
+    "historical_broad_prompt": {
+      "raw_strict_matches": 22,
+      "raw_strict_accuracy": 0.11,
+      "relaxed_canonical_matches": 193,
+      "relaxed_canonical_accuracy": 0.965
+    },
+    "note": "Compatibility processing preserves stress, allophones and r/ɾ; it only repairs checkpoint notation, seseo symbols and stress-marker placement."
+  },
+  "tts": {
+    "toolkit": "NVIDIA NeMo 2.7.3",
+    "fastpitch": "tts_es_fastpitch_multispeaker (NGC 1.15.0)",
+    "vocoder": "tts_es_hifigan_ft_fastpitch_multispeaker (NGC 1.15.0)",
+    "speaker_id": 5,
+    "sample_rate_hz": 44100,
+    "natural_sentence_demos": 6,
+    "valid_audio_files": 6,
+    "actual_g2p": "DeepSeek NeMo-like IPA",
+    "g2p_comparison_baseline": "eSpeak-NG es-419",
+    "demo_unique_words": 135,
+    "demo_espeak_strict_matches": 111,
+    "demo_espeak_strict_accuracy": 0.8222222222,
+    "zero_shot_voice_cloning": false
+  }
+}

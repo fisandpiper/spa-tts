@@ -1,0 +1,28 @@
+{
+  "source": "doozan/spanish_data frequency.csv (derived from hermitdave/FrequencyWords; CC-BY-SA 3.0)",
+  "source_url": "https://github.com/doozan/spanish_data/blob/master/frequency.csv",
+  "selection": "First 200 unique high-frequency lemmas after lowercasing; duplicate lemmas and the abbreviation 'sr.' were skipped.",
+  "locale": "es-419",
+  "words": [
+    "de", "ella", "que", "el", "ser", "a", "y", "en", "él", "estar",
+    "uno", "haber", "yo", "por", "tener", "se", "ir", "hacer", "con", "qué",
+    "suyo", "poder", "para", "del", "decir", "te", "este", "todo", "mío", "pero",
+    "si", "querer", "al", "sí", "como", "ése", "bien", "más", "ver", "tuyo",
+    "saber", "bueno", "ese", "aquí", "éste", "tú", "nosotros", "creer", "ya", "o",
+    "dar", "deber", "mucho", "otro", "así", "ahora", "vez", "cuando", "algo", "dejar",
+    "hablar", "pasar", "nada", "cómo", "solo", "sentir", "pensar", "porque", "esperar", "usted",
+    "día", "año", "padre", "venir", "nuestro", "gracias", "cosa", "dos", "sin", "sobre",
+    "alguno", "señor", "mirar", "hombre", "tiempo", "también", "mismo", "necesitar", "casa", "llevar",
+    "tan", "entonces", "encontrar", "volver", "llamar", "parecer", "nuevo", "mejor", "primero", "verdad",
+    "hasta", "quién", "vida", "nunca", "tomar", "quedar", "grande", "llegar", "hola", "chico",
+    "poner", "oír", "noche", "mí", "hijo", "dónde", "ni", "salir", "favor", "gustar",
+    "seguir", "amigo", "oh", "siempre", "papá", "dios", "antes", "desde", "conocer", "poco",
+    "ahí", "alguien", "trabajo", "mujer", "entre", "después", "parte", "mi", "acuerdo", "escuchar",
+    "momento", "matar", "donde", "seguro", "mundo", "gente", "niño", "hora", "buscar", "problema",
+    "estado", "lugar", "nadie", "tal", "ayudar", "perder", "ustedes", "persona", "tipo", "claro",
+    "entender", "menos", "fuera", "acabar", "tratar", "tres", "último", "trabajar", "morir", "cada",
+    "dinero", "mañana", "hermano", "quien", "vivir", "valer", "allí", "hoy", "luego", "mano",
+    "tanto", "caso", "nombre", "entrar", "forma", "empezar", "conseguir", "pedir", "intentar", "ninguno",
+    "traer", "pequeño", "importar", "aún", "cuenta", "razón", "preguntar", "terminar", "idea", "único"
+  ]
+}

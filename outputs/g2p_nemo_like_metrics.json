@@ -1,0 +1,40 @@
+{
+  "deepseek_model": "deepseek-v4-flash",
+  "g2p_prompt_target": "NeMo-like Latin American Spanish IPA",
+  "total_words": 200,
+  "checkpoint_compatible_after_rewrite": 200,
+  "words_with_compatibility_rewrite": 5,
+  "espeak_ng": {
+    "raw_strict_matches": 188,
+    "raw_strict_accuracy": 0.94,
+    "nemo_compatible_matches": 192,
+    "nemo_compatible_accuracy": 0.96,
+    "residual_words": [
+      "entonces",
+      "alguien",
+      "estado",
+      "ayudar",
+      "ustedes",
+      "allí",
+      "preguntar",
+      "terminar"
+    ]
+  },
+  "nemo_checkpoint_lexicon": {
+    "words_found": 195,
+    "raw_strict_matches": 184,
+    "raw_strict_accuracy": 0.9435897435897436,
+    "nemo_compatible_matches": 188,
+    "nemo_compatible_accuracy": 0.9641025641025641,
+    "residual_words": [
+      "entonces",
+      "alguien",
+      "estado",
+      "ustedes",
+      "razón",
+      "preguntar",
+      "terminar"
+    ]
+  },
+  "comparison_csv": "outputs/spanish_200_word_ipa_comparison_nemo_like.csv"
+}
