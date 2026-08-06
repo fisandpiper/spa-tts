@@ -2,19 +2,26 @@ import getpass
 import json
 import os
 import re
+import sys
 import time
 import unicodedata
 import urllib.error
 import urllib.request
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from spa_tts.reproducibility import environment_manifest, request_fingerprint, sha256_text
+from spa_tts.tn_validation import validate_tn
+
 DATA_PATH = ROOT / "work/spanish_tn_g2p_dataset.json"
 CACHE_PATH = ROOT / "work/deepseek_cache.json"
 OUTPUT_PATH = ROOT / "work/deepseek_raw_results.json"
-MODEL = "deepseek-v4-flash"
-API_URL = "https://api.deepseek.com/chat/completions"
+MODEL = os.environ.get("LLM_MODEL", "deepseek-v4-flash")
+API_BASE_URL = os.environ.get("LLM_BASE_URL", "https://api.deepseek.com").rstrip("/")
+API_URL = API_BASE_URL if API_BASE_URL.endswith("/chat/completions") else API_BASE_URL + "/chat/completions"
 TN_PROMPT_VERSION = "v4-unified"
 IPA_PROMPT_VERSION = "v4-nemo-like"
 
@@ -150,6 +157,20 @@ empezar -> ˌempesˈaɾ
 y -> i
 """.strip()
 
+REPAIR_INSTRUCTION = """
+Corrige únicamente los items rechazados por el validador. Conserva exactamente sus id y devuelve
+el mismo formato JSON. Las etiquetas del validador son indicios de pérdida grave; vuelve a comprobar
+el texto fuente, verbaliza todos los elementos y no añadas información.
+""".strip()
+
+REQUEST_PARAMETERS = {
+    "thinking": {"type": "disabled"},
+    "temperature": 0,
+    "max_tokens": 7000,
+    "response_format": {"type": "json_object"},
+    "stream": False,
+}
+
 
 def load_cache():
     if CACHE_PATH.exists():
@@ -162,19 +183,29 @@ def save_cache(cache):
 
 
 def api_call(api_key, system_prompt, user_payload, cache_key, cache):
-    if cache_key in cache:
-        return cache[cache_key]
+    """Call the API with a content-addressed cache and a serializable request trace.
+
+    ``cache_key`` is retained as a human-readable namespace for existing callers; it is
+    deliberately not used as the cache identity.
+    """
+    fingerprint = request_fingerprint(
+        model=MODEL,
+        system_prompt=system_prompt,
+        payload=user_payload,
+        parameters=REQUEST_PARAMETERS,
+    )
+    content_key = f"request:{fingerprint}"
+    if content_key in cache:
+        cached = dict(cache[content_key])
+        cached["trace"] = {**cached.get("trace", {}), "cache_hit": True, "namespace": cache_key}
+        return cached
     body = {
         "model": MODEL,
         "messages": [
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": "Produce el JSON para esta entrada:\n" + json.dumps(user_payload, ensure_ascii=False)},
         ],
-        "thinking": {"type": "disabled"},
-        "temperature": 0,
-        "max_tokens": 7000,
-        "response_format": {"type": "json_object"},
-        "stream": False,
+        **REQUEST_PARAMETERS,
     }
     request = urllib.request.Request(
         API_URL,
@@ -188,16 +219,35 @@ def api_call(api_key, system_prompt, user_payload, cache_key, cache):
     last_error = None
     for attempt in range(6):
         try:
+            started = time.perf_counter()
             with urllib.request.urlopen(request, timeout=180) as response:
                 result = json.loads(response.read().decode("utf-8"))
+            latency_ms = round((time.perf_counter() - started) * 1000, 3)
             content = result["choices"][0]["message"]["content"]
             parsed = json.loads(content)
             cached = {
                 "parsed": parsed,
                 "model": result.get("model"),
                 "usage": result.get("usage", {}),
+                "raw_response": content,
+                "trace": {
+                    "request_sha256": fingerprint,
+                    "prompt_sha256": sha256_text(system_prompt),
+                    "payload_sha256": sha256_text(
+                        json.dumps(user_payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+                    ),
+                    "model_requested": MODEL,
+                    "model_returned": result.get("model"),
+                    "parameters": REQUEST_PARAMETERS,
+                    "namespace": cache_key,
+                    "cache_hit": False,
+                    "latency_ms": latency_ms,
+                    "attempts": attempt + 1,
+                    "usage": result.get("usage", {}),
+                    "raw_response": content,
+                },
             }
-            cache[cache_key] = cached
+            cache[content_key] = cached
             save_cache(cache)
             return cached
         except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, json.JSONDecodeError, KeyError) as exc:
@@ -243,8 +293,12 @@ def comparison_key(text):
 
 
 def run_tn(api_key, cache, cases):
-    outputs = {}
+    raw_outputs = {}
+    final_outputs = {}
+    validations = {}
+    repair_attempted = set()
     usage = []
+    traces = []
     for start in range(0, len(cases), 20):
         batch = cases[start : start + 20]
         items = [
@@ -253,27 +307,69 @@ def run_tn(api_key, cache, cases):
         ]
         result = api_call(api_key, TN_SYSTEM, {"items": items}, f"tn:{TN_PROMPT_VERSION}:{start // 20}", cache)
         usage.append(result.get("usage", {}))
+        traces.append(result.get("trace", {}))
         returned = result["parsed"].get("items", [])
         for item in returned:
             if "id" in item and "normalized" in item:
-                outputs[item["id"]] = clean_text(item["normalized"])
+                raw_outputs[item["id"]] = clean_text(item["normalized"])
+        rejected = []
+        by_id = {row["id"]: row for row in batch}
+        for row in batch:
+            candidate = raw_outputs.get(row["id"], "")
+            validation = validate_tn(row["raw_text"], candidate)
+            validations[row["id"]] = validation
+            final_outputs[row["id"]] = candidate
+            if not validation.valid:
+                repair_attempted.add(row["id"])
+                rejected.append(
+                    {
+                        "id": row["id"],
+                        "text": row["raw_text"],
+                        "rejected_normalized": candidate,
+                        "validator_errors": list(validation.severe_errors),
+                    }
+                )
+        if rejected:
+            repair = api_call(
+                api_key,
+                TN_SYSTEM + "\n\n" + REPAIR_INSTRUCTION,
+                {"items": rejected},
+                f"tn-repair:{TN_PROMPT_VERSION}:{start // 20}",
+                cache,
+            )
+            usage.append(repair.get("usage", {}))
+            traces.append(repair.get("trace", {}))
+            for item in repair["parsed"].get("items", []):
+                case_id = item.get("id")
+                if case_id in by_id and "normalized" in item:
+                    final_outputs[case_id] = clean_text(item["normalized"])
     results = []
     for row in cases:
-        predicted = outputs.get(row["id"], "")
+        raw_predicted = raw_outputs.get(row["id"], "")
+        predicted = final_outputs.get(row["id"], raw_predicted)
+        raw_validation = validations.get(row["id"], validate_tn(row["raw_text"], raw_predicted))
+        final_validation = validate_tn(row["raw_text"], predicted)
         exact = comparison_key(predicted) == comparison_key(row["expected_tn_es_419"])
+        raw_exact = comparison_key(raw_predicted) == comparison_key(row["expected_tn_es_419"])
         results.append(
             {
                 "id": row["id"],
                 "category": row["category"],
                 "raw_text": row["raw_text"],
                 "gold_tn": row["expected_tn_es_419"],
+                "deepseek_tn_raw": raw_predicted,
                 "deepseek_tn": predicted,
+                "raw_exact_match": raw_exact,
                 "exact_match": exact,
+                "raw_validation": raw_validation.to_dict(),
+                "final_validation": final_validation.to_dict(),
+                "repair_attempted": row["id"] in repair_attempted,
+                "repaired": raw_predicted != predicted,
                 "needs_context": row["needs_context"],
                 "difficulty": row["difficulty"],
             }
         )
-    return results, usage
+    return results, {"usage": usage, "traces": traces}
 
 
 def run_ipa(api_key, cache, words, cache_namespace="evaluation"):
@@ -288,7 +384,7 @@ def run_ipa(api_key, cache, words, cache_namespace="evaluation"):
             f"ipa:{IPA_PROMPT_VERSION}:{cache_namespace}:{start // 50}",
             cache,
         )
-        usage.append(result.get("usage", {}))
+        usage.append({"usage": result.get("usage", {}), "trace": result.get("trace", {})})
         for item in result["parsed"].get("items", []):
             word = item.get("word", "").lower()
             ipa = clean_text(item.get("ipa", ""))
@@ -298,7 +394,7 @@ def run_ipa(api_key, cache, words, cache_namespace="evaluation"):
 
 
 def main():
-    api_key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
+    api_key = os.environ.get("LLM_API_KEY", os.environ.get("DEEPSEEK_API_KEY", "")).strip()
     if not api_key:
         api_key = getpass.getpass("DeepSeek API key (input hidden): ").strip()
     if not api_key:
@@ -312,11 +408,17 @@ def main():
     ipa_outputs, ipa_usage = run_ipa(api_key, cache, words)
     output = {
         "model": MODEL,
+        "api_base_url": API_URL.removesuffix("/chat/completions"),
+        "tn_prompt_version": TN_PROMPT_VERSION,
+        "ipa_prompt_version": IPA_PROMPT_VERSION,
+        "tn_prompt_sha256": sha256_text(TN_SYSTEM),
+        "ipa_prompt_sha256": sha256_text(IPA_SYSTEM),
         "tn_prompt": TN_SYSTEM,
         "ipa_prompt": IPA_SYSTEM,
         "tn_results": tn_results,
         "llm_ipa": ipa_outputs,
         "usage": {"tn": tn_usage, "ipa": ipa_usage},
+        "reproducibility": environment_manifest(("phonemizer", "espeakng-loader")),
     }
     OUTPUT_PATH.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({

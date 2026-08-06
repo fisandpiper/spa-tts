@@ -2,13 +2,17 @@ import getpass
 import json
 import os
 import re
+import sys
 import unicodedata
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 import espeakng_loader
 from phonemizer.backend import EspeakBackend
 from phonemizer.backend.espeak.wrapper import EspeakWrapper
-
 from run_deepseek_eval import (
     IPA_PROMPT_VERSION,
     TN_PROMPT_VERSION,
@@ -19,8 +23,8 @@ from run_deepseek_eval import (
     run_ipa,
 )
 
+from spa_tts.g2p import adapt_ipa_for_nemo
 
-ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "outputs/nemo_demos_natural"
 
 DEMOS = [
@@ -53,47 +57,9 @@ DEMOS = [
 
 WORD_CHARS = "A-Za-zÁÉÍÓÚÜÑáéíóúüñ"
 WORD_PATTERN = rf"[{WORD_CHARS}]+"
-NEMO_IPA_SYMBOLS = set("abdefhijklmnoprstuwxðŋəɛɟɡɣɪɲɾʃʊʎʒʝˈˌːβ")
-IPA_VOWELS = set("aeiouəɛɪʊ")
-
-
-def align_stress_before_vowel(value: str) -> str:
-    """Convert standard syllable-onset stress placement to the checkpoint convention."""
-    rendered = []
-    pending_stress = []
-    for char in value:
-        if char in {"ˈ", "ˌ"}:
-            pending_stress.append(char)
-        elif char in IPA_VOWELS:
-            rendered.extend(pending_stress)
-            pending_stress.clear()
-            rendered.append(char)
-        else:
-            rendered.append(char)
-    rendered.extend(pending_stress)
-    return "".join(rendered)
-
-
 def clean_llm_ipa(value: str) -> str:
     """Apply notation-only cleanup and reject phones unsupported by the checkpoint."""
-    value = unicodedata.normalize("NFC", value).strip()
-    value = value.removeprefix("/").removesuffix("/")
-    value = value.removeprefix("[").removesuffix("]")
-    value = (
-        value.replace("g", "ɡ")
-        .replace("θ", "s")
-        .replace("z", "s")
-        .replace("χ", "x")
-        .replace("͡", "")
-    )
-    value = re.sub(r"[\s.]", "", value)
-    value = align_stress_before_vowel(value)
-    unsupported = sorted(set(value) - NEMO_IPA_SYMBOLS)
-    if unsupported:
-        raise ValueError(f"Unsupported NeMo IPA symbols {unsupported!r} in {value!r}")
-    if not value:
-        raise ValueError("Empty IPA from DeepSeek G2P")
-    return value
+    return adapt_ipa_for_nemo(value, reject_unsupported=True).adapted
 
 
 def phone_tokens(value: str) -> str:
@@ -109,25 +75,32 @@ def extract_words(text: str):
 def to_nemo_ipa(text: str, llm_ipas, espeak_ipas):
     pieces = re.findall(rf"{WORD_PATTERN}|[^{WORD_CHARS}]+", text)
     rendered = []
+    baseline_rendered = []
     word_ipas = []
     for piece in pieces:
         if re.fullmatch(WORD_PATTERN, piece):
             key = piece.lower()
             raw_llm_ipa = unicodedata.normalize("NFC", llm_ipas[key])
-            llm_ipa = clean_llm_ipa(raw_llm_ipa)
+            llm_adaptation = adapt_ipa_for_nemo(raw_llm_ipa, reject_unsupported=True)
+            llm_ipa = llm_adaptation.adapted
             espeak_ipa = unicodedata.normalize("NFC", espeak_ipas[key])
+            espeak_nemo_ipa = adapt_ipa_for_nemo(espeak_ipa, reject_unsupported=True).adapted
             word_ipas.append({
                 "word": piece,
                 "deepseek_raw_ipa": raw_llm_ipa,
                 "deepseek_nemo_ipa": llm_ipa,
-                "compatibility_rewrite_applied": raw_llm_ipa != llm_ipa,
+                "compatibility_rewrite_applied": bool(llm_adaptation.rewrites),
+                "compatibility_rewrites": list(llm_adaptation.rewrites),
                 "espeak_ng_es_419_ipa": espeak_ipa,
-                "strict_match": llm_ipa == espeak_ipa,
+                "espeak_nemo_ipa": espeak_nemo_ipa,
+                "strict_match": llm_ipa == espeak_nemo_ipa,
             })
             rendered.append(f"|{phone_tokens(llm_ipa)}|")
+            baseline_rendered.append(f"|{phone_tokens(espeak_nemo_ipa)}|")
         else:
             rendered.append(piece)
-    return "".join(rendered), word_ipas
+            baseline_rendered.append(piece)
+    return "".join(rendered), "".join(baseline_rendered), word_ipas
 
 
 def main():
@@ -167,12 +140,12 @@ def main():
     EspeakWrapper.set_library(str(espeakng_loader.get_library_path()))
     backend = EspeakBackend("es-419", preserve_punctuation=False, with_stress=True)
     espeak_values = backend.phonemize(ordered_words, strip=True)
-    espeak_ipas = dict(zip(ordered_words, espeak_values))
+    espeak_ipas = dict(zip(ordered_words, espeak_values, strict=True))
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     manifest = []
     for demo in DEMOS:
         tn = normalized[demo["id"]]
-        nemo_input, word_ipas = to_nemo_ipa(tn, llm_ipas, espeak_ipas)
+        llm_nemo_input, espeak_nemo_input, word_ipas = to_nemo_ipa(tn, llm_ipas, espeak_ipas)
         manifest.append({
             **demo,
             "regex_hints": detect_hints(demo["raw_text"]),
@@ -180,8 +153,12 @@ def main():
             "g2p_engine": f"DeepSeek {IPA_PROMPT_VERSION}, NeMo-like es-419 IPA",
             "g2p_comparison_baseline": "eSpeak-NG via phonemizer, voice es-419",
             "g2p_words": word_ipas,
-            "nemo_ipa_input": nemo_input,
-            "wav": str(OUT_DIR / f"{demo['id']}.wav"),
+            "llm_nemo_ipa_input": llm_nemo_input,
+            "espeak_nemo_ipa_input": espeak_nemo_input,
+            # Legacy alias retained for consumers of the original manifest.
+            "nemo_ipa_input": llm_nemo_input,
+            "wav": str(OUT_DIR / f"{demo['id']}_llm.wav"),
+            "baseline_wav": str(OUT_DIR / f"{demo['id']}_espeak.wav"),
         })
     payload = {
         "pipeline": ["raw_text", "regex_hints", "DeepSeek TN", "DeepSeek NeMo-like G2P", "NeMo FastPitch", "NeMo HiFi-GAN", "wav"],

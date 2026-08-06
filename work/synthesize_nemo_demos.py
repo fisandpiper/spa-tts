@@ -1,8 +1,12 @@
 import csv
 import json
-import math
 import platform
+import sys
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 import nemo
 import numpy as np
@@ -10,8 +14,8 @@ import soundfile as sf
 import torch
 from nemo.collections.tts.models import FastPitchModel, HifiGanModel
 
+from spa_tts.manifests import ab_audio_jobs
 
-ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "outputs/nemo_demos_natural"
 PREPARED = OUT_DIR / "manifest_prepared.json"
 FINAL = OUT_DIR / "manifest.json"
@@ -32,38 +36,51 @@ def main():
 
     rows = []
     for demo in payload["demos"]:
-        parsed = spec_generator.parse(demo["nemo_ipa_input"], normalize=False)
-        spectrogram = spec_generator.generate_spectrogram(tokens=parsed, speaker=SPEAKER_ID)
-        audio_tensor = vocoder.convert_spectrogram_to_audio(spec=spectrogram)
-        audio = np.asarray(audio_tensor.detach().cpu().numpy()).squeeze().astype(np.float32)
-        peak = float(np.max(np.abs(audio))) if audio.size else 0.0
-        rms = float(np.sqrt(np.mean(np.square(audio, dtype=np.float64)))) if audio.size else 0.0
-        wav_path = Path(demo["wav"])
-        wav_path.parent.mkdir(parents=True, exist_ok=True)
-        sf.write(wav_path, audio, SAMPLE_RATE, subtype="PCM_16")
-        demo.update({
-            "speaker_id": SPEAKER_ID,
-            "sample_rate_hz": SAMPLE_RATE,
-            "duration_seconds": round(len(audio) / SAMPLE_RATE, 3),
-            "samples": int(len(audio)),
-            "peak": round(peak, 6),
-            "rms": round(rms, 6),
-            "audio_valid": bool(len(audio) > SAMPLE_RATE and peak > 1e-4 and rms > 1e-5),
-        })
-        rows.append({
-            "id": demo["id"],
-            "raw_text": demo["raw_text"],
-            "regex_hints": "|".join(demo["regex_hints"]),
-            "tn_es_419": demo["tn_es_419"],
-            "nemo_ipa_input": demo["nemo_ipa_input"],
-            "speaker_id": SPEAKER_ID,
-            "sample_rate_hz": SAMPLE_RATE,
-            "duration_seconds": demo["duration_seconds"],
-            "rms": demo["rms"],
-            "wav": str(wav_path),
-            "audio_valid": demo["audio_valid"],
-        })
-        print(json.dumps({"id": demo["id"], "duration": demo["duration_seconds"], "rms": demo["rms"]}))
+        sources = ab_audio_jobs(demo)
+        demo_audio = []
+        for ipa_source, nemo_input, wav_path in sources:
+            parsed = spec_generator.parse(nemo_input, normalize=False)
+            spectrogram = spec_generator.generate_spectrogram(tokens=parsed, speaker=SPEAKER_ID)
+            audio_tensor = vocoder.convert_spectrogram_to_audio(spec=spectrogram)
+            audio = np.asarray(audio_tensor.detach().cpu().numpy()).squeeze().astype(np.float32)
+            peak = float(np.max(np.abs(audio))) if audio.size else 0.0
+            rms = float(np.sqrt(np.mean(np.square(audio, dtype=np.float64)))) if audio.size else 0.0
+            wav_path.parent.mkdir(parents=True, exist_ok=True)
+            sf.write(wav_path, audio, SAMPLE_RATE, subtype="PCM_16")
+            audio_result = {
+                "ipa_source": ipa_source,
+                "nemo_ipa_input": nemo_input,
+                "speaker_id": SPEAKER_ID,
+                "sample_rate_hz": SAMPLE_RATE,
+                "duration_seconds": round(len(audio) / SAMPLE_RATE, 3),
+                "samples": int(len(audio)),
+                "peak": round(peak, 6),
+                "rms": round(rms, 6),
+                "wav": str(wav_path),
+                "audio_valid": bool(len(audio) > SAMPLE_RATE and peak > 1e-4 and rms > 1e-5),
+            }
+            demo_audio.append(audio_result)
+            rows.append({
+                "id": demo["id"],
+                "ipa_source": ipa_source,
+                "raw_text": demo["raw_text"],
+                "regex_hints": "|".join(demo["regex_hints"]),
+                "tn_es_419": demo["tn_es_419"],
+                **audio_result,
+            })
+            print(
+                json.dumps(
+                    {
+                        "id": demo["id"],
+                        "ipa_source": ipa_source,
+                        "duration": audio_result["duration_seconds"],
+                        "rms": audio_result["rms"],
+                    }
+                )
+            )
+        demo["audio"] = demo_audio
+        # Preserve the original single-audio summary as the LLM branch.
+        demo.update({key: value for key, value in demo_audio[0].items() if key != "ipa_source"})
 
     payload["tts"] = {
         "toolkit": f"NVIDIA NeMo {nemo.__version__}",
@@ -80,9 +97,11 @@ def main():
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
+    if len(rows) != 2 * len(payload["demos"]):
+        raise RuntimeError("Each demo must produce one LLM and one eSpeak audio file")
     if not all(row["audio_valid"] for row in rows):
         raise RuntimeError("At least one synthesized WAV failed duration/amplitude validation")
-    print(json.dumps({"synthesized": len(rows), "manifest": str(FINAL)}))
+    print(json.dumps({"synthesized": len(rows), "ab_pairs": len(payload["demos"]), "manifest": str(FINAL)}))
 
 
 if __name__ == "__main__":
